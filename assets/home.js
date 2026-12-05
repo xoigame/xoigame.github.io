@@ -2,6 +2,7 @@
 // game chưa có bản web vào "Coming soon". Thêm game: sửa games.json, không sửa file này.
 const playGrid = document.querySelector('#play-grid');
 const soonGrid = document.querySelector('#soon-grid');
+const appGrid = document.querySelector('#app-grid');
 
 function el(tag, cls, text) {
   const e = document.createElement(tag);
@@ -60,14 +61,19 @@ function soonCard(game) {
   return a;
 }
 
-fetch('/assets/games.json?v=20261109')
+fetch('/assets/games.json?v=20261206')
   .then((r) => {
     if (!r.ok) throw new Error('catalog');
     return r.json();
   })
   .then((games) => {
     playGrid.replaceChildren(...games.filter((g) => g.play).map(playCard));
-    soonGrid.replaceChildren(...games.filter((g) => !g.play).map(soonCard));
+    // Đã lên store mà chưa có bản web -> lưới "Get it on your phone"; chưa lên store -> "Coming soon" (ẩn khi rỗng).
+    const onStore = (g) => g.playUrl || g.iosUrl;
+    appGrid.replaceChildren(...games.filter((g) => !g.play && onStore(g)).sort((a, b) => (b.released || '').localeCompare(a.released || '')).map(soonCard));
+    const soon = games.filter((g) => !g.play && !onStore(g));
+    soonGrid.replaceChildren(...soon.map(soonCard));
+    soonGrid.closest('section').hidden = !soon.length;
   })
   .catch(() => {
     playGrid.textContent = 'Could not load the game list. Please refresh the page.';

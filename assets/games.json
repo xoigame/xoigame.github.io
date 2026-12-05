@@ -56,7 +56,8 @@
   },
   "audience": "puzzle",
   "iosUrl": "https://apps.apple.com/app/find-number-1-100/id6818377827",
-  "released": "2023-04-24"
+  "released": "2023-04-24",
+  "package": "com.xoigame.FindNumber"
  },
  {
   "slug": "last-tower",
@@ -73,7 +74,10 @@
    "orientation": "landscape",
    "icon": "/last-tower/play/icon.png"
   },
-  "audience": "action"
+  "audience": "action",
+  "package": "com.xoigame.lasttowermonster",
+  "released": "2026-10-01",
+  "iosUrl": "https://apps.apple.com/app/last-tower-monster-siege/id6817708835"
  },
  {
   "slug": "stickman-archer-duel",
@@ -90,45 +94,52 @@
    "orientation": "landscape",
    "icon": "/stickman-archer-duel/play/icon.png"
   },
-  "audience": "action"
+  "audience": "action",
+  "package": "com.xoigame.stickmanarcherduel",
+  "released": "2026-10-08",
+  "iosUrl": "https://apps.apple.com/app/stickman-archer-duel/id6820426131"
  },
  {
   "slug": "stickman-block-defense",
   "name": "Stickman Block Defense",
   "genre": "Block puzzle · Castle defense",
-  "status": "In development",
+  "status": "Available now",
   "description": "Stack your wall. Clear a line. Fire a volley. A new puzzle-defense adventure with mighty heroes and epic castle sieges.",
   "image": "/assets/games/block-defense-hero.jpg",
   "accent": "#ffbd6d",
-  "playUrl": null,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.stickmanblockdefense",
   "play": {
    "url": "/stickman-block-defense/play/",
    "size": "139 MB",
    "orientation": "portrait",
    "icon": "/stickman-block-defense/play/icon.png"
   },
-  "audience": "action"
+  "audience": "action",
+  "package": "com.xoigame.stickmanblockdefense",
+  "released": "2026-10-14"
  },
  {
   "slug": "rooftop-last-stand",
   "name": "Rooftop Last Stand",
   "genre": "Zombie shooter · Wave defense",
-  "status": "In development",
+  "status": "Available now",
   "description": "Hold the roof. Survive the night. Aim, land headshots and crack open supply crates between waves to power up your arsenal.",
   "image": "/assets/games/rooftop-hero.jpg",
   "accent": "#8bd13f",
-  "playUrl": null,
-  "audience": "action"
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.rooftoplaststand",
+  "audience": "action",
+  "package": "com.xoigame.rooftoplaststand",
+  "released": "2026-10-22"
  },
  {
   "slug": "arrow-escape",
   "name": "Arrow Escape: Tap Away Puzzle",
   "genre": "Arrow puzzle · Casual",
-  "status": "In development",
+  "status": "Available now",
   "description": "Tap a paper arrow and watch it fly off the board. Find the right order, unlock keys, melt ice and decorate Pip's cozy home.",
   "image": "/assets/games/arrow-escape-hero.jpg",
   "accent": "#e4572e",
-  "playUrl": null,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.arrowescape",
   "audience": "puzzle",
   "package": "com.xoigame.arrowescape",
   "play": {
@@ -137,7 +148,8 @@
    "orientation": "portrait",
    "demo": true,
    "icon": "/arrow-escape/icon.png"
-  }
+  },
+  "released": "2026-11-05"
  },
  {
   "slug": "bolt-pop",
@@ -225,38 +237,42 @@
   "slug": "puzzle-box",
   "name": "Puzzle Box: Daily Brain Mix",
   "genre": "Puzzle collection · Daily",
-  "status": "Coming soon",
+  "status": "Available now",
   "description": "One box, many brain games: Number Hunt, Arrow Escape, Ring Sort, Bolt Pop and Wool Bloom. Play the Daily Mix, keep your streak and fill your Trophy Room.",
   "image": "/assets/games/puzzle-box-hero.jpg",
   "icon": "/puzzle-box/icon.png",
   "accent": "#7b3fd1",
-  "playUrl": null,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.puzzlebox",
   "package": "com.xoigame.puzzlebox",
   "audience": "puzzle",
-  "iosUrl": null
+  "iosUrl": null,
+  "released": "2026-11-16"
  },
  {
   "slug": "trace-buddy",
   "name": "Trace Buddy: ABC & 123 Tracing",
   "genre": "Kids learning · Handwriting",
-  "status": "Coming soon",
+  "status": "Available now",
   "description": "Kids trace A–Z, a–z and 0–9 stroke by stroke with Buddy the owl. Stars, stickers, no ads.",
   "image": "/assets/games/trace-buddy-hero.jpg",
   "accent": "#1fa8f0",
   "audience": "kids",
-  "package": "com.xoistudio.tracebuddy"
+  "package": "com.xoistudio.tracebuddy",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoistudio.tracebuddy",
+  "released": "2026-11-20"
  },
  {
   "slug": "tile-express",
   "name": "Tile Express: Mosaic Train",
   "genre": "Mosaic puzzle · Relaxing",
-  "status": "Coming soon",
+  "status": "Available now",
   "description": "Send toy trains around the track to collect matching tiles and reveal mosaic pictures. 200+ calm levels, free undo, hints and a little station to decorate.",
   "image": "/assets/games/tile-express-hero.jpg",
   "accent": "#e2452f",
-  "playUrl": null,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.tileexpress",
   "package": "com.xoigame.tileexpress",
-  "audience": "puzzle"
+  "audience": "puzzle",
+  "released": "2026-11-20"
  },
  {
   "slug": "sandy-pop",
@@ -275,37 +291,40 @@
   "slug": "duckling-rush",
   "name": "Duckling Rush: Gate Crowd",
   "genre": "Arcade · Crowd runner",
-  "status": "Coming soon",
+  "status": "Available now",
   "description": "Drag to aim! Send a rush of ducklings through number gates, bump the raccoon thieves off the bridge, pick power-up cards and win back Mama Duck's eggs.",
   "image": "/assets/games/duckling-rush-hero.jpg",
   "accent": "#f5a623",
-  "playUrl": null,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.ducklingrush",
   "package": "com.xoigame.ducklingrush",
-  "audience": "action"
+  "audience": "action",
+  "released": "2026-11-25"
  },
  {
   "slug": "bug-parade",
   "name": "Bug Parade: Garden Spray",
   "genre": "Arcade · One-thumb shooter",
-  "status": "Coming soon",
+  "status": "Available now",
   "description": "Hold to spray! Splash a cute parade of bugs into butterflies, pick power-up cards, beat giant centipedes and decorate your butterfly garden.",
   "image": "/assets/games/bug-parade-hero.jpg",
   "accent": "#e8473c",
-  "playUrl": null,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.bugparade",
   "package": "com.xoigame.bugparade",
-  "audience": "action"
+  "audience": "action",
+  "released": "2026-11-20"
  },
  {
   "slug": "slide-home",
   "name": "Slide Home: Color Block Puzzle",
   "genre": "Block puzzle · Relaxing",
-  "status": "Coming soon",
+  "status": "Available now",
   "description": "Slide wooden toy blocks out through the door of the same color. 300 calm levels, no timer, free undo, hints and a bunny home to decorate.",
   "image": "/assets/games/slide-home-hero.jpg",
   "accent": "#e8862a",
-  "playUrl": null,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.slidehome",
   "package": "com.xoigame.slidehome",
-  "audience": "puzzle"
+  "audience": "puzzle",
+  "released": "2026-11-20"
  },
  {
   "slug": "fruity-blast",
@@ -318,6 +337,32 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.fruityblast",
   "package": "com.xoigame.fruityblast",
   "audience": "puzzle",
+  "released": "2026-11-21"
+ },
+ {
+  "slug": "purr-quilt",
+  "name": "Purr Quilt: Cat Logic Puzzle",
+  "genre": "Logic puzzle · Cozy",
+  "status": "Available now",
+  "description": "Place one sleepy cat in every row, column and color patch, and never let two cats touch. 300 cozy logic puzzles with hints, a free undo and a cottage to decorate.",
+  "image": "/assets/games/purr-quilt-hero.jpg",
+  "accent": "#e89a6b",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.purrquilt",
+  "package": "com.xoigame.purrquilt",
+  "audience": "puzzle",
+  "released": "2026-11-18"
+ },
+ {
+  "slug": "math-buddy",
+  "name": "Math Buddy: Fun Math for Kids",
+  "genre": "Kids learning · Math",
+  "status": "Available now",
+  "description": "Counting, addition, subtraction, multiplication and more for ages 3 to 11, through short playful games. No ads, no tracking, works offline.",
+  "image": "/assets/games/math-buddy-icon.png",
+  "accent": "#4cb8ff",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.mathbuddy",
+  "package": "com.xoigame.mathbuddy",
+  "audience": "kids",
   "released": "2026-11-21"
  }
 ]
