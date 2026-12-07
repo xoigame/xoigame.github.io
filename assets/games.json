@@ -364,5 +364,16 @@
   "package": "com.xoigame.mathbuddy",
   "audience": "kids",
   "released": "2026-11-21"
+ },
+ {
+  "slug": "snowball-valley",
+  "name": "Snowball Valley: Penguin Roll",
+  "genre": "Arcade · Snowball roller",
+  "status": "In development",
+  "description": "Roll, steer and grow! Guide Pip the penguin's snowball down snowy slopes, dodge melting hazards, outrun the Yeti and build your own snowy village.",
+  "image": "/assets/games/snowball-valley-hero.jpg",
+  "accent": "#4aa8e8",
+  "package": "com.xoigame.snowballvalley",
+  "audience": "action"
  }
 ]
