@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-CAVzauYo.js","assets/index-D1JY6Kvo.js","assets/index-DxGv6Kkk.css"])))=>i.map(i=>d[i]);
-import{i as e,t}from"./index-D1JY6Kvo.js";var n=e(`TextToSpeech`,{web:()=>t(()=>import(`./web-CAVzauYo.js`).then(e=>new e.TextToSpeechWeb),__vite__mapDeps([0,1,2]))});`speechSynthesis`in window&&window.speechSynthesis;export{n as TextToSpeech};
