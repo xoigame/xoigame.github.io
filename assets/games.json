@@ -301,6 +301,18 @@
   "released": "2026-11-25"
  },
  {
+  "slug": "comet-keeper",
+  "name": "Comet Keeper: Brick Breaker",
+  "genre": "Arcade · Brick breaker",
+  "status": "Coming soon",
+  "description": "Aim, bounce and blast! Launch comets through squishy jellies, fuse comets, beat giant bosses and keep your little planet safe.",
+  "image": "/assets/games/comet-keeper-hero.jpg",
+  "accent": "#7b4fe0",
+  "playUrl": "",
+  "package": "com.xoigame.cometkeeper",
+  "audience": "action"
+ },
+ {
   "slug": "bug-parade",
   "name": "Bug Parade: Garden Spray",
   "genre": "Arcade · One-thumb shooter",
