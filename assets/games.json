@@ -279,13 +279,20 @@
   "name": "Sandy Pop: Color Sand Puzzle",
   "genre": "Sand puzzle · Relaxing",
   "status": "Available now",
-  "description": "Drop colorful blocks that melt into flowing sand, link one color wall to wall and pop giant chain reactions. 300 calm levels, free undo and hints.",
+  "description": "Drop colorful blocks that melt into flowing sand, link one color wall to wall and pop giant chain reactions. 300 levels, a new twist every 10, plus Endless Dunes.",
   "image": "/assets/games/sandy-pop-hero.jpg",
   "accent": "#f0803c",
   "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.sandypop",
   "package": "com.xoigame.sandypop",
   "audience": "puzzle",
-  "released": "2026-11-20"
+  "released": "2026-11-20",
+  "play": {
+   "url": "/play/?g=sandy-pop",
+   "size": "Instant",
+   "orientation": "portrait",
+   "demo": true,
+   "icon": "/assets/games/sandy-pop-icon.png"
+  }
  },
  {
   "slug": "duckling-rush",
