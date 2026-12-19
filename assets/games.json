@@ -394,5 +394,16 @@
   "accent": "#4aa8e8",
   "package": "com.xoigame.snowballvalley",
   "audience": "action"
+ },
+ {
+  "slug": "sand-layers",
+  "name": "Sand Layers: Sand Art Puzzle",
+  "genre": "Puzzle · Sand art",
+  "status": "In development",
+  "description": "Pour flowing colored sand into a glass bottle to recreate the picture. Tilt the jar, build dunes, waves and snowy peaks, then flip it to reveal your sand art. 30 levels across 3 regions, daily art and a weekly tower.",
+  "image": "/assets/games/sand-layers-hero.jpg",
+  "accent": "#e46a8c",
+  "package": "com.xoigame.sandlayers",
+  "audience": "puzzle"
  }
 ]
