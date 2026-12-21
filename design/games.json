@@ -1,0 +1,551 @@
+[
+ {
+  "slug": "ant-convoy",
+  "name": "AntConvoy",
+  "stage": "`production`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "arrow-escape",
+  "name": "Arrow Escape: Tap Away Puzzle",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Arrow puzzle · Casual"
+ },
+ {
+  "slug": "balance-it",
+  "name": "Balance It",
+  "stage": "`production` GĐ3 — 3 vùng 30 màn chơi được, 4 món ID thật; chờ art ChatGPT + icon.",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "bolt-pop",
+  "name": "Bolt Pop: Unscrew Puzzle",
+  "stage": "",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Screw puzzle · Casual"
+ },
+ {
+  "slug": "boo-hotel",
+  "name": "Boo Hotel",
+  "stage": "`vertical-slice`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "bug-parade",
+  "name": "Bug Parade: Garden Spray",
+  "stage": "`production` (1.0 đã gửi duyệt Play 2026-11-21)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Arcade · One-thumb shooter"
+ },
+ {
+  "slug": "comet-keeper",
+  "name": "Comet Keeper: Brick Breaker",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Arcade · Brick breaker"
+ },
+ {
+  "slug": "dabble-prints",
+  "name": "DabblePrints",
+  "stage": "`vertical-slice` (30 màn chơi được bằng hình tạm; art/meta/phát hành chưa làm)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "domino-payoff",
+  "name": "Domino Payoff",
+  "stage": "`prototype` — một trong 8 ý \"hook 3 giây\" chạy song song (2026-12-18).",
+  "updated": "2026-12-21",
+  "source": "Docs/GAME-BRIEF.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "duckling-rush",
+  "name": "Duckling Rush: Gate Crowd",
+  "stage": "`production` (0.1.0 sẵn sàng gửi duyệt Play 2026-11-25)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Arcade · Crowd runner"
+ },
+ {
+  "slug": "echo-knight",
+  "name": "Echo Knight",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "ember-anvil",
+  "name": "EmberAnvil",
+  "stage": "`content-complete-placeholder-art` (4 vùng × 12 màn có luật/nhạc/chart/SFX/VFX, art còn hình tạm)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "fist-of-ages",
+  "name": "FistOfAges",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "fix-flip-shop",
+  "name": "FixFlipShop",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 2,
+  "genre": ""
+ },
+ {
+  "slug": "fold-world",
+  "name": "Fold World",
+  "stage": "`vertical-slice`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "fruity-blast",
+  "name": "Fruity Blast: Fruit Pop Puzzle",
+  "stage": "`production`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Fruit pop puzzle · Relaxing"
+ },
+ {
+  "slug": "gravity-courier",
+  "name": "Gravity Courier",
+  "stage": "`production`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "grow-shrink",
+  "name": "Grow & Shrink",
+  "stage": "`alpha` — đủ 3 vùng 30 màn, đủ 4 món bắt buộc + IAP dùng ID thật, có AAB ký; **art vẫn là hình khối code**",
+  "updated": "2026-12-21",
+  "source": "Docs/BRIEF.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "heist-tower",
+  "name": "Heist Tower",
+  "stage": "`vertical-slice` (code M0–M2 xong, chờ art ChatGPT + dịch vụ thật)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "honey-hollow",
+  "name": "HoneyHollow",
+  "stage": "`prototype` — M0 xong (thiết kế + lõi C# thuần + BalanceSim), M1 chưa bắt đầu.",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "kingdom-in-a-bottle",
+  "name": "Kingdom in a Bottle",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "lantern-bay",
+  "name": "LanternBay",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "last-tower",
+  "name": "Last Tower: Monster Siege",
+  "stage": "",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 3,
+  "genre": "Archery · Tower defense"
+ },
+ {
+  "slug": "marble-rush",
+  "name": "Marble Rush: Quick Brain Game",
+  "stage": "",
+  "updated": "2026-12-21",
+  "source": "Docs/OVERHAUL-PLAN.md",
+  "missing": 1,
+  "genre": "Brain training · Reflex puzzle"
+ },
+ {
+  "slug": "math-buddy",
+  "name": "Math Buddy: Fun Math for Kids",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/Design.md",
+  "missing": 3,
+  "genre": "Kids learning · Math"
+ },
+ {
+  "slug": "melt-rescue",
+  "name": "Melt Rescue",
+  "stage": "`production`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "merge-lighthouse",
+  "name": "MergeLighthouse",
+  "stage": "`prototype` (M0 xong; **M1 xong 2026-12-08**, commit 3cd31b3: lớp Unity merge mới, Rover đã xoá)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "number-hunt",
+  "name": "Number Hunt: Find the Number",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Number puzzle · Brain training"
+ },
+ {
+  "slug": "odd-golf",
+  "name": "Odd Golf",
+  "stage": "`vertical-slice` — chơi được 45 hố/3 vùng/3 trùm bằng art placeholder.",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "pinball-crawl",
+  "name": "Pinball Crawl",
+  "stage": "`prototype` (gameplay đủ 3 vùng, art placeholder)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "pocket-volcano",
+  "name": "Pocket Volcano",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "purr-quilt",
+  "name": "Purr Quilt: Cat Logic Puzzle",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Logic puzzle · Cozy"
+ },
+ {
+  "slug": "puzzle-box",
+  "name": "Puzzle Box: Daily Brain Mix",
+  "stage": "`production` (bản 1.0 gửi duyệt App Store)",
+  "updated": "2026-12-21",
+  "source": "hub docs/design-sources/puzzle-box.md",
+  "missing": 0,
+  "genre": "Puzzle collection · Daily"
+ },
+ {
+  "slug": "rainbow-rover",
+  "name": "RainbowRover",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "rain-garden",
+  "name": "RainGarden",
+  "stage": "`production`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": ""
+ },
+ {
+  "slug": "ring-sort",
+  "name": "Ring Sort: Color Hoop Puzzle",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Color sort puzzle · Casual"
+ },
+ {
+  "slug": "rooftop-last-stand",
+  "name": "Rooftop Last Stand",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Zombie shooter · Wave defense"
+ },
+ {
+  "slug": "rune-scribe",
+  "name": "Rune Scribe",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "sand-layers",
+  "name": "Sand Layers",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "sandy-pop",
+  "name": "Sandy Pop: Color Sand Puzzle",
+  "stage": "`production` (Play 2026-11-20)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Sand puzzle · Relaxing"
+ },
+ {
+  "slug": "shatter-point",
+  "name": "Shatter Point",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "skywhale-caravan",
+  "name": "Skywhale Caravan",
+  "stage": "`vertical-slice` (vùng 1 + trùm Gale Ray); không gắn bộ khung stickman.",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "slide-home",
+  "name": "Slide Home: Color Block Puzzle",
+  "stage": "",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 2,
+  "genre": "Block puzzle · Relaxing"
+ },
+ {
+  "slug": "snowball-valley",
+  "name": "Snowball Valley: Penguin Roll",
+  "stage": "`production` (0.2.0 đủ tính năng, chờ art thật)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Arcade · Snowball roller"
+ },
+ {
+  "slug": "star-dial",
+  "name": "Star Dial: Rotate Ring Puzzle",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 2,
+  "genre": "Rotate puzzle · Relaxing"
+ },
+ {
+  "slug": "stick-horde-3d",
+  "name": "StickHorde3D",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 3,
+  "genre": ""
+ },
+ {
+  "slug": "stickman-archer-duel",
+  "name": "Stickman Archer Duel: Bow War",
+  "stage": "`prototype` (đã phát hành bản 1.0/1.0.1; thực tế vận hành live)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Turn-based archery"
+ },
+ {
+  "slug": "stickman-block-defense",
+  "name": "Stickman Block Defense",
+  "stage": "",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Block puzzle · Castle defense"
+ },
+ {
+  "slug": "stickman-gladiator",
+  "name": "StickmanGladiator",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": ""
+ },
+ {
+  "slug": "stickman-merge-army",
+  "name": "StickmanMergeArmy",
+  "stage": "`prototype` — phạm vi thiết kế nâng lên bản ra mắt (đủ 7 trụ, QC thưởng + xen kẽ + IAP); thứ tự code: vòng cốt lõi → CỔNG VUI (M3) → meta + kiếm tiền.",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "stickman-survivor",
+  "name": "StickmanSurvivor",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "hub docs/design-sources/stickman-survivor.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "stickman-three-kingdoms",
+  "name": "StickmanThreeKingdoms",
+  "stage": "`vertical-slice`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "stickman-warlords",
+  "name": "StickmanWarlords",
+  "stage": "`vertical-slice` (đủ tính năng game hoàn chỉnh; còn art thật + đo máy thật + ID QC thật)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 1,
+  "genre": ""
+ },
+ {
+  "slug": "stick-siege",
+  "name": "StickSiege",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "the-judge",
+  "name": "TheJudge",
+  "stage": "`vertical-slice` (GĐ3 2026-12-19; art còn placeholder)",
+  "updated": "2026-12-21",
+  "source": "Docs/GameBrief.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "tide-solitaire",
+  "name": "TideSolitaire",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": ""
+ },
+ {
+  "slug": "tile-express",
+  "name": "Tile Express: Mosaic Train",
+  "stage": "",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Mosaic puzzle · Relaxing"
+ },
+ {
+  "slug": "titan-rampage",
+  "name": "TitanRampage",
+  "stage": "`vertical-slice` (tác giả chốt 2026-11-14: game LỚN, không phải mini — chuẩn chất lượng thương mại)",
+  "updated": "2026-12-21",
+  "source": "hub docs/design-sources/titan-rampage.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "trace-buddy",
+  "name": "Trace Buddy: ABC & 123 Tracing",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "hub docs/design-sources/trace-buddy.md",
+  "missing": 0,
+  "genre": "Kids learning · Handwriting"
+ },
+ {
+  "slug": "wool-bloom",
+  "name": "Wool Bloom: Unravel Yarn Art",
+  "stage": "",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 1,
+  "genre": "Yarn puzzle · Cozy"
+ },
+ {
+  "slug": "word-orchard",
+  "name": "WordOrchard",
+  "stage": "`prototype`",
+  "updated": "2026-12-21",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ }
+]

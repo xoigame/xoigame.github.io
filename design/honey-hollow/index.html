@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HoneyHollow — Game Design + Kỹ thuật · XOI GAME</title>
+<meta name="theme-color" content="#11120f"><link rel="icon" href="/assets/brand.png">
+<link rel="stylesheet" href="/assets/site.css?v=arcade-20261109">
+<link rel="stylesheet" href="/design/design.css?v=20261221">
+</head>
+<body>
+<!-- SINH TỰ ĐỘNG bởi GameDevHub tools/gdh_designweb.py — đừng sửa tay, sửa Docs/GameDesign.md của game rồi chạy lại. -->
+<header class="site-header"><div class="wrap"><a class="brand" href="/" aria-label="XOI GAME"><img class="brand-mark" src="/assets/brand.png" width="42" height="42" alt="">XOI GAME</a><nav class="nav" aria-label="Điều hướng"><a href="/design/">Mục lục design</a><a class="nav-cta" href="/">Trang chủ</a></nav></div></header>
+<main id="main" class="wrap dz">
+<div class="dz-hero"><div><p class="eyebrow">GAME DESIGN + KỸ THUẬT</p><h1>HoneyHollow</h1><p class="dz-lead">Trồng hoa quanh tổ ong trên đồng cỏ lục giác, đặt hai loài khác nhau cạnh nhau để ong lai ra hoa mới, xếp theo dự báo thời tiết, chặn sâu bọ bằng cây xua, rồi giao mật cho dân làng để hồi sinh thung lũng Honey Hollow.</p><ul class="dz-chips"><li>Android</li><li>iOS (iPhone)</li><li>Màn dọc</li></ul></div></div><nav class="dz-toc" aria-label="Mục"><a href="#tong-quan">Tổng quan</a><a href="#game-design">Game design</a><a href="#ky-thuat">Kỹ thuật</a><a href="#so-do">Số đo</a><a href="#nhat-ky">Nhật ký</a></nav><section id="tong-quan"><h2>Tổng quan</h2>
+<div class="dz-table"><table><thead><tr><th>Mục</th><th>Giá trị</th></tr></thead><tbody><tr><td>Trạng thái</td><td>`prototype` — M0 xong (thiết kế + lõi C# thuần + BalanceSim), M1 chưa bắt đầu.</td></tr><tr><td>Phiên bản</td><td>0.1.0 (Android code 1)</td></tr><tr><td>Nền tảng</td><td>Android, iOS (iPhone)</td></tr><tr><td>Mã gói</td><td>com.xoigame.honeyhollow · 2</td></tr><tr><td>Link</td><td>chưa có</td></tr><tr><td>Thư mục</td><td><code>E:/Project/HoneyHollow</code></td></tr></tbody></table></div>
+</section>
+<section id="game-design"><h2>Game design</h2>
+<p class="dz-note">Nguồn: <code>Docs/GameDesign.md</code>. Bảng dưới đo độ phủ các mục bắt buộc (convention hub 2026-12-21) theo tiêu đề trong tài liệu.</p><div class="dz-table"><table><thead><tr><th>Mục bắt buộc</th><th>Trong tài liệu</th></tr></thead><tbody><tr><td>Vòng lặp cốt lõi</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>≥4 cơ chế + tương tác chéo</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Vùng / trùm / set-piece</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Bảng màn → nét mới</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Đường cong độ khó</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Meta + chơi lại + LiveOps</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>FTUE</td><td>~ có nhắc, chưa có mục riêng</td></tr><tr><td>Kiếm tiền (QC, IAP)</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Art, âm thanh, bản sắc UI</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr></tbody></table></div><h3>Tài liệu thiết kế</h3>
+<h3>Honey Hollow — Game Bible (M0)</h3>
+<blockquote>Sim nông trại nuôi ong 2D dọc, casual app rời (Android + iOS iPhone/iPad), chữ tiếng Anh, toàn cầu, trẻ em + người lớn tuổi. Brief gốc: <code>GameDevHub/inbox/brief-honey-hollow-2026-12-08.md</code>. Hợp đồng lõi: <code>Docs/CoreSpec.md</code>. Số đo: <code>Docs/BalanceReport-M0.txt</code>. Giai đoạn: <strong>prototype — M0 xong (thiết kế + lõi + BalanceSim)</strong>. Lớp Unity vẫn là khung FixFlipShop, viết lại ở M1.</blockquote>
+<h4>1. Một câu</h4>
+<p>Trồng hoa quanh tổ ong trên đồng cỏ lục giác, đặt hai loài khác nhau cạnh nhau để ong lai ra hoa mới, xếp theo dự báo thời tiết, chặn sâu bọ bằng cây xua, rồi giao mật cho dân làng để hồi sinh thung lũng Honey Hollow.</p>
+<h4>2. Bản sắc</h4>
+<p>Thung lũng sau hạn hán; linh vật <strong>Bumble</strong> (ong nghệ mập đội mũ rơm) + bà <strong>Nell</strong> trông tổ; phong cách &quot;sổ tay màu nước đồng quê&quot; (vàng mật, xanh cỏ, viền nâu ấm). Không bạo lực: sâu bọ và Hornet Queen bị <strong>xua đi</strong>, không bị giết.</p>
+<h4>2b. Bản sắc giao diện (§0d) — mockup <code>Docs/Mockups/Mockup_v1.png</code>, so sánh <code>Docs/Mockups/Compare_FixFlipShop.png</code></h4>
+<p>Mockup ChatGPT 2026-12-09 (CHỜ tác giả duyệt). Khác FixFlipShop (game khung) ở ≥5 điểm:</p>
+<ol><li>Nền: giấy kem màu nước sáng, khung máy viền nâu mảnh — FixFlipShop nền tối xanh đen, gỗ đậm trong nhà.</li><li>Home: thung lũng ngoài trời (cối xay, nhà tranh, tổ ong) + biển gỗ &quot;DAY 12&quot; giữa màn — FixFlipShop mặt tiền tiệm + thẻ treo PLAY bên phải.</li><li>Hàng nút Home: 4 nút tròn gỗ ở đáy (UPGRADES/ALBUM/VILLAGE/SHOP) — FixFlipShop 3 huy hiệu tròn màu xếp dọc bên phải.</li><li>Màn chơi: lưới lục giác nhìn chéo + giỏ mây đựng chậu + nút tròn END DAY mặt trời — FixFlipShop quầy kệ đồ cũ + 2 thẻ SELL/REPAIR.</li><li>HUD trên: thẻ thời tiết + thẻ đơn giấy da có 3 hoa x/y và thanh tiến độ — FixFlipShop đồng hồ + chấm tiến độ + &quot;Profit Goal&quot;.</li><li>Màn thắng: băng ruy băng &quot;ORDER COMPLETE!&quot; + thẻ hạt lai NEW! + mưa cánh hoa — FixFlipShop máy tính tiền in hoá đơn + mưa xu.</li><li>Linh vật: ong nghệ Bumble đội mũ rơm — FixFlipShop gấu mèo đeo kính bảo hộ.</li></ol>
+<h4>3. Vòng lặp một ngày (~3 phút)</h4>
+<ol><li>Xem dự báo (Sun / Wind / Rain / Heat), đơn của làng, mũi tên đường đi của sâu bọ ở rìa.</li><li>Kéo chậu từ túi đặt lên ô lục giác (thanh tiến độ đơn cập nhật ngay mỗi lần đặt).</li><li>Bấm <strong>End Day</strong>: sâu bay theo mũi tên → hoa nở → ong bay tới bông gần + ngon trước → hũ mật bay về → hạt lai bật ra → sao.</li></ol>
+<h4>4. Cơ chế (đan chéo) — số trong <code>HhFlowerTable</code> / <code>HhUpgrades</code></h4>
+<div class="dz-table"><table><thead><tr><th>Cơ chế</th><th>Luật</th><th>Cắt với</th></tr></thead><tbody><tr><td>Tổ + tầm + sức chứa</td><td>tổ Honey tầm 2, Bumble tầm 1 ×2 mật; tổ phục vụ 4 + Bees bông</td><td>thời tiết (Wind/Rain −1 tầm), Lan chỉ tầm 1</td></tr><tr><td>Cụm cùng loài</td><td>≥2 hàng xóm cùng loài ⇒ +1 (Anh túc +2)</td><td><strong>lai giống</strong> đòi đặt KHÁC loài kề nhau</td></tr><tr><td>Lai giống</td><td>cặp kề khác loài đều có ong ⇒ hạt lai (28 loài thế hệ 1)</td><td>cụm (mất thưởng), đơn có dòng Hybrid</td></tr><tr><td>Thời tiết</td><td>Sun: Oải hương +1 · Wind: tầm −1 · Rain: tầm −1, hoa +1, Oải hương −1 · Heat: Hướng dương +1, Cỏ ba lá −1</td><td>chọn loài nào cho đơn</td></tr><tr><td>Sâu bọ + cây xua</td><td>sâu đi thẳng theo mũi tên, ăn ≤3 bông; Mint/Marigold trong 1 ô xua; Thistle chặn tại chỗ</td><td>cây xua chiếm ô của hoa; Marigold +1 mật hoa kề</td></tr><tr><td>Địa hình</td><td>đá, ao (Chuông xanh +1/ao), băng (hoa = 0 nếu không kề đèn)</td><td>ô quý hiếm hơn</td></tr><tr><td>Đơn + xưởng</td><td>đơn 2–4 loài + Any + Hybrid; mật dư → xưởng (2 xu/hũ)</td><td>quyết định trồng loài nào, bao nhiêu</td></tr><tr><td>Nâng cấp 4 nhánh</td><td>Range (hết bị gió cấp 2, +1 tầm cấp 4) · Bees (+1 ong) · Yield (+1 hũ/2 cấp) · Guard (sâu ăn ít hơn)</td><td>đổi lối xếp</td></tr></tbody></table></div>
+<p>8 loài cho mật: Clover · Lavender · Poppy · Sunflower (che bóng hoa khác loài −1) · Bluebell · Rose (+1 khi kề loài khác) · Thistle · Orchid (4 mật, chỉ cạnh tổ).</p>
+<h4>5. Nhịp khó (chương 10 ngày, 4 mùa lặp)</h4>
+<p>Ngày 1–5 hướng dẫn (ngón tay chỉ) · ngày 5 tinh nhuệ (thêm sâu) · ngày 8 siêu khó (thêm sâu, từ ngày 121 bão) · ngày 10 <strong>Hornet Queen</strong> (cần 2 cây xua; chạm tổ là lấy sạch mật; từ ngày 81 có lính hộ tống, ngày 126 trùm đôi). Đơn = lời giải tham chiếu của bot Smart × độ chặt (<code>HhDayTune</code>, nướng bằng bot Casual) ⇒ ngày nào cũng có lời giải. Thua: mất lượt + không thưởng; QC thưởng cứu đơn trễ (M2).</p>
+<h4>6. Nội dung 150 ngày — 41 thứ mới, khoảng trống lớn nhất 5 ngày</h4>
+<p>Bảng đầy đủ: <code>HhContentTable</code> (ngày + nhãn &quot;NEW!&quot;). Mốc chính: 1 Clover · 3 Lavender · 4 Wind · 6 Pests+Mint · 9 đồng cỏ lớn · 10 Hornet Queen · 11 Poppy · 13 tổ thứ 2 · 15 Rain · 18 đơn hạt lai · 21 Sunflower · 23 đá · 26 Marigold · 29 Heat · 31 băng + đèn · 34 Bumblebee · 37 đơn Any · 41 Bluebell + ao · 46 tổ thứ 3 · 51 Rose · 56 2 hạt lai · 61 Thistle · 66 sâu hai phía · 71 Orchid · 76 hai tổ ong nghệ · 81 trùm có hộ tống · 86 ao đóng băng · 91 3 hạt lai · 96 5 loài · 101 Grand Meadow (61 ô) · 106 tổ thứ 4 · 111 đơn vàng · 116 sâu đêm · 121 ngày bão · 126 trùm đôi · 131 giống ong trộn · 136 mê cung đèn · 141 đơn chuyên gia · 146 Final Harvest.</p>
+<h4>7. Meta + lý do quay lại (M2 — chưa có code)</h4>
+<p>Sửa làng 8 công trình × 3 cấp (chỗ tiêu xu — hiện kinh tế dư, xem §9) · album 28 hoa lai (thế hệ 2 ở M2) + 2 giống ong · chợ phiên ngày (<code>HhDayGen.Market</code>, seed theo ngày lịch) · Hội chợ cuối tuần (bảng với bot theo seed tuần) · streak tưới · lễ hội mùa 4 tuần/lần · đồng cỏ nhà sinh mật khi vắng (trần 8 giờ).</p>
+<h4>8. Kiếm tiền</h4>
+<p>Theo brief §5c + convention hub 2026-12-04 (rewarded ≤20/ngày; xen kẽ chỉ ở NEXT sau thắng, miễn 10 ngày đầu; IAP starter/no_ads_bundle/gems ×5/Beekeeper Pass/trang trí; trẻ em sau cổng phụ huynh; không bán thứ ngẫu nhiên).</p>
+<h4>9. QUALITY BAR — số đo M0 (BalanceSim, 2026-12-08)</h4>
+<p>Lệnh: <code>dotnet run -c Release --project Tools/BalanceSim -- --verify</code> (≈7 s). Bot: <strong>Random</strong> · <strong>Casual</strong> (tham lam một bước + mẹo gom cụm, đặt bừa 10% ở 5 ngày hướng dẫn, 30% ở ngày 6 giảm dần tới 15% ở ngày 150 — <em>giả định tay nghề tăng theo tiến độ, phải đo lại bằng phễu thật</em>) · <strong>Smart</strong> (tham lam + leo đồi, 3 lần khởi đầu).</p>
+<div class="dz-table"><table><thead><tr><th>#</th><th>Tiêu chí</th><th>Ngưỡng</th><th>Đo được</th><th>Kết quả</th></tr></thead><tbody><tr><td>3</td><td>Thắng lần đầu (Casual, 128 lượt/ngày, 150 ngày)</td><td>Hướng dẫn ≥95% · thường 70–92% · tinh nhuệ 60–82% · siêu khó/trùm 45–68%; ≥80% số ngày trong dải</td><td>97.7% · 80.6% · 68.8% · 56.3% / 61.7%; 87.3% trong dải</td><td>PASS</td></tr><tr><td>4</td><td>Smart − Random ≥ 25 điểm %</td><td>≥70% ngày 1–40</td><td>40/40 (mức nâng cấp tham chiếu); 28/40 ở mức tối đa</td><td>PASS</td></tr><tr><td>7</td><td>Chợ phiên 365 seed</td><td>0 bất khả thi, HINT trượt ≤1%</td><td>0/365 · 1/365</td><td>PASS</td></tr><tr><td>8</td><td>Thứ mới mỗi ≤10 ngày tới 150</td><td>≤10</td><td>5 ngày, 41 thứ mới</td><td>PASS</td></tr><tr><td>9</td><td>F2P qua 40 ngày</td><td>trung vị ≤14 ngày thật</td><td>trung vị 7 (p10 7 · p90 9), 7 lượt/ngày + 16 giờ offline</td><td>PASS</td></tr></tbody></table></div>
+<p>Dải Q3 khác brief (&quot;6–9: 70–85%&quot;) — đã viết lại theo <strong>loại ngày</strong> cho đo được; ghi ở đây là bản chính thức.</p>
+<p><strong>Điểm yếu đo được (việc của M1/M2, KHÔNG che):</strong></p>
+<ul><li>27/150 ngày chạm sàn độ chặt 45% (đơn đã nhỏ mà Casual vẫn dưới mục tiêu): 11, 12, 60 và phần lớn ngày 74–149 — về cấu trúc quá khó với người chơi thường (nhiều sâu, đồng cỏ 61 ô, Orchid/Bumble). Cần soi từng ngày, giảm sâu/đổi luật trước khi nhân rộng.</li><li>Q4 quá dễ PASS vì Random đặt cả vào ô ngoài tầm tổ; thước đo có ý nghĩa hơn là <strong>Casual − Random</strong> và A/B tắt từng kỹ năng của Smart (bài học MergeLighthouse) — chưa làm.</li><li>Q9: tiến độ bị giới hạn bởi số lượt chơi chứ không bởi kinh tế (người chơi mua dư nâng cấp: 15 cấp so với 13 tham chiếu) ⇒ chưa có chỗ tiêu xu. Sửa làng (M2) là chỗ tiêu; đo lại Q9 sau đó, thêm sàn &quot;không quá dễ&quot;.</li><li>Đo lường thật (D1 ≥35%, phiên ≥8 phút) chỉ có sau khi phát hành thử.</li></ul>
+<h4>10. Mốc tiếp</h4>
+<ul><li><strong>M1</strong> — xoá <code>Runtime/Legacy/ShopCore</code>, viết lớp Unity: Home → ngày (lưới lục giác, kéo thả, mũi tên sâu, preview đơn) → End Day (chiếu <code>HhDayResult</code>) → kết quả → Home; 3 mockup art cho tác giả duyệt (ChatGPT; ~250 hình — Banana chỉ khi tác giả cho phép).</li><li><strong>M2</strong> — slice mùa Spring 10 ngày đủ art + âm thanh + Hornet Queen + chợ phiên + Shop/IAP test + sửa làng.</li><li><strong>M3</strong> — đủ 4 mùa, Hội chợ tuần, Pass, Firebase phễu, AdMob/IAP thật, promo đủ bộ.</li></ul>
+</section>
+<section id="ky-thuat"><h2>Kỹ thuật</h2>
+<h3>Nền tảng</h3><div class="dz-table"><table><thead><tr><th>Mục</th><th>Giá trị</th></tr></thead><tbody><tr><td>Unity</td><td>6000.6.8f1</td></tr><tr><td>Gắn bộ khung stickman (core)</td><td>không</td></tr><tr><td>Build Android</td><td>min SDK 26 · target SDK 0 · IL2CPP</td></tr><tr><td>Build iOS</td><td>iPhone</td></tr><tr><td>Hiệu năng (FPS đặt trong code)</td><td>60</td></tr><tr><td>Quy mô code</td><td>130 file C# · 17,378 dòng · 10 file test · gốc Assets/_Game</td></tr></tbody></table></div>
+<h4>Package chính</h4><ul class="dz-chips"><li><code>com.google.ads.mobile</code> 11.3.0</li><li><code>com.google.firebase.analytics</code> (local/git)</li><li><code>com.google.firebase.app</code> (local/git)</li><li><code>com.google.firebase.crashlytics</code> (local/git)</li><li><code>com.unity.2d.sprite</code> 1.0.0</li><li><code>com.unity.inputsystem</code> 1.20.0</li><li><code>com.unity.mobile.notifications</code> 2.4.3</li><li><code>com.unity.pipeline</code> 0.10.0-exp.1</li><li><code>com.unity.purchasing</code> 5.4.2</li><li><code>com.xoi.ads</code> (local/git)</li><li><code>com.xoi.analytics</code> (local/git)</li><li><code>com.xoi.build</code> (local/git)</li><li><code>com.xoi.iap</code> (local/git)</li><li><code>com.xoi.moregames</code> (local/git)</li><li><code>com.xoi.retention</code> (local/git)</li><li><code>com.xoi.review</code> (local/git)</li><li><code>com.xoi.webplay</code> (local/git)</li></ul>
+<h3>Sơ đồ module</h3><p class="dz-note">Mỗi khối là một thư mục code; mũi tên = module này dùng class của module kia (quét tự động từ code thật).</p><div class="dz-grid"><div class="dz-card"><h4>Runtime</h4><p class="dz-note">112 file · 13,694 dòng</p><p><code>HhEndDayShow</code> · <code>HhMeadowView</code> · <code>HhUi</code> · <code>HhFeel</code> · <code>Fall</code> · <code>ComboPop</code></p><p><span class="dz-arrow">→ dùng</span> Editor</p></div><div class="dz-card"><h4>Tests</h4><p class="dz-note">10 file · 2,516 dòng</p><p><code>HhRunTests</code> · <code>HhMetaTests</code> · <code>HhAutopilot</code> · <code>HhScreenshotTour</code> · <code>Rig</code> · <code>HhMetaRetentionTests</code></p><p><span class="dz-arrow">→ dùng</span> Editor, Runtime</p></div><div class="dz-card"><h4>Editor</h4><p class="dz-note">8 file · 1,168 dòng</p><p><code>HhProjectSetup</code> · <code>HhBuildAndroid</code> · <code>HhMonetizationAssets</code> · <code>HhArtSync</code> · <code>HhSceneBuilder</code> · <code>HhAudioImport</code></p><p><span class="dz-arrow">→ dùng</span> Runtime</p></div></div>
+<h3>Các hệ chính</h3><p class="dz-note">File lớn nhất (không tính Editor).</p><div class="dz-table"><table><thead><tr><th>Class</th><th>Loại</th><th>Dòng</th><th>File / ghi chú</th></tr></thead><tbody><tr><td><code>HhRunTests</code></td><td>class</td><td>673</td><td><code>Assets/_Game/Scripts/Tests/EditMode/HhRunTests.cs</code><br>HhRun (một lượt chơi một ngày) + HhUpgradeBank, chạy EditMode. Dùng khoá PlayerPrefs riêng, xoá sau mỗi test — không đụng save thật. Mọi ngày dùng spec chiến dịch tất định (HhDayGe</td></tr><tr><td><code>HhEndDayShow</code></td><td>MonoBehaviour</td><td>594</td><td><code>Assets/_Game/Scripts/Runtime/UI/HhEndDayShow.cs</code><br>Màn &quot;cuối ngày&quot; ~3–4 s chiếu lại kết toán đã chốt (HhRun.EndDay → HhDayResult đầy đủ): sâu bò theo đường báo trước, bông bị ăn héo → bông có mật nảy → ong bay từ tổ ServedBy[c] tới</td></tr><tr><td><code>HhMeadowView</code></td><td>MonoBehaviour</td><td>591</td><td><code>Assets/_Game/Scripts/Runtime/UI/HhMeadowView.cs</code><br>Vẽ đồng cỏ lục giác của ngày đang chơi (đỉnh nhọn, theo &lt;see cref=&quot;HhHexLayout&quot;/&gt;) vừa khung dọc mọi tỉ lệ 4:3 → 19.5:9. Ba lớp: ô (RawImage lục giác nhuộm theo địa hình) → chấm đư</td></tr><tr><td><code>HhUi</code></td><td>class</td><td>585</td><td><code>Assets/_Game/Scripts/Runtime/UI/HhUi.cs</code><br>Bộ dựng uGUI bằng code cho Honey Hollow. Sprite bo góc/tròn/sao sinh lúc chạy (placeholder đến khi có art giấy cắt 9-slice thật).</td></tr><tr><td><code>HhFeel</code></td><td>MonoBehaviour</td><td>467</td><td><code>Assets/_Game/Scripts/Runtime/UI/HhFeel.cs</code><br>Hiệu ứng &quot;sống&quot; dùng chung: chữ khen GREAT!/AMAZING! leo thang theo tầng x5/x10/x20 (bảng Tier: màu + chữ to dần + hạt nhiều dần + âm cao dần; pool 4), confetti sao (pool 40), xu b</td></tr><tr><td><code>HhMetaTests</code></td><td>class</td><td>403</td><td><code>Assets/_Game/Scripts/Tests/EditMode/HhMetaTests.cs</code><br>Save / ví / thắng màn / luật quảng cáo xen kẽ / mời đánh giá. Dùng khoá PlayerPrefs riêng, xoá sau mỗi test — không đụng save thật. Giờ quảng cáo dùng đồng hồ giả (HhAds.UtcNow) nê</td></tr><tr><td><code>HhShopPopup</code></td><td>MonoBehaviour</td><td>389</td><td><code>Assets/_Game/Scripts/Runtime/UI/HhShopPopup.cs</code><br>Shop Honey Hollow, từ trên xuống: 1. chip xu; 2. BANNER STARTER PACK (chỉ dựng khi chưa mua): vầng sáng + tia xoay, 4 món (NO ADS · 3 HEART · 2 BOOST · 800 xu), nút giá &quot;thở&quot;; 3. h</td></tr><tr><td><code>HhFieldHud</code></td><td>MonoBehaviour</td><td>382</td><td><code>Assets/_Game/Scripts/Runtime/UI/HhFieldHud.cs</code><br>HUD màn ngày (bố cục theo màn giữa Mockup_v1): hàng trên HOME · &quot;DAY n&quot; + loại ngày · HELP; dưới đó thẻ THỜI TIẾT (trái) + thẻ ĐƠN (phải: mỗi dòng loài icon + &quot;có/cần&quot; từ HhRun.Pre</td></tr><tr><td><code>HhAudio</code></td><td>MonoBehaviour</td><td>376</td><td><code>Assets/_Game/Scripts/Runtime/App/HhAudio.cs</code><br>Âm thanh &quot;ĐỒ CHƠI GỖ&quot;: gõ gỗ, lạch cạch, pop nhỏ — không tiếng điện tử chói. Hai phần: · SFX: bất kỳ đâu gọi &lt;c&gt;HhAudio.Play(HhSfx.X, pitch)&lt;/c&gt; (tĩnh, không cần giữ tham chiếu). C</td></tr><tr><td><code>HhSolver</code></td><td>class</td><td>311</td><td><code>Assets/_Game/Scripts/Runtime/Core/HhSolver.cs</code><br>Bot / HINT. Ba chính sách dùng chung một API để BalanceSim đo &quot;xếp khôn thắng xếp bừa&quot;: Random (bừa) · Casual (người chơi thường: tham lam một bước có nhiễu epsilon) · Smart (tham </td></tr><tr><td><code>HhDayGen</code></td><td>class</td><td>295</td><td><code>Assets/_Game/Scripts/Runtime/Core/HhDayGen.cs</code><br>Sinh một ngày từ (ngày, loại, seed, độ chặt đơn, mức nâng cấp tham chiếu). Tất định. Đơn được đặt từ LỜI GIẢI THAM CHIẾU của bot Smart trên chính đồng cỏ đó × độ chặt (phần nghìn) </td></tr><tr><td><code>HhHomeScreen</code></td><td>MonoBehaviour</td><td>292</td><td><code>Assets/_Game/Scripts/Runtime/UI/HhHomeScreen.cs</code><br>Màn Home (HhScreen.Menu, GameObject &quot;Menu&quot;): thanh trên (Settings + xu), biển tên HONEY HOLLOW, Bumble nhún nhảy, nút lớn &quot;DAY n&quot; (GameObject &quot;Btn_PLAY&quot;) và hàng 4 nút tròn đáy UPG</td></tr><tr><td><code>HhAutopilot</code></td><td>class</td><td>286</td><td><code>Assets/_Game/Scripts/Tests/PlayMode/HhAutopilot.cs</code><br>Autopilot cho test PlayMode: chơi một ngày qua ĐÚNG đường mà người chơi đi — HhNav.StartDay → đặt/cất chậu bằng HhRun theo NextHint → bấm nút &quot;Btn_END DAY&quot; (không thấy nút mới gọi </td></tr><tr><td><code>HhScreenshotTour</code></td><td>class</td><td>258</td><td><code>Assets/_Game/Scripts/Tests/PlayMode/HhScreenshotTour.cs</code><br>TOUR CHỤP MÀN (để NHÌN): Home → ngày 1 (đồng cỏ trống → xếp đủ chậu → Kết quả thắng) → ngày 10 trùm (xếp đủ chậu). Ảnh: Logs/Tour/&amp;lt;tên test&amp;gt;/NN_&amp;lt;tên&amp;gt;.png (1080x1920 và </td></tr></tbody></table></div>
+<h3>Dữ liệu</h3><ul><li>ScriptableObject: <code>HhArt</code></li><li>4 file <code>.asset</code> trong Assets/_Game</li><li>JSON: <code>Assets/Resources</code> (1)</li></ul>
+<h3>Sinh màn / BalanceSim</h3><p>Chưa thấy file BalanceSim / mô phỏng trong code.</p><p class="dz-note">Báo cáo: <code>BalanceReport-FTUE.txt</code>, <code>BalanceReport-M0.txt</code> (xem mục Số đo).</p>
+<h3>SDK</h3><p class="dz-note">Dò theo API gọi trong code; không ghi ID/khoá.</p><div class="dz-table"><table><thead><tr><th>SDK</th><th>Dấu vết trong code</th></tr></thead><tbody><tr><td>AdMob (quảng cáo)</td><td><span class="dz-ok">✓</span> <code>Assets/_Game/Scripts/Editor/HhBuildAndroid.cs</code>, <code>Assets/_Game/Scripts/Editor/HhBuildIos.cs</code></td></tr><tr><td>Firebase Analytics / Crashlytics</td><td><span class="dz-no">✗ chưa thấy trong code</span></td></tr><tr><td>Thông báo cục bộ</td><td><span class="dz-ok">✓</span> <code>Assets/_Game/Scripts/Editor/HhMonetizationAssets.cs</code></td></tr><tr><td>Đánh giá trong app</td><td><span class="dz-ok">✓</span> <code>Assets/_Game/Scripts/Runtime/Monetization/HhReview.cs</code></td></tr><tr><td>IAP (mua trong app)</td><td><span class="dz-no">✗ chưa thấy trong code</span></td></tr><tr><td>Consent UMP / ATT</td><td><span class="dz-ok">✓</span> <code>Assets/_Game/Scripts/Runtime/Monetization/HhAds.cs</code>, <code>Assets/_Game/Scripts/Runtime/Monetization/HhPrivacy.cs</code></td></tr></tbody></table></div>
+<h3>Sự kiện GA4</h3><ul class="dz-chips"><li><code>level</code></li><li><code>max_level</code></li><li><code>more_games_open</code></li><li><code>src</code></li></ul><p class="dz-note"><span class="dz-ok">✓</span> có sự kiện <code>level</code>-* (luật FTUE).</p>
+</section>
+<section id="so-do"><h2>Số đo</h2>
+<p class="dz-note">Chỉ ghi số có thật: mục “Số đo” trong tài liệu của game + báo cáo BalanceSim trong Docs/. Không có thì “chưa đo” — mục tiêu / số chuẩn ngành không tính là số đo.</p><div class="dz-table"><table><thead><tr><th>Chỉ số</th><th>Giá trị / nguồn</th></tr></thead><tbody><tr><td>D1 / D7</td><td><span class="dz-no">chưa đo</span></td></tr><tr><td>Phễu FTUE (mở app → màn 1)</td><td><span class="dz-no">chưa đo</span></td></tr><tr><td>BalanceSim</td><td>BalanceReport-FTUE.txt, BalanceReport-M0.txt</td></tr></tbody></table></div><h3>9. QUALITY BAR — số đo M0 (BalanceSim, 2026-12-08)</h3><p>Lệnh: <code>dotnet run -c Release --project Tools/BalanceSim -- --verify</code> (≈7 s). Bot: <strong>Random</strong> · <strong>Casual</strong> (tham lam một bước + mẹo gom cụm, đặt bừa 10% ở 5 ngày hướng dẫn, 30% ở ngày 6 giảm dần tới 15% ở ngày 150 — <em>giả định tay nghề tăng theo tiến độ, phải đo lại bằng phễu thật</em>) · <strong>Smart</strong> (tham lam + leo đồi, 3 lần khởi đầu).</p>
+<div class="dz-table"><table><thead><tr><th>#</th><th>Tiêu chí</th><th>Ngưỡng</th><th>Đo được</th><th>Kết quả</th></tr></thead><tbody><tr><td>3</td><td>Thắng lần đầu (Casual, 128 lượt/ngày, 150 ngày)</td><td>Hướng dẫn ≥95% · thường 70–92% · tinh nhuệ 60–82% · siêu khó/trùm 45–68%; ≥80% số ngày trong dải</td><td>97.7% · 80.6% · 68.8% · 56.3% / 61.7%; 87.3% trong dải</td><td>PASS</td></tr><tr><td>4</td><td>Smart − Random ≥ 25 điểm %</td><td>≥70% ngày 1–40</td><td>40/40 (mức nâng cấp tham chiếu); 28/40 ở mức tối đa</td><td>PASS</td></tr><tr><td>7</td><td>Chợ phiên 365 seed</td><td>0 bất khả thi, HINT trượt ≤1%</td><td>0/365 · 1/365</td><td>PASS</td></tr><tr><td>8</td><td>Thứ mới mỗi ≤10 ngày tới 150</td><td>≤10</td><td>5 ngày, 41 thứ mới</td><td>PASS</td></tr><tr><td>9</td><td>F2P qua 40 ngày</td><td>trung vị ≤14 ngày thật</td><td>trung vị 7 (p10 7 · p90 9), 7 lượt/ngày + 16 giờ offline</td><td>PASS</td></tr></tbody></table></div>
+<p>Dải Q3 khác brief (&quot;6–9: 70–85%&quot;) — đã viết lại theo <strong>loại ngày</strong> cho đo được; ghi ở đây là bản chính thức.</p>
+<p><strong>Điểm yếu đo được (việc của M1/M2, KHÔNG che):</strong></p>
+<ul><li>27/150 ngày chạm sàn độ chặt 45% (đơn đã nhỏ mà Casual vẫn dưới mục tiêu): 11, 12, 60 và phần lớn ngày 74–149 — về cấu trúc quá khó với người chơi thường (nhiều sâu, đồng cỏ 61 ô, Orchid/Bumble). Cần soi từng ngày, giảm sâu/đổi luật trước khi nhân rộng.</li><li>Q4 quá dễ PASS vì Random đặt cả vào ô ngoài tầm tổ; thước đo có ý nghĩa hơn là <strong>Casual − Random</strong> và A/B tắt từng kỹ năng của Smart (bài học MergeLighthouse) — chưa làm.</li><li>Q9: tiến độ bị giới hạn bởi số lượt chơi chứ không bởi kinh tế (người chơi mua dư nâng cấp: 15 cấp so với 13 tham chiếu) ⇒ chưa có chỗ tiêu xu. Sửa làng (M2) là chỗ tiêu; đo lại Q9 sau đó, thêm sàn &quot;không quá dễ&quot;.</li><li>Đo lường thật (D1 ≥35%, phiên ≥8 phút) chỉ có sau khi phát hành thử.</li></ul><h3>BalanceReport-FTUE.txt</h3><pre><code>day kind      tight cells pots pests casual random smart | order
+  1 Tutorial    991    18    6     0  99.8%  24.2% 100.0% | Clover×7 [Sun]
+  2 Tutorial    991    18    6     0  99.6%  28.9% 100.0% | Clover×7 [Sun]
+  3 Tutorial    554    18    6     0  98.6%  55.4% 100.0% | Lavender×8 [Sun]
+  4 Tutorial    496    18    6     0 100.0%  53.9% 100.0% | Clover×1 Lavender×2 [Wind]
+  5 Tutorial    496    18    6     0 100.0%  56.2% 100.0% | Clover×1 Lavender×2 [Wind]
+  6 Normal      660    18    9     1  81.2%  29.6% 100.0% | Clover×2 Lavender×7 [Sun]
+  7 Normal      796    18    9     1  84.9%  33.5% 100.0% | Lavender×15 [Sun]
+  8 Normal      728    18    9     1  89.6%  15.6% 100.0% | Clover×1 Lavender×10 [Sun]
+  9 Normal      660    27    9     1  98.2%  61.7% 100.0% | Clover×3 Lavender×3 [Sun]
+ 10 Boss        709    36   10     1  80.4%   0.0% 100.0% | Clover×2 Lavender×4 [Wind]
+ 11 Normal      582    36    9     1  85.1%   9.3% 100.0% | Clover×1 Lavender×6 [Sun]
+ 12 Normal      641    36    9     1  86.7%   4.6% 100.0% | Lavender×12 [Sun]
+ 13 Normal      554    35   14     1  82.2%   0.0% 100.0% | Lavender×8 Poppy×5 [Wind]
+ 14 Normal      641    35   14     1  89.8%   7.0% 100.0% | Lavender×12 Poppy×9 [Sun]
+ 15 Elite       496    35   18     2  93.1%   3.1% 100.0% | Clover×2 Lavender×6 Poppy×2 [Wind]
+ 16 Normal      427    35   20     1  96.2%   4.6% 100.0% | Lavender×2 Poppy×7 [Wind]
+ 17 Normal      660    35   20     1  86.9%   0.0% 100.0% | Lavender×11 Poppy×11 [Wind]
+ 18 SuperHard   592    35   21     2  70.8%   0.0% 100.0% | Clover×2 Lavender×5 Poppy×8 Hybrid×1 [Wind]
+ 19 Normal      660    35   20     1  83.2%   0.7% 100.0% | Clover×1 Poppy×21 Hybrid×1 [Sun]
+ 20 Boss        641    35   21     1  75.1%   0.0% 100.0% | Clover×7 Lavender×1 Poppy×12 Hybrid×1 [Rain]
+ 21 Normal      716    35   19     1  84.3%   6.2% 100.0% | Poppy×10 Sunflower×12 Hybrid×1 [Wind]
+ 22 Normal      664    35   20     1  80.4%   2.3% 100.0% | Lavender×7 Poppy×7 [Wind]
+ 23 Normal      828    32   19     1  89.0%   7.0% 100.0% | Clover×2 Sunflower×24 Hybrid×1 [Sun]
+ 24 Normal      656    33   20     1  85.1%   2.3% 100.0% | Lavender×20 Sunflower×7 [Sun]
+ 25 Elite       492    32   20     2  71.0%   3.1% 100.0% | Clover×4 Poppy×12 Sunflower×3 Hybrid×1 [Rain]
+ 26 Normal      759    32   19     1  85.9%   0.7% 100.0% | Clover×3 Sunflower×18 Hybrid×1 [Sun]
+ 27 Normal      733    33   20     1  82.8%   1.5% 100.0% | Lavender×22 Sunflower×11 Hybrid×1 [Sun]
+ 28 SuperHard   794    32   23     2  60.9%   0.7% 100.0% | Lavender×15 Poppy×3 Sunflower×15 Hybrid×1 [Wind]
+ 29 Normal      819    33   23     1  90.6%   3.9% 100.0% | Poppy×18 Sunflower×18 Hybrid×1 [Wind]
+ 30 Boss        759    33   23     1  53.1%   0.7% 100.0% | Clover×2 Lavender×18 Sunflower×12 Hybrid×1 [Heat]
+ 31 Normal      707    31   22     1  87.5%   0.7% 100.0% | Lavender×24 Poppy×9 [Sun]
+ 32 Normal      707    30   22     1  76.5%   0.0% 100.0% | Lavender×12 Sunflower×16 [Sun]
+ 33 Normal      578    31   23     1  87.5%   7.0% 100.0% | Lavender×6 Sunflower×25 [Heat]
+ 34 Normal      492    31   23     1  78.9%   4.6% 100.0% | Poppy×5 Sunflower×14 [Heat]
+ 35 Elite       458    31   22     2  66.4%   7.8% 100.0% | Clover×1 Lavender×11 Poppy×4 Hybrid×1 [Sun]
+ 36 Normal      767    31   23     1  79.6%   0.0% 100.0% | Clover×9 Lavender×22 [Wind]
+ 37 Normal      629    30   23     1  94.5%  10.9% 100.0% | Sunflower×38 [Heat]
+ 38 SuperHard   604    30   22     2  53.1%   0.0% 100.0% | Lavender×10 Poppy×1 Sunflower×9 Hybrid×1 [Sun]
+ 39 Normal      569    31   22     1  89.0%   9.3% 100.0% | Clover×5 Lavender×14 [Sun]
+ 40 Boss        578    31   27     1  63.2%   0.7% 100.0% | Clover×1 Lavender×13 Poppy×10 Hybrid×1 [Wind]
+ 45 Elite       767    32   26     2  74.2%      -     - | Poppy×16 Sunflower×13 Bluebell×6 Hybrid×1 [Wind]
+ 50 Boss        698    33   27     1  75.0%      -     - | Lavender×2 Sunflower×18 Bluebell×19 Hybrid×1 [Rain]
+ 55 Elite       725    30   30     2  74.2%      -     - | Clover×7 Bluebell×18 Rose×34 Hybrid×1 [Heat]
+ 60 Boss        450    33   27     1  73.4%      -     - | Sunflower×18 Bluebell×1 Rose×15 Hybrid×2 [Rain]
+ 65 Elite       569    31   28     2  72.6%      -     - | Clover×5 Sunflower×33 Thistle×2 Hybrid×2 [Wind]
+ 70 Boss        681    33   27     1  64.0%      -     - | Lavender×2 Rose×36 Thistle×11 Hybrid×2 [Rain]
+ 75 Elite       492    31   29     3  68.7%      -     - | Lavender×4 Rose×12 Orchid×22 Hybrid×2 [Heat]
+ 80 Boss        450    29   28     1  45.3%      -     - | Clover×6 Rose×15 Orchid×15 Hybrid×2 [Sun]
+ 85 Elite       621    31   33     3  73.4%      -     - | Poppy×18 Sunflower×54 Thistle×1 Hybrid×2 [Rain]
+ 90 Boss        673    31   33     3  52.3%      -     - | Clover×1 Poppy×39 Orchid×60 Hybrid×2 [Heat]
+ 95 Elite       450    31   32     3  67.9%      -     - | Clover×5 Poppy×27 Sunflower×22 Hybrid×3 [Rain]
+100 Boss        664    32   31     3  64.8%      -     - | Poppy×3 Rose×15 Orchid×17 Any×4 Hybrid×3 [Heat]
+105 Elite       450    53   40     3  53.9%      -     - | Lavender×2 Thistle×3 Orchid×55 Hybrid×3 [Rain]
+110 Boss        560    51   54     3  57.8%      -     - | Poppy×21 Sunflower×26 Orchid×54 Hybrid×3 [Wind]
+115 Elite       450    28   29     3  49.2%      -     - | Clover×2 Lavender×4 Rose×9 Hybrid×3 [Sun]
+120 Boss        509    49   52     3  59.3%      -     - | Lavender×30 Poppy×5 Sunflower×7 Any×1 Hybrid×3 [Sun]
+125 Elite       450    28   29     3  67.9%      -     - | Clover×6 Poppy×5 Orchid×26 Hybrid×3 [Wind]
+130 Boss        595    51   56     4  57.0%      -     - | Lavender×2 Sunflower×63 Thistle×14 Hybrid×3 [Rain]
+135 Elite       621    51   54     4  71.0%      -     - | Poppy×27 Bluebell×16 Rose×49 Hybrid×3 [Heat]
+…</code></pre><h3>BalanceReport-M0.txt</h3><pre><code>day kind      tight cells pots pests casual random smart | order
+  1 Tutorial    992    19    6     0  99.2%  24.2% 100.0% | Clover×7 [Sun]
+  2 Tutorial    992    19    6     0  99.2%  28.9% 100.0% | Clover×7 [Sun]
+  3 Tutorial    560    19    6     0  98.4%  55.4% 100.0% | Lavender×8 [Sun]
+  4 Tutorial    698    19    7     0  98.4%   7.8% 100.0% | Clover×1 Lavender×6 [Wind]
+  5 Tutorial    698    19    7     0  93.7%   3.1% 100.0% | Clover×1 Lavender×6 [Wind]
+  6 Normal      578    19    8     1  93.7%  60.9% 100.0% | Clover×2 Lavender×6 [Sun]
+  7 Normal      794    19    9     1  85.1%  33.5% 100.0% | Lavender×15 [Sun]
+  8 Normal      733    19    9     1  85.9%  15.6% 100.0% | Clover×1 Lavender×10 [Sun]
+  9 Normal      664    37    9     1  95.3%  28.9% 100.0% | Clover×3 Lavender×3 [Sun]
+ 10 Boss        707    37   10     1  64.0%   0.0% 100.0% | Clover×2 Lavender×4 [Wind]
+ 11 Normal      450    37    8     1  70.3%   0.7% 100.0% | Clover×1 Lavender×3 [Wind]
+ 12 Normal      450    37    8     1  73.4%   3.9% 100.0% | Lavender×1 Poppy×2 [Wind]
+ 13 Normal      604    37   17     1  78.9%   0.7% 100.0% | Lavender×10 Poppy×7 [Wind]
+ 14 Normal      664    37   16     1  90.6%   8.5% 100.0% | Lavender×15 Poppy×7 [Sun]
+ 15 Elite       492    37   18     2  89.8%   3.1% 100.0% | Clover×2 Lavender×6 Poppy×2 [Wind]
+ 16 Normal      621    37   19     1  86.7%   0.0% 100.0% | Clover×4 Poppy×9 [Wind]
+ 17 Normal      716    37   20     1  79.6%   0.0% 100.0% | Lavender×12 Poppy×12 [Wind]
+ 18 SuperHard   629    37   20     2  67.9%   0.7% 100.0% | Clover×3 Lavender×3 Poppy×11 Hybrid×1 [Wind]
+ 19 Normal      629    37   20     1  82.0%   1.5% 100.0% | Clover×1 Poppy×20 Hybrid×1 [Sun]
+ 20 Boss        647    37   21     1  67.1%   0.0% 100.0% | Clover×7 Lavender×1 Poppy×12 Hybrid×1 [Rain]
+ 21 Normal      716    37   19     1  84.3%   6.2% 100.0% | Poppy×10 Sunflower×12 Hybrid×1 [Wind]
+ 22 Normal      664    37   20     1  80.4%   2.3% 100.0% | Lavender×7 Poppy×7 [Wind]
+ 23 Normal      828    37   19     1  89.0%   7.0% 100.0% | Clover×2 Sunflower×24 Hybrid×1 [Sun]
+ 24 Normal      656    37   20     1  85.1%   2.3% 100.0% | Lavender×20 Sunflower×7 [Sun]
+ 25 Elite       492    37   20     2  71.0%   3.1% 100.0% | Clover×4 Poppy×12 Sunflower×3 Hybrid×1 [Rain]
+ 26 Normal      759    37   19     1  85.9%   0.7% 100.0% | Clover×3 Sunflower×18 Hybrid×1 [Sun]
+ 27 Normal      733    37   20     1  82.8%   1.5% 100.0% | Lavender×22 Sunflower×11 Hybrid×1 [Sun]
+ 28 SuperHard   794    37   23     2  60.9%   0.7% 100.0% | Lavender×15 Poppy×3 Sunflower×15 Hybrid×1 [Wind]
+ 29 Normal      819    37   23     1  90.6%   3.9% 100.0% | Poppy×18 Sunflower×18 Hybrid×1 [Wind]
+ 30 Boss        759    37   23     1  53.1%   0.7% 100.0% | Clover×2 Lavender×18 Sunflower×12 Hybrid×1 [Heat]
+ 31 Normal      707    37   22     1  87.5%   0.7% 100.0% | Lavender×24 Poppy×9 [Sun]
+ 32 Normal      707    37   22     1  76.5%   0.0% 100.0% | Lavender×12 Sunflower×16 [Sun]
+ 33 Normal      578    37   23     1  87.5%   7.0% 100.0% | Lavender×6 Sunflower×25 [Heat]
+ 34 Normal      492    37   23     1  78.9%   4.6% 100.0% | Poppy×5 Sunflower×14 [Heat]
+ 35 Elite       458    37   22     2  66.4%   7.8% 100.0% | Clover×1 Lavender×11 Poppy×4 Hybrid×1 [Sun]
+ 36 Normal      767    37   23     1  79.6%   0.0% 100.0% | Clover×9 Lavender×22 [Wind]
+ 37 Normal      629    37   23     1  94.5%  10.9% 100.0% | Sunflower×38 [Heat]
+ 38 SuperHard   604    37   22     2  53.1%   0.0% 100.0% | Lavender×10 Poppy×1 Sunflower×9 Hybrid×1 [Sun]
+ 39 Normal      569    37   22     1  89.0%   9.3% 100.0% | Clover×5 Lavender×14 [Sun]
+ 40 Boss        578    37   27     1  63.2%   0.7% 100.0% | Clover×1 Lavender×13 Poppy×10 Hybrid×1 [Wind]
+ 45 Elite       767    37   26     2  74.2%      -     - | Poppy×16 Sunflower×13 Bluebell×6 Hybrid×1 [Wind]
+ 50 Boss        698    37   27     1  75.0%      -     - | Lavender×2 Sunflower×18 Bluebell×19 Hybrid×1 [Rain]
+ 55 Elite       725    37   30     2  74.2%      -     - | Clover×7 Bluebell×18 Rose×34 Hybrid×1 [Heat]
+ 60 Boss        450    37   27     1  73.4%      -     - | Sunflower×18 Bluebell×1 Rose×15 Hybrid×2 [Rain]
+ 65 Elite       569    37   28     2  72.6%      -     - | Clover×5 Sunflower×33 Thistle×2 Hybrid×2 [Wind]
+ 70 Boss        681    37   27     1  64.0%      -     - | Lavender×2 Rose×36 Thistle×11 Hybrid×2 [Rain]
+ 75 Elite       492    37   29     3  68.7%      -     - | Lavender×4 Rose×12 Orchid×22 Hybrid×2 [Heat]
+ 80 Boss        450    37   28     1  45.3%      -     - | Clover×6 Rose×15 Orchid×15 Hybrid×2 [Sun]
+ 85 Elite       621    37   33     3  73.4%      -     - | Poppy×18 Sunflower×54 Thistle×1 Hybrid×2 [Rain]
+ 90 Boss        673    37   33     3  52.3%      -     - | Clover×1 Poppy×39 Orchid×60 Hybrid×2 [Heat]
+ 95 Elite       450    37   32     3  67.9%      -     - | Clover×5 Poppy×27 Sunflower×22 Hybrid×3 [Rain]
+100 Boss        664    37   31     3  64.8%      -     - | Poppy×3 Rose×15 Orchid×17 Any×4 Hybrid×3 [Heat]
+105 Elite       450    61   40     3  53.9%      -     - | Lavender×2 Thistle×3 Orchid×55 Hybrid×3 [Rain]
+110 Boss        560    61   54     3  57.8%      -     - | Poppy×21 Sunflower×26 Orchid×54 Hybrid×3 [Wind]
+115 Elite       450    37   29     3  49.2%      -     - | Clover×2 Lavender×4 Rose×9 Hybrid×3 [Sun]
+120 Boss        509    61   52     3  59.3%      -     - | Lavender×30 Poppy×5 Sunflower×7 Any×1 Hybrid×3 [Sun]
+125 Elite       450    37   29     3  67.9%      -     - | Clover×6 Poppy×5 Orchid×26 Hybrid×3 [Wind]
+130 Boss        595    61   56     4  57.0%      -     - | Lavender×2 Sunflower×63 Thistle×14 Hybrid×3 [Rain]
+135 Elite       621    61   54     4  71.0%      -     - | Poppy×27 Bluebell×16 Rose×49 Hybrid×3 [Heat]
+…</code></pre>
+</section>
+<section id="nhat-ky"><h2>Nhật ký</h2>
+<p>Phiên bản hiện tại: <strong>0.1.0</strong></p><p class="dz-note">Từ git log của game (20 ngày có commit gần nhất).</p><ul><li><strong>2026-12-18</strong> — FTUE F10/F6/F12/F5/F11/F9: fail offer +2 chau, thanh COMING UP Home + Ket qua, qua hang ngay tu ngay 4, ha kho ngay &lt;=20, khong nhay bac, th · FTUE 2026-12-17: lan mo dau vao thang Ngay 1, bo HOW TO PLAY tu mo, bang chu &lt;=6 tu, ngay 1-4 khong the thua, consent sau ngay 3, tutorial_s</li><li><strong>2026-12-17</strong> — docs: soat FTUE theo luat hub 2026-12-17 (13 diem, viec sua F1-F12 cho M2)</li><li><strong>2026-12-11</strong> — AdMob: ID quang cao that (thay ID test cua Google); game puzzle de trong o iOS (len iOS qua Puzzle Box) · ads: bo tran QC xen ke/app-open theo ngay, chi gian cach (luat 2026-12-10)</li><li><strong>2026-12-09</strong> — M2 art dot 1: 6 tam ChatGPT (dong co, hoa, UI kit, icon, nen thung lung, Bumble 6 dang) + tat nhuom mau khi la art that · M1: lop Unity choi duoc - Home -&gt; Ngay (luoi luc giac, keo chau) -&gt; Ket qua · M0 Honey Hollow: khung app (clone FixFlipShop 88cad05) + loi nuoi ong + BalanceSim</li></ul>
+</section>
+<p class="dz-note">Cập nhật 2026-12-21 · sinh từ Docs/GameDesign.md · trang nội bộ (noindex).</p>
+</main>
+<footer class="site-footer"><div class="wrap"><a class="brand" href="/">XOI GAME</a><p class="muted">Tài liệu thiết kế nội bộ · không đánh chỉ mục</p><nav class="footer-links" aria-label="Chân trang"><a href="/design/">Mục lục design</a><a href="/privacy-common.html">Privacy</a></nav></div></footer>
+</body></html>

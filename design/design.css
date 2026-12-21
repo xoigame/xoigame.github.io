@@ -1,0 +1,56 @@
+/* XOI GAME — trang Game Design + Kỹ thuật (noindex). Dựa trên /assets/site.css. */
+.dz { padding-block: 32px 72px; }
+.dz h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin-bottom: 12px; }
+.dz h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); margin: 56px 0 18px; padding-top: 12px; border-top: 1px solid var(--line); }
+.dz h3 { font-size: 1.3rem; margin: 30px 0 12px; letter-spacing: -.02em; }
+.dz h4 { font-size: 1.08rem; margin: 22px 0 8px; color: var(--accent); }
+.dz h5, .dz h6 { font-size: 1rem; margin: 18px 0 6px; }
+.dz p, .dz li { font-size: 1rem; }
+.dz a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.dz code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .88em; background: #ffffff12; padding: 1px 5px; border-radius: 5px; overflow-wrap: anywhere; }
+.dz pre { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; overflow-x: auto; font-size: .82rem; line-height: 1.5; }
+.dz pre code { background: none; padding: 0; }
+.dz blockquote { margin: 0 0 1.2rem; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 10px 10px 0; color: #d9dccf; }
+.dz hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+.dz ul, .dz ol { padding-left: 22px; margin: 0 0 1.2rem; }
+.dz li { margin-bottom: 4px; }
+.dz li.l2 { margin-left: 20px; list-style: circle; }
+.dz li.l3 { margin-left: 40px; list-style: square; }
+.dz-table { width: 100%; overflow-x: auto; margin: 0 0 1.4rem; border: 1px solid var(--line); border-radius: 12px; }
+.dz table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+.dz th, .dz td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+.dz th { background: var(--surface-raised); font-weight: 750; white-space: nowrap; }
+.dz tr:last-child td { border-bottom: 0; }
+.dz-note { font-size: .9rem; color: var(--muted); }
+.dz-warn { padding: 12px 16px; border-radius: 12px; background: #ffab6e1c; border: 1px solid #ffab6e55; color: #ffd2b0; margin-bottom: 1.2rem; }
+.dz-hero { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; }
+.dz-hero img { width: 100%; max-height: 320px; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); }
+@media (min-width: 860px) { .dz-hero.has-img { grid-template-columns: 1.15fr 1fr; } }
+.dz-lead { font-size: 1.15rem; color: #e4e6dc; }
+.dz-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.dz-chips li { margin: 0; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: .82rem; color: #d2d5c9; background: var(--surface); }
+.dz-toc { position: sticky; top: 88px; z-index: 5; display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; margin: 18px 0 0; background: #11120ff2; backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.dz-toc a { flex-shrink: 0; padding: 8px 14px; min-height: 40px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; color: var(--paper); font-size: .88rem; font-weight: 650; }
+.dz-toc a:hover { border-color: var(--accent); color: var(--accent); }
+.dz-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin: 0 0 1.4rem; }
+.dz-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; min-width: 0; }
+.dz-card h4 { margin-top: 0; }
+.dz-card p, .dz-card li { font-size: .9rem; }
+.dz-card ul { margin-bottom: 0; }
+.dz-arrow { color: var(--accent); font-weight: 800; }
+.dz-ok { color: var(--accent); font-weight: 800; }
+.dz-no { color: var(--orange); font-weight: 800; }
+.dz-source { margin-top: 12px; }
+.dz-source > summary { cursor: pointer; font-weight: 700; padding: 10px 0; min-height: 44px; }
+.dz-index { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.dz-index li { margin: 0; }
+.dz-index a { display: block; height: 100%; text-decoration: none; color: var(--paper); background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+.dz-index a:hover { border-color: var(--accent); }
+.dz-index strong { display: block; font-size: 1.1rem; margin-bottom: 4px; }
+.dz-index span { display: block; font-size: .85rem; color: var(--muted); }
+.dz-filter { width: 100%; max-width: 420px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--paper); font-size: 1rem; margin-bottom: 18px; }
+@media (max-width: 720px) {
+  .site-header .nav a:not(.nav-cta) { display: none; }
+  .dz-toc { top: 88px; }
+  .dz th { white-space: normal; }
+}

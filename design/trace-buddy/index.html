@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Trace Buddy: ABC &amp; 123 Tracing — Game Design + Kỹ thuật · XOI GAME</title>
+<meta name="theme-color" content="#11120f"><link rel="icon" href="/assets/brand.png">
+<link rel="stylesheet" href="/assets/site.css?v=arcade-20261109">
+<link rel="stylesheet" href="/design/design.css?v=20261221">
+</head>
+<body>
+<!-- SINH TỰ ĐỘNG bởi GameDevHub tools/gdh_designweb.py — đừng sửa tay, sửa Docs/GameDesign.md của game rồi chạy lại. -->
+<header class="site-header"><div class="wrap"><a class="brand" href="/" aria-label="XOI GAME"><img class="brand-mark" src="/assets/brand.png" width="42" height="42" alt="">XOI GAME</a><nav class="nav" aria-label="Điều hướng"><a href="/design/">Mục lục design</a><a class="nav-cta" href="/">Trang chủ</a></nav></div></header>
+<main id="main" class="wrap dz">
+<div class="dz-hero has-img"><div><p class="eyebrow">GAME DESIGN + KỸ THUẬT</p><h1>Trace Buddy: ABC &amp; 123 Tracing</h1><p class="dz-lead">App tập viết chữ và số cho trẻ 3–6 tuổi: trẻ tô A–Z, a–z, 0–9 theo từng nét, được chấm đầu nét, hướng nét và thứ tự nét ngay trên máy, cú Buddy cổ vũ.</p><ul class="dz-chips"><li>Kids learning · Handwriting</li><li>Web / khác</li></ul></div><img src="/assets/games/trace-buddy-hero.jpg" alt="" loading="lazy"></div><nav class="dz-toc" aria-label="Mục"><a href="#tong-quan">Tổng quan</a><a href="#game-design">Game design</a><a href="#ky-thuat">Kỹ thuật</a><a href="#so-do">Số đo</a><a href="#nhat-ky">Nhật ký</a></nav><section id="tong-quan"><h2>Tổng quan</h2>
+<div class="dz-table"><table><thead><tr><th>Mục</th><th>Giá trị</th></tr></thead><tbody><tr><td>Trạng thái</td><td>`prototype`</td></tr><tr><td>Phiên bản</td><td>—</td></tr><tr><td>Nền tảng</td><td>Web / khác</td></tr><tr><td>Mã gói</td><td>—</td></tr><tr><td>Link</td><td><a href="https://play.google.com/store/apps/details?id=com.xoistudio.tracebuddy" rel="noopener">Trang store</a> · <a href="/trace-buddy/">Trang giới thiệu</a></td></tr><tr><td>Thư mục</td><td><code>E:/Project/TraceBuddy</code></td></tr></tbody></table></div>
+</section>
+<section id="game-design"><h2>Game design</h2>
+<p class="dz-note">Nguồn: <code>hub docs/design-sources/trace-buddy.md</code>. Bảng dưới đo độ phủ các mục bắt buộc (convention hub 2026-12-21) theo tiêu đề trong tài liệu.</p><div class="dz-table"><table><thead><tr><th>Mục bắt buộc</th><th>Trong tài liệu</th></tr></thead><tbody><tr><td>Vòng lặp cốt lõi</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>≥4 cơ chế + tương tác chéo</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Vùng / trùm / set-piece</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Bảng màn → nét mới</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Đường cong độ khó</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Meta + chơi lại + LiveOps</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>FTUE</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Kiếm tiền (QC, IAP)</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr><tr><td>Art, âm thanh, bản sắc UI</td><td><span class="dz-ok">✓ có mục riêng</span></td></tr></tbody></table></div><h3>Tài liệu thiết kế</h3>
+<h3>Trace Buddy: ABC &amp; 123 — Game Design (nguồn tạm ở hub)</h3>
+<blockquote>Repo app chưa có tài liệu thiết kế nên tạm đặt ở hub (<code>docs/design-sources/</code>). Khi chạm tới app: chuyển vào <code>docs/GameDesign.md</code> của repo rồi xoá file ở hub.</blockquote>
+<h4>Một câu</h4>
+<p>App tập viết chữ và số cho trẻ 3–6 tuổi: trẻ tô A–Z, a–z, 0–9 theo từng nét, được chấm đầu nét, hướng nét và thứ tự nét ngay trên máy, cú Buddy cổ vũ.</p>
+<h4>Vòng lặp cốt lõi</h4>
+<p>Chọn ký tự → tô theo nét mẫu (Trace) → tô nét chấm (Dots) → tự viết trên bóng mờ (On my own) → nhận sao + sticker → ký tự kế.</p>
+<h4>Cơ chế</h4>
+<div class="dz-table"><table><thead><tr><th>Cơ chế</th><th>Tương tác chéo</th></tr></thead><tbody><tr><td>Bộ chấm nét (đầu nét, hướng, thứ tự) — hàm thuần trong <code>src/core</code></td><td>quyết định số sao</td></tr><tr><td>Ba chế độ mỗi ký tự (Trace / Dots / On my own)</td><td>đủ 3 chế độ = 1 sticker</td></tr><tr><td>Mực bám đường mẫu theo tiến độ, nhấc tay viết tiếp đúng chỗ dở</td><td>lỗi không phạt, trẻ không nản</td></tr><tr><td>Sổ sticker</td><td>lý do quay lại tô ký tự chưa đủ</td></tr><tr><td>Giọng đọc chữ / số / lời khen 5 ngôn ngữ</td><td>từ minh hoạ luôn tiếng Anh</td></tr></tbody></table></div>
+<h4>Vùng, trùm, set-piece</h4>
+<p>Không có trùm (app học cho trẻ nhỏ). &quot;Vùng&quot; là ba bộ ký tự: chữ hoa, chữ thường, số.</p>
+<h4>Màn → nét mới</h4>
+<p>Mỗi ký tự là một màn; nét mới đến từ hình dạng nét (thẳng → cong → nhiều nét → chấm i/j) và chế độ khó dần.</p>
+<h4>Độ khó</h4>
+<p>Trace → Dots → On my own; sao: 0 lỗi 3 sao, ≤2 lỗi 2 sao.</p>
+<h4>Meta, chơi lại, LiveOps</h4>
+<p>Sổ sticker, sao từng ký tự. Không có sự kiện ngày (chính sách trẻ em).</p>
+<h4>FTUE</h4>
+<p>Hướng dẫn lần đầu bằng băng chữ, tự né chấm xuất phát của nét.</p>
+<h4>Kiếm tiền</h4>
+<p>Theo chính sách trẻ em (Families): <strong>không quảng cáo, không SDK phân tích</strong>. Miễn phí 15 ký tự (A–E, a–e, 0–4); gói <code>unlock_all</code> một lần, đặt sau cổng phụ huynh (phép nhân có bàn phím số). More games / Rate us chỉ trong màn phụ huynh.</p>
+<h4>Art, âm thanh, bản sắc UI</h4>
+<p>Art ChatGPT: cú Buddy (idle / cheer / point), 26 hình chữ cái, 10 vật đếm, icon adaptive. Chữ kiểu manuscript (ball-and-stick), <code>a</code> và <code>g</code> một tầng.</p>
+<h4>Kỹ thuật đã chốt</h4>
+<ul><li>Web (Vite + TypeScript thuần + SVG) đóng gói Capacitor (Android / iOS), không dùng Unity: tô nét là vẽ vector, APK nhỏ, bộ chấm test bằng Vitest.</li><li>Dữ liệu nét sinh bằng <code>tools/build-glyphs.mjs</code> → <code>src/data/glyphs.json</code>. Tiến độ chỉ lưu localStorage, không máy chủ.</li><li>Test: <code>npm test</code> (bộ chấm, cổng phụ huynh, tiến độ, ngôn ngữ).</li></ul>
+<h4>Số đo</h4>
+<p>D1/D7, phễu FTUE: chưa đo (app trẻ em không gắn analytics).</p>
+</section>
+<section id="ky-thuat"><h2>Kỹ thuật</h2>
+<p class="dz-warn">Không thấy project Unity ở thư mục này (game web/H5 hoặc repo khác) — phần quét code Unity bỏ qua.</p>
+<h3>Nền tảng</h3><div class="dz-table"><table><thead><tr><th>Mục</th><th>Giá trị</th></tr></thead><tbody><tr><td>Nền tảng</td><td>Web (TypeScript / JS) — xem package.json</td></tr><tr><td>Quy mô code</td><td>18 file · 1,696 dòng · 0 file test · gốc src/</td></tr></tbody></table></div>
+<h4>Thư viện</h4><ul class="dz-chips"><li><code>@capacitor/android</code> ^6.2.1</li><li><code>@capacitor/app</code> ^6.0.3</li><li><code>@capacitor/browser</code> ^6.0.6</li><li><code>@capacitor/cli (dev)</code> ^6.2.1</li><li><code>@capacitor/core</code> ^6.2.3</li><li><code>@capacitor/ios</code> ^6.2.3</li><li><code>@capacitor/splash-screen</code> ^6.0.4</li><li><code>@capacitor/status-bar</code> ^6.0.3</li><li><code>cordova-plugin-purchase</code> ^13.20.0</li><li><code>typescript (dev)</code> ~5.9.3</li><li><code>vite (dev)</code> ^7.1.0</li><li><code>vitest (dev)</code> ^5.1.0</li></ul>
+<h3>Sơ đồ module</h3><p class="dz-note">Mỗi khối là một thư mục code; mũi tên = module này dùng class của module kia (quét tự động từ code thật).</p><div class="dz-grid"><div class="dz-card"><h4>core</h4><p class="dz-note">10 file · 849 dòng</p><p><code>TracerOptions</code> · <code>DEFAULT_OPTIONS</code> · <code>BeginResult</code> · <code>StrKey</code> · <code>LANGS</code> · <code>pickLang</code></p><p><span class="dz-arrow">→ dùng</span> data</p></div><div class="dz-card"><h4>ui</h4><p class="dz-note">7 file · 766 dòng</p><p><code>voiceIdFor</code> · <code>renderTrace</code> · <code>showAskGrownup</code> · <code>showGate</code> · <code>ParentHooks</code> · <code>renderHome</code></p><p><span class="dz-arrow">→ dùng</span> core</p></div><div class="dz-card"><h4>(gốc)</h4><p class="dz-note">1 file · 81 dòng</p><p><span class="dz-arrow">→ dùng</span> core, ui</p></div></div>
+<h3>Các hệ chính</h3><p class="dz-note">File lớn nhất (không tính Editor).</p><div class="dz-table"><table><thead><tr><th>Class</th><th>Loại</th><th>Dòng</th><th>File / ghi chú</th></tr></thead><tbody><tr><td><code>voiceIdFor</code></td><td>export</td><td>360</td><td><code>src/ui/trace.ts</code></td></tr><tr><td><code>TracerOptions</code></td><td>export</td><td>248</td><td><code>src/core/tracer.ts</code></td></tr><tr><td><code>StrKey</code></td><td>export</td><td>191</td><td><code>src/core/i18n.ts</code></td></tr><tr><td><code>showAskGrownup</code></td><td>export</td><td>171</td><td><code>src/ui/parent.ts</code></td></tr><tr><td><code>SKU</code></td><td>export</td><td>103</td><td><code>src/core/iap.ts</code></td></tr><tr><td><code>Sfx</code></td><td>export</td><td>97</td><td><code>src/core/sound.ts</code></td></tr><tr><td><code>SaveData</code></td><td>export</td><td>69</td><td><code>src/core/progress.ts</code></td></tr><tr><td><code>renderHome</code></td><td>export</td><td>69</td><td><code>src/ui/home.ts</code></td></tr><tr><td><code>GroupId</code></td><td>export</td><td>66</td><td><code>src/core/catalog.ts</code></td></tr><tr><td><code>h</code></td><td>export</td><td>63</td><td><code>src/ui/dom.ts</code></td></tr><tr><td><code>stickerArt</code></td><td>export</td><td>47</td><td><code>src/ui/stickers.ts</code></td></tr><tr><td><code>showTutorial</code></td><td>export</td><td>37</td><td><code>src/ui/tutorial.ts</code></td></tr><tr><td><code>ASCENDER</code></td><td>export</td><td>26</td><td><code>src/core/types.ts</code></td></tr><tr><td><code>stickerOf</code></td><td>export</td><td>25</td><td><code>src/core/stickers.ts</code></td></tr></tbody></table></div>
+</section>
+<section id="so-do"><h2>Số đo</h2>
+<p class="dz-note">Chỉ ghi số có thật: mục “Số đo” trong tài liệu của game + báo cáo BalanceSim trong Docs/. Không có thì “chưa đo” — mục tiêu / số chuẩn ngành không tính là số đo.</p><div class="dz-table"><table><thead><tr><th>Chỉ số</th><th>Giá trị / nguồn</th></tr></thead><tbody><tr><td>D1 / D7</td><td><span class="dz-no">chưa đo</span></td></tr><tr><td>Phễu FTUE (mở app → màn 1)</td><td><span class="dz-no">chưa đo</span></td></tr><tr><td>BalanceSim</td><td><span class="dz-no">chưa đo</span></td></tr></tbody></table></div><h3>Số đo</h3><p>D1/D7, phễu FTUE: chưa đo (app trẻ em không gắn analytics).</p>
+</section>
+<section id="nhat-ky"><h2>Nhật ký</h2>
+<p class="dz-note">Từ git log của game (20 ngày có commit gần nhất).</p><ul><li><strong>2026-11-20</strong> — Video promo tu dong: Playwright CDP screencast 1080x1920, 8 shot, chu PIL dam, nhac kho, xuat 9x16/16x9/1x1 · Android: screen.portrait required=false (Play bao chan tablet/desktop) · Android minSdk 24: Play automatic protection yeu cau &gt;=24 · Trace Buddy 1.0.0 chuan bi phat hanh: art ChatGPT, sticker, tutorial, ky release</li><li><strong>2026-11-19</strong> — Trace Buddy: ban choi duoc dau tien (tap viet chu va so cho tre em)</li></ul>
+</section>
+<p class="dz-note">Cập nhật 2026-12-21 · sinh từ hub docs/design-sources/trace-buddy.md · trang nội bộ (noindex).</p>
+</main>
+<footer class="site-footer"><div class="wrap"><a class="brand" href="/">XOI GAME</a><p class="muted">Tài liệu thiết kế nội bộ · không đánh chỉ mục</p><nav class="footer-links" aria-label="Chân trang"><a href="/design/">Mục lục design</a><a href="/privacy-common.html">Privacy</a></nav></div></footer>
+</body></html>
