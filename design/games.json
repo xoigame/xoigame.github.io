@@ -20,7 +20,7 @@
  {
   "slug": "balance-it",
   "name": "Balance It",
-  "stage": "`production` GĐ3 — 3 vùng 30 màn chơi được, 4 món ID thật; chờ art ChatGPT + icon.",
+  "stage": "`production` GĐ3",
   "updated": "2026-12-21",
   "source": "Docs/GameBrief.md",
   "missing": 0,
@@ -65,7 +65,7 @@
  {
   "slug": "dabble-prints",
   "name": "DabblePrints",
-  "stage": "`vertical-slice` (30 màn chơi được bằng hình tạm; art/meta/phát hành chưa làm)",
+  "stage": "`vertical-slice`",
   "updated": "2026-12-21",
   "source": "Docs/GameBrief.md",
   "missing": 0,
@@ -101,7 +101,7 @@
  {
   "slug": "ember-anvil",
   "name": "EmberAnvil",
-  "stage": "`content-complete-placeholder-art` (4 vùng × 12 màn có luật/nhạc/chart/SFX/VFX, art còn hình tạm)",
+  "stage": "`content-complete-placeholder-art`",
   "updated": "2026-12-21",
   "source": "Docs/GameBrief.md",
   "missing": 0,
@@ -155,7 +155,7 @@
  {
   "slug": "grow-shrink",
   "name": "Grow & Shrink",
-  "stage": "`alpha` — đủ 3 vùng 30 màn, đủ 4 món bắt buộc + IAP dùng ID thật, có AAB ký; **art vẫn là hình khối code**",
+  "stage": "`alpha`",
   "updated": "2026-12-21",
   "source": "Docs/BRIEF.md",
   "missing": 0,
@@ -173,7 +173,7 @@
  {
   "slug": "honey-hollow",
   "name": "HoneyHollow",
-  "stage": "`prototype` — M0 xong (thiết kế + lõi C# thuần + BalanceSim), M1 chưa bắt đầu.",
+  "stage": "`prototype`",
   "updated": "2026-12-21",
   "source": "Docs/GameDesign.md",
   "missing": 0,
@@ -236,7 +236,7 @@
  {
   "slug": "merge-lighthouse",
   "name": "MergeLighthouse",
-  "stage": "`prototype` (M0 xong; **M1 xong 2026-12-08**, commit 3cd31b3: lớp Unity merge mới, Rover đã xoá)",
+  "stage": "`prototype`",
   "updated": "2026-12-21",
   "source": "Docs/GameDesign.md",
   "missing": 0,
@@ -371,7 +371,7 @@
  {
   "slug": "skywhale-caravan",
   "name": "Skywhale Caravan",
-  "stage": "`vertical-slice` (vùng 1 + trùm Gale Ray); không gắn bộ khung stickman.",
+  "stage": "`vertical-slice`",
   "updated": "2026-12-21",
   "source": "Docs/GameBrief.md",
   "missing": 0,
@@ -443,7 +443,7 @@
  {
   "slug": "stickman-merge-army",
   "name": "StickmanMergeArmy",
-  "stage": "`prototype` — phạm vi thiết kế nâng lên bản ra mắt (đủ 7 trụ, QC thưởng + xen kẽ + IAP); thứ tự code: vòng cốt lõi → CỔNG VUI (M3) → meta + kiếm tiền.",
+  "stage": "`prototype`",
   "updated": "2026-12-21",
   "source": "Docs/GameDesign.md",
   "missing": 0,
@@ -470,7 +470,7 @@
  {
   "slug": "stickman-warlords",
   "name": "StickmanWarlords",
-  "stage": "`vertical-slice` (đủ tính năng game hoàn chỉnh; còn art thật + đo máy thật + ID QC thật)",
+  "stage": "`vertical-slice`",
   "updated": "2026-12-21",
   "source": "Docs/GameBrief.md",
   "missing": 1,
@@ -515,7 +515,7 @@
  {
   "slug": "titan-rampage",
   "name": "TitanRampage",
-  "stage": "`vertical-slice` (tác giả chốt 2026-11-14: game LỚN, không phải mini — chuẩn chất lượng thương mại)",
+  "stage": "`vertical-slice`",
   "updated": "2026-12-21",
   "source": "hub docs/design-sources/titan-rampage.md",
   "missing": 0,
