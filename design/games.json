@@ -39,8 +39,8 @@
   "slug": "boo-hotel",
   "name": "Boo Hotel",
   "stage": "`vertical-slice`",
-  "updated": "2026-12-21",
-  "source": "Docs/GameBrief.md",
+  "updated": "2026-12-22",
+  "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
  },
