@@ -371,7 +371,7 @@
  {
   "slug": "skywhale-caravan",
   "name": "Skywhale Caravan",
-  "stage": "`vertical-slice`",
+  "stage": "`alpha`",
   "updated": "2026-12-22",
   "source": "Docs/GameDesign.md",
   "missing": 0,
