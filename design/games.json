@@ -164,10 +164,10 @@
  {
   "slug": "heist-tower",
   "name": "Heist Tower",
-  "stage": "`vertical-slice` (code M0–M2 xong, chờ art ChatGPT + dịch vụ thật)",
+  "stage": "`vertical-slice` (code xong, AdMob + Firebase thật; chờ art ChatGPT)",
   "updated": "2026-12-22",
-  "source": "Docs/GameBrief.md",
-  "missing": 1,
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
   "genre": ""
  },
  {
