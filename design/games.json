@@ -27,6 +27,15 @@
   "genre": ""
  },
  {
+  "slug": "beat-garden",
+  "name": "Beat Garden",
+  "stage": "",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "bolt-pop",
   "name": "Bolt Pop: Unscrew Puzzle",
   "stage": "",
@@ -90,6 +99,15 @@
   "genre": "Arcade · Crowd runner"
  },
  {
+  "slug": "echo-heist",
+  "name": "Echo Heist",
+  "stage": "`production`, gameplay đủ, art còn hình tạm, chưa phát hành.",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "echo-knight",
   "name": "Echo Knight",
   "stage": "`prototype`",
@@ -131,7 +149,7 @@
   "stage": "`vertical-slice`",
   "updated": "2026-12-23",
   "source": "Docs/GameBrief.md",
-  "missing": 1,
+  "missing": 0,
   "genre": ""
  },
  {
@@ -144,12 +162,30 @@
   "genre": "Fruit pop puzzle · Relaxing"
  },
  {
+  "slug": "swarm-conductor",
+  "name": "Glowsong",
+  "stage": "`production`",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "gravity-courier",
   "name": "Gravity Courier",
   "stage": "`production`",
   "updated": "2026-12-23",
   "source": "Docs/GameDesign.md",
   "missing": 3,
+  "genre": ""
+ },
+ {
+  "slug": "gravity-words",
+  "name": "Gravity Words",
+  "stage": "",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
   "genre": ""
  },
  {
@@ -207,6 +243,15 @@
   "genre": "Archery · Tower defense"
  },
  {
+  "slug": "liars-village",
+  "name": "Liar's Village",
+  "stage": "`hoàn thiện trong Unity`",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "marble-rush",
   "name": "Marble Rush: Quick Brain Game",
   "stage": "",
@@ -258,6 +303,15 @@
   "updated": "2026-12-23",
   "source": "Docs/GameDesign.md",
   "missing": 5,
+  "genre": ""
+ },
+ {
+  "slug": "paint-the-monster",
+  "name": "Paint the Monster",
+  "stage": "`vertical-slice → phát hành`",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
   "genre": ""
  },
  {
@@ -358,6 +412,15 @@
   "source": "Docs/GameDesign.md",
   "missing": 2,
   "genre": "Sand puzzle · Relaxing"
+ },
+ {
+  "slug": "shadow-bridge",
+  "name": "Shadow Bridge",
+  "stage": "`M1 Unity`",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
  },
  {
   "slug": "shatter-point",
@@ -495,6 +558,15 @@
   "genre": ""
  },
  {
+  "slug": "tide-kingdom",
+  "name": "Tide Kingdom",
+  "stage": "`production`",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "tide-solitaire",
   "name": "TideSolitaire",
   "stage": "`prototype`",
@@ -529,6 +601,15 @@
   "source": "hub docs/design-sources/trace-buddy.md",
   "missing": 1,
   "genre": "Kids learning · Handwriting"
+ },
+ {
+  "slug": "weather-painter",
+  "name": "Weather Painter",
+  "stage": "`production`",
+  "updated": "2026-12-23",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
  },
  {
   "slug": "wool-bloom",

@@ -8,6 +8,7 @@
 .dz p, .dz li { font-size: 1rem; }
 .dz a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .dz code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .88em; background: #ffffff12; padding: 1px 5px; border-radius: 5px; overflow-wrap: anywhere; }
+.dz li, .dz p { overflow-wrap: anywhere; }
 .dz pre { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; overflow-x: auto; font-size: .82rem; line-height: 1.5; }
 .dz pre code { background: none; padding: 0; }
 .dz blockquote { margin: 0 0 1.2rem; padding: 10px 16px; border-left: 3px solid var(--accent); background: var(--surface); border-radius: 0 10px 10px 0; color: #d9dccf; }
