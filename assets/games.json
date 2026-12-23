@@ -1,6 +1,7 @@
 [
  {
   "slug": "ring-sort",
+  "short": "ring",
   "name": "Ring Sort: Color Hoop Puzzle",
   "genre": "Color sort puzzle · Casual",
   "status": "Available now",
@@ -21,6 +22,7 @@
  },
  {
   "slug": "marble-rush",
+  "short": "marble",
   "name": "Marble Rush: Quick Brain Game",
   "genre": "Brain training · Reflex puzzle",
   "status": "Available now",
@@ -41,6 +43,7 @@
  },
  {
   "slug": "find-numbers",
+  "short": "find",
   "name": "Find Numbers 1 to 100",
   "genre": "Number puzzle · Casual",
   "status": "Available now",
@@ -61,6 +64,7 @@
  },
  {
   "slug": "last-tower",
+  "short": "tower",
   "name": "Last Tower: Monster Siege",
   "genre": "Archery · Tower defense",
   "status": "Available now",
@@ -81,6 +85,7 @@
  },
  {
   "slug": "stickman-archer-duel",
+  "short": "archer",
   "name": "Stickman Archer Duel: Bow War",
   "genre": "Turn-based archery",
   "status": "Available now",
@@ -101,6 +106,7 @@
  },
  {
   "slug": "stickman-block-defense",
+  "short": "block",
   "name": "Stickman Block Defense",
   "genre": "Block puzzle · Castle defense",
   "status": "Available now",
@@ -120,6 +126,7 @@
  },
  {
   "slug": "rooftop-last-stand",
+  "short": "roof",
   "name": "Rooftop Last Stand",
   "genre": "Zombie shooter · Wave defense",
   "status": "Available now",
@@ -133,6 +140,7 @@
  },
  {
   "slug": "arrow-escape",
+  "short": "arrow",
   "name": "Arrow Escape: Tap Away Puzzle",
   "genre": "Arrow puzzle · Casual",
   "status": "Available now",
@@ -153,6 +161,7 @@
  },
  {
   "slug": "bolt-pop",
+  "short": "bolt",
   "name": "Bolt Pop: Unscrew Puzzle",
   "genre": "Screw puzzle · Casual",
   "status": "Available now",
@@ -173,6 +182,7 @@
  },
  {
   "slug": "star-dial",
+  "short": "star",
   "name": "Star Dial: Rotate Ring Puzzle",
   "genre": "Rotate puzzle · Relaxing",
   "status": "Available now",
@@ -193,6 +203,8 @@
  },
  {
   "slug": "wool-bloom",
+  "short": "wool",
+  "video": "2026-12-23",
   "name": "Wool Bloom: Unravel Yarn Art",
   "genre": "Yarn puzzle · Cozy",
   "status": "Available now",
@@ -213,6 +225,8 @@
  },
  {
   "slug": "number-hunt",
+  "short": "number",
+  "video": "2026-12-23",
   "name": "Number Hunt: Find the Number",
   "genre": "Number puzzle · Brain training",
   "status": "Available now",
@@ -235,6 +249,7 @@
  },
  {
   "slug": "puzzle-box",
+  "short": "puzzle",
   "name": "Puzzle Box: Daily Brain Mix",
   "genre": "Puzzle collection · Daily",
   "status": "Available now",
@@ -250,6 +265,7 @@
  },
  {
   "slug": "trace-buddy",
+  "short": "trace",
   "name": "Trace Buddy: ABC & 123 Tracing",
   "genre": "Kids learning · Handwriting",
   "status": "Available now",
@@ -263,6 +279,7 @@
  },
  {
   "slug": "tile-express",
+  "short": "tile",
   "name": "Tile Express: Mosaic Train",
   "genre": "Mosaic puzzle · Relaxing",
   "status": "Available now",
@@ -276,6 +293,7 @@
  },
  {
   "slug": "sandy-pop",
+  "short": "sandy",
   "name": "Sandy Pop: Color Sand Puzzle",
   "genre": "Sand puzzle · Relaxing",
   "status": "Available now",
@@ -296,6 +314,9 @@
  },
  {
   "slug": "duckling-rush",
+  "short": "duck",
+  "video": "2026-12-23",
+  "iosUrl": "https://apps.apple.com/app/duckling-rush-gate-crowd/id6843230236",
   "name": "Duckling Rush: Gate Crowd",
   "genre": "Arcade · Crowd runner",
   "status": "Available now",
@@ -309,6 +330,8 @@
  },
  {
   "slug": "comet-keeper",
+  "short": "comet",
+  "iosUrl": "https://apps.apple.com/app/comet-keeper-brick-breaker/id6849009488",
   "name": "Comet Keeper: Brick Breaker",
   "genre": "Arcade · Brick breaker",
   "status": "Coming soon",
@@ -321,6 +344,7 @@
  },
  {
   "slug": "bug-parade",
+  "short": "bug",
   "name": "Bug Parade: Garden Spray",
   "genre": "Arcade · One-thumb shooter",
   "status": "Available now",
@@ -334,6 +358,7 @@
  },
  {
   "slug": "slide-home",
+  "short": "slide",
   "name": "Slide Home: Color Block Puzzle",
   "genre": "Block puzzle · Relaxing",
   "status": "Available now",
@@ -347,6 +372,7 @@
  },
  {
   "slug": "fruity-blast",
+  "short": "fruity",
   "name": "Fruity Blast: Fruit Pop Puzzle",
   "genre": "Fruit pop puzzle · Relaxing",
   "status": "Available now",
@@ -360,6 +386,7 @@
  },
  {
   "slug": "purr-quilt",
+  "short": "purr",
   "name": "Purr Quilt: Cat Logic Puzzle",
   "genre": "Logic puzzle · Cozy",
   "status": "Available now",
@@ -373,6 +400,8 @@
  },
  {
   "slug": "math-buddy",
+  "short": "math",
+  "video": "2026-12-23",
   "name": "Math Buddy: Fun Math for Kids",
   "genre": "Kids learning · Math",
   "status": "Available now",
