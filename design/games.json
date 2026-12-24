@@ -162,6 +162,15 @@
   "genre": "Fruit pop puzzle · Relaxing"
  },
  {
+  "slug": "monster-barber",
+  "name": "Furmageddon",
+  "stage": "",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "swarm-conductor",
   "name": "Glowsong",
   "stage": "`production`",
@@ -196,6 +205,15 @@
   "source": "Docs/GameDesign.md",
   "missing": 6,
   "genre": ""
+ },
+ {
+  "slug": "last-frequency",
+  "name": "Gull Point Radio",
+  "stage": "`prototype` Unity chưa test",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Radio · Giải đố suy luận"
  },
  {
   "slug": "heist-tower",
