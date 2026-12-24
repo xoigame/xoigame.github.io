@@ -360,6 +360,15 @@
   "genre": ""
  },
  {
+  "slug": "magnet-mech",
+  "name": "Polar Punk",
+  "stage": "đủ code + hình, chưa test Unity",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "purr-quilt",
   "name": "Purr Quilt: Cat Logic Puzzle",
   "stage": "`prototype`",
