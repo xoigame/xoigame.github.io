@@ -99,21 +99,21 @@
   "genre": "Arcade · Crowd runner"
  },
  {
-  "slug": "echo-heist",
-  "name": "Echo Heist",
-  "stage": "`production`, gameplay đủ, art còn hình tạm, chưa phát hành.",
-  "updated": "2026-12-23",
-  "source": "Docs/GameDesign.md",
-  "missing": 0,
-  "genre": ""
- },
- {
   "slug": "echo-knight",
   "name": "Echo Knight",
   "stage": "`prototype`",
   "updated": "2026-12-23",
   "source": "Docs/GameDesign.md",
   "missing": 3,
+  "genre": ""
+ },
+ {
+  "slug": "echo-heist",
+  "name": "EchoHeist",
+  "stage": "",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
   "genre": ""
  },
  {
@@ -244,9 +244,9 @@
  },
  {
   "slug": "liars-village",
-  "name": "Liar's Village",
-  "stage": "`hoàn thiện trong Unity`",
-  "updated": "2026-12-23",
+  "name": "LiarsVillage",
+  "stage": "",
+  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
@@ -307,9 +307,9 @@
  },
  {
   "slug": "paint-the-monster",
-  "name": "Paint the Monster",
-  "stage": "`vertical-slice → phát hành`",
-  "updated": "2026-12-23",
+  "name": "PaintTheMonster",
+  "stage": "",
+  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
