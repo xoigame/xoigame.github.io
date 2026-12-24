@@ -126,6 +126,15 @@
   "genre": ""
  },
  {
+  "slug": "fathom-haul",
+  "name": "Fathom Haul",
+  "stage": "",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "fist-of-ages",
   "name": "FistOfAges",
   "stage": "`prototype`",
@@ -399,7 +408,7 @@
   "slug": "rain-garden",
   "name": "RainGarden",
   "stage": "`production`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
