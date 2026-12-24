@@ -396,19 +396,19 @@
   "genre": "Puzzle collection · Daily"
  },
  {
+  "slug": "rain-garden",
+  "name": "Rain Garden: Water Pipe Puzzle",
+  "stage": "`production`",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Pipe puzzle · Cozy"
+ },
+ {
   "slug": "rainbow-rover",
   "name": "RainbowRover",
   "stage": "`prototype`",
   "updated": "2026-12-23",
-  "source": "Docs/GameDesign.md",
-  "missing": 0,
-  "genre": ""
- },
- {
-  "slug": "rain-garden",
-  "name": "RainGarden",
-  "stage": "`production`",
-  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
