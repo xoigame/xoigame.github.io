@@ -558,6 +558,15 @@
   "genre": ""
  },
  {
+  "slug": "storm-chaser",
+  "name": "StormChaser",
+  "stage": "",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "the-judge",
   "name": "TheJudge",
   "stage": "`vertical-slice` (GĐ3 2026-12-19; art còn placeholder)",
