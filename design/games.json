@@ -390,7 +390,7 @@
   "slug": "rainbow-rover",
   "name": "RainbowRover",
   "stage": "`prototype`",
-  "updated": "2026-12-24",
+  "updated": "2026-12-23",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
@@ -471,7 +471,7 @@
   "slug": "skywhale-caravan",
   "name": "Skywhale Caravan",
   "stage": "`alpha`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
