@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gull Point Radio — Game Design + Kỹ thuật · XOI GAME</title>
+<meta name="theme-color" content="#11120f"><link rel="icon" href="/assets/brand.png">
+<link rel="stylesheet" href="/assets/site.css?v=arcade-20261109">
+<link rel="stylesheet" href="/design/design.css?v=20261221">
+</head>
+<body>
+<header class="site-header"><div class="wrap"><a class="brand" href="/" aria-label="XOI GAME"><img class="brand-mark" src="/assets/brand.png" width="42" height="42" alt="">XOI GAME</a><nav class="nav" aria-label="Điều hướng"><a href="/design/">Mục lục design</a><a class="nav-cta" href="/">Trang chủ</a></nav></div></header>
+<main id="main" class="wrap dz">
+<div class="dz-hero"><div><p class="eyebrow">GAME DESIGN + KỸ THUẬT</p><h1>Gull Point Radio</h1><p class="dz-lead">Trực đài một mình trong đêm bão: vặn núm tìm giọng người, nghe âm thanh phía sau giọng nói để suy ra họ đứng ở đâu, rồi vẽ đường cho họ về.</p><ul class="dz-chips"><li>Android</li><li>iOS (iPhone + iPad)</li><li>Màn dọc</li><li>2D</li></ul></div></div>
+<nav class="dz-toc" aria-label="Mục"><a href="#game-design">Game design</a><a href="#ky-thuat">Kỹ thuật</a><a href="#so-do">Số đo</a><a href="#bai-hoc">Bài học</a><a href="#nhat-ky">Nhật ký</a></nav>
+<section id="game-design"><h2>Game design</h2><p>Tên chốt 24/12/2026 (tên cũ: Last Frequency). Bản này chưa có ai chơi thử ngoài máy.</p><h3>Một câu</h3>
+<p>Trực đài một mình trong đêm bão: vặn núm tìm giọng người, nghe âm thanh <b>phía sau</b> giọng nói để suy ra họ đứng ở đâu, rồi vẽ đường cho họ về nhà còn đèn.</p>
+<p>Có thứ khác cũng đang gọi. Echo nói giống người, nhưng nơi nó đứng không có trên bản đồ.</p>
+<h3>Vòng lặp cốt lõi</h3>
+<ul>
+<li>15 giây: vặn núm, bắt được một giọng, bấm BEHIND IT, nghe hai âm nền.</li>
+<li>1 phút: tìm ngã tư chạm đủ các âm đó, vẽ đường, gửi, nhìn họ đi trên bản đồ trong lúc nghe người kế tiếp.</li>
+<li>Một đêm: 20–70 giây ở mười đêm đầu, 1,5–3 phút về sau, trùm dài hơn.</li>
+<li>Nhiều ngày: nâng trạm, mở trang chuyện của 24 giọng, bão mỗi ngày, luật mỗi tuần, The Long Night.</li>
+</ul>
+<h3>Cơ chế và tương tác chéo</h3>
+<div class="dz-table"><table><thead><tr><th>Cơ chế</th><th>Chạm vào cơ chế khác</th></tr></thead><tbody><tr><td>Dò sóng</td><td>tín hiệu trôi, sét giật kim, hai giọng sát nhau đều làm mất thời gian nghe</td></tr><tr><td>Suy vị trí từ âm nền</td><td>mỗi bộ âm chỉ khớp một ngã tư; không khớp ngã tư nào nghĩa là Echo</td></tr><tr><td>Pin</td><td>nghe giọng, nghe âm nền và mỗi đoạn đường đều ăn chung một bình</td></tr><tr><td>Tin tưởng</td><td>nghe hết chuyện thì đường rẻ hơn và người đó giúp lại, nhưng người khác đang yếu dần</td></tr><tr><td>Đường nét đứt</td><td>có thể đã sập: liều đường ngắn hay đi vòng; người gọi biết vài đường</td></tr><tr><td>Echo</td><td>mượn tên đã được dặn, giả người vừa cứu, hoặc nhại nguyên văn; để lọt là mất pin và mất một người</td></tr><tr><td>Quan hệ giữa hai người gọi</td><td>tin nhau, không chịu đi trước nhau, không chịu ở chung nhà</td></tr><tr><td>14 luật đêm</td><td>nước dâng, lở tuyết, đường kính, bản đồ mờ, đèn luân phiên, người không nói được… ghép đôi với nhau</td></tr></tbody></table></div>
+<h3>Vùng, trùm, set-piece</h3>
+<div class="dz-table"><table><thead><tr><th>Vùng</th><th>Cảm giác riêng</th><th>Trùm</th></tr></thead><tbody><tr><td>Harrow Town (1–10)</td><td>mưa, phố ngập, học nghề</td><td>The Shuffle: cắt một lần là cả dải sóng bị xáo</td></tr><tr><td>Skerry Island (11–20)</td><td>biển nuốt dần đường thấp, sét</td><td>The Shadow: bám lên sóng người yếu nhất và rút sức họ</td></tr><tr><td>Mount Vesper (21–30)</td><td>tuyết, không ai đứng yên, đường vỡ sau lưng</td><td>The Walker: tự đi trên bản đồ về phía nhà còn đèn</td></tr><tr><td>Halden Station (31–40)</td><td>trong nhà đài bỏ hoang, không ai xưng tên</td><td>Frequency Zero: nhiều giọng, chỉ một người là thật</td></tr></tbody></table></div>
+<h3>Bảng đêm và nét mới</h3>
+<div class="dz-table"><table><thead><tr><th>Đêm</th><th>Vùng</th><th>Tên</th><th>Nét mới</th></tr></thead><tbody><tr><td>1</td><td>Harrow Town</td><td>First Call</td><td>Your first caller</td></tr><tr><td>2</td><td>Harrow Town</td><td>Two Voices</td><td>Two callers, one battery</td></tr><tr><td>3</td><td>Harrow Town</td><td>Dotted Roads</td><td>Roads you can't be sure of</td></tr><tr><td>4</td><td>Harrow Town</td><td>A Friend With Tools</td><td>Hear them out, they help you</td></tr><tr><td>5</td><td>Harrow Town</td><td>Borrowed Name</td><td>Something is using a name</td></tr><tr><td>6</td><td>Harrow Town</td><td>Three Of Us</td><td>A family, fading fast</td></tr><tr><td>7</td><td>Harrow Town</td><td>Sisters</td><td>Two callers who know each other</td></tr><tr><td>8</td><td>Harrow Town</td><td>Dead Stations</td><td>Signals with nobody there</td></tr><tr><td>9</td><td>Harrow Town</td><td>The Parrot</td><td>An Echo with nothing of its own</td></tr><tr><td>10</td><td>Harrow Town</td><td>The Shuffle</td><td>Boss: it moves the whole band</td></tr><tr><td>11</td><td>Skerry Island</td><td>High Water</td><td>The sea takes the low roads</td></tr><tr><td>12</td><td>Skerry Island</td><td>Loose Signal</td><td>Signals that slide away</td></tr><tr><td>13</td><td>Skerry Island</td><td>Not Without Them</td><td>A caller who won't go first</td></tr><tr><td>14</td><td>Skerry Island</td><td>Twin Sounds</td><td>Two places, one sound</td></tr><tr><td>15</td><td>Skerry Island</td><td>Lightning</td><td>Strikes throw the needle</td></tr><tr><td>16</td><td>Skerry Island</td><td>Came Back Out</td><td>Someone you already saved</td></tr><tr><td>17</td><td>Skerry Island</td><td>Party Line</td><td>Two callers on top of each other</td></tr><tr><td>18</td><td>Skerry Island</td><td>School Trip</td><td>Four lives on one call</td></tr><tr><td>19</td><td>Skerry Island</td><td>Bad Blood</td><td>Two who won't share a house</td></tr><tr><td>20</td><td>Skerry Island</td><td>The Shadow</td><td>Boss: it sits on their signal</td></tr><tr><td>21</td><td>Mount Vesper</td><td>Glass Roads</td><td>Roads that break behind you</td></tr><tr><td>22</td><td>Mount Vesper</td><td>Restless</td><td>Callers who keep walking</td></tr><tr><td>23</td><td>Mount Vesper</td><td>Two Liars</td><td>Two Echoes in one night</td></tr><tr><td>24</td><td>Mount Vesper</td><td>Faded Map</td><td>Places with no names on them</td></tr><tr><td>25</td><td>Mount Vesper</td><td>The Shed Radio</td><td>A friend who lights the dial</td></tr><tr><td>26</td><td>Mount Vesper</td><td>Snow Slide</td><td>The mountain closes roads</td></tr><tr><td>27</td><td>Mount Vesper</td><td>He Was Resting</td><td>Old grudge, thin roads</td></tr><tr><td>28</td><td>Mount Vesper</td><td>Whiteout</td><td>Lightning, and nobody stays put</td></tr><tr><td>29</td><td>Mount Vesper</td><td>Failing Lamps</td><td>Only one house lit at a time</td></tr><tr><td>30</td><td>Mount Vesper</td><td>The Walker</td><td>Boss: it is coming to you</td></tr><tr><td>31</td><td>Halden Station</td><td>No Names</td><td>Nobody says who they are</td></tr><tr><td>32</td><td>Halden Station</td><td>Outnumbered</td><td>More of them than of us</td></tr><tr><td>33</td><td>Halden Station</td><td>Half A Map</td><td>Blank places that sound alike</td></tr><tr><td>34</td><td>Halden Station</td><td>Night Shift</td><td>Dark houses, rising water</td></tr><tr><td>35</td><td>Halden Station</td><td>The Silent One</td><td>A real caller with no voice</td></tr><tr><td>36</td><td>Halden Station</td><td>Two On One Wave</td><td>An Echo under a real voice</td></tr><tr><td>37</td><td>Halden Station</td><td>Keep Moving</td><td>Restless, on glass</td></tr><tr><td>38</td><td>Halden Station</td><td>Long Dark</td><td>You start on a weak battery</td></tr><tr><td>39</td><td>Halden Station</td><td>Everyone At Once</td><td>Seven signals, all now</td></tr><tr><td>40</td><td>Halden Station</td><td>Frequency Zero</td><td>Boss: only one of them is real</td></tr></tbody></table></div>
+<h3>Độ khó và nhịp</h3>
+<ul>
+<li>Đo bằng bot có độ trễ như người: bot cẩn thận thắng cả 40 đêm với 3 sao; bot tin mọi giọng nói mất sao ở gần hết các đêm có Echo.</li>
+<li>Bốn đêm đầu không thể thua. Áp lực thật bắt đầu từ đêm 8, trùm đầu ở đêm 10.</li>
+<li>Chưa có số đo của người thật.</li>
+</ul>
+<h3>FTUE</h3>
+<ul>
+<li>Mở lần đầu vào thẳng đêm 1, không bảng chữ nào chặn trước.</li>
+<li>Ngón tay chỉ đúng việc kế tiếp: quay núm, bấm BEHIND IT, chạm ngã tư, chạm nhà sáng, gửi.</li>
+<li>Đêm 5 dạy cắt máy Echo đầu tiên.</li>
+</ul>
+<h3>Tắt tiếng vẫn chơi được</h3>
+<p>Mỗi âm nền hiện thành một thẻ có hình và một dòng tả. Lời thoại có phụ đề, dạng sóng nảy theo tiếng, thang sóng có gợn, máy rung nhẹ.</p>
+<h3>Meta và chơi lại</h3>
+<ul>
+<li>Sáu món nâng trạm, mỗi món đổi cách chơi (biết hướng, thêm nhà đèn, đường rẻ hơn…).</li>
+<li>Mời một người đã cứu trực cùng: mỗi nghề một món quà.</li>
+<li>24 giọng, mỗi người 3 trang chuyện; 12 cặp quen nhau; 12 huy hiệu.</li>
+<li>Tonight's Storm (chuỗi ngày), luật tuần, The Long Night (vô tận, chọn 1 trong 3 thẻ mỗi giờ), bão theo số để rủ bạn chơi cùng đề.</li>
+<li>Tám mặt núm khác hình, vài cái có trò riêng khi vặn.</li>
+</ul>
+<h3>Kiếm tiền</h3>
+<ul>
+<li>Quảng cáo xen kẽ chỉ ở nút NEXT, từ sau đêm 10, cách ít nhất 3 đêm và 150 giây.</li>
+<li>Quảng cáo thưởng tự nguyện: chơi tiếp khi hết pin, nhân đôi bóng đèn, quà ngày, đồ dùng, pháo sáng sau khi thua.</li>
+<li>Năm gói bóng đèn $0.99–$19.99, gói khởi đầu $1.99, gói bỏ quảng cáo $5.99.</li>
+</ul></section>
+<section id="ky-thuat"><h2>Kỹ thuật</h2><ul>
+<li>Unity 6000.6, uGUI 2D, màn dọc, iPhone + iPad + Android.</li>
+<li>Lõi C# không phụ thuộc Unity, tất định: cùng đề, cùng thao tác thì cùng kết quả. 300 bản đồ khớp từng đường với bản thử trên web.</li>
+<li>Đêm sinh theo số: bản đồ, chỗ đứng, âm nền, người gọi, Echo đều rút từ một số, và máy luôn kiểm có lời giải duy nhất.</li>
+<li>24 âm địa danh, nền mưa gió, nhạc đều tổng hợp bằng code. Giọng nói dự kiến dùng Kokoro (Apache-2.0); chưa sinh.</li>
+<li>Tiếng trên sóng đi qua bộ lọc loa; nhiễu, tiếng rít và giọng trộn theo độ lệch tần số.</li>
+<li>Đường, dạng sóng, thang sóng, mưa tuyết, hạt sáng đều vẽ bằng lưới, không cần hình.</li>
+</ul></section>
+<section id="so-do"><h2>Số đo</h2><p>Bot mô phỏng 4 kiểu người chơi (careful, quick, trusting, sloppy), nguồn <code>Docs/bot-2026-12-24.txt</code>. Đây là số của bot, <b>chưa có người thật</b>; D1/D7 chưa đo.</p>
+<ul>
+<li>Đối chiếu bản đồ với bản web: lệch 0/300. Dàn nhân vật: 24 người, 12 luồng, 502 câu thoại.</li>
+<li>40 đêm: kiểu careful thắng hạng 3 sao đủ 40/40 đêm, pin còn từ 90 % (đêm 4) xuống 7 % (đêm 39) — áp lực tăng dần, không đêm nào khoá chết người cẩn thận.</li>
+<li>Kiểu trusting (tin mọi thứ) rớt từ đêm 8 (cứu 1/2) và thua gần hết từ đêm 10: luật "kiểm tra trước khi tin" được thưởng đúng chỗ.</li>
+<li>Bão (200 ván): careful thắng 84 %, quick 83 %, sloppy 74 %, trusting 59 %. Hằng ngày (60): 82/82/67/48 %. Hằng tuần (14): 71/79/50/36 %.</li>
+<li>Giờ trùm (hour 1→10) cho careful: thắng 100/93/93/95/75 %; hour 10 cho trusting 0 %, sloppy 42 %.</li>
+<li>Hai báo bất kỳ: lời thoại trùng 4,4 %, người gọi trùng 11,4 %.</li>
+<li>Thời lượng một đêm: 18–60 s đêm đầu, 130–210 s từ đêm 10 trở đi.</li>
+</ul></section>
+<section id="bai-hoc"><h2>Bài học</h2><h3>Game design</h3>
+<ul>
+<li>Kẻ giả mạo phải lộ bằng logic, không bằng cảm giác. Echo có cặp âm không ngã tư nào có, nên người chơi luôn chứng minh được.</li>
+<li>Muốn bớt cảm giác lặp thì thêm câu nói riêng cho từng người, không thêm loại người. Thoại trùng giữa hai đêm giảm từ 27 % xuống 4,4 % khi có 24 người với hơn 500 câu.</li>
+<li>Quan hệ giữa hai người gọi (không đi trước nhau, không ở chung nhà) tạo quyết định mới mà không cần thêm nút nào.</li>
+<li>Trùm để hết giờ mới thua thì bot đứng nhìn. Cho nó đổi mặt sau mỗi lần cắt thì người chơi phải nghe lại từ đầu.</li>
+</ul>
+<h3>Unity</h3>
+<ul>
+<li>Biên dịch thử toàn bộ script bằng dotnet, trỏ vào DLL của Unity và Library của game cùng khung (<code>Tools/OffCheck</code>). Hơn 1.500 dòng giao diện chỉ còn 4 lỗi, sửa xong trước khi tới lượt mở Unity.</li>
+<li>Hình núm xoay còn vùng chạm đứng yên: tách hai vật, nếu không góc kéo bị tính trong hệ toạ độ đang quay.</li>
+<li>Trang giao diện dựng mới khi mở, huỷ khi đóng. Không phải đồng bộ trạng thái cũ, và không tích vật thể.</li>
+</ul>
+<h3>Tối ưu</h3>
+<ul>
+<li>Chữ đổi mỗi giây dùng <code>SetText("{0}%", n)</code>, chỉ gọi khi số đổi.</li>
+<li>Đường đi, mưa, dạng sóng, hạt sáng dùng chung một lớp vẽ lưới, không tạo vật thể lúc chơi.</li>
+</ul>
+<h3>Tổ chức</h3>
+<ul>
+<li>Chọn số hạt giống cho 40 đêm bằng máy: thử 40 số mỗi đêm, chấm theo thời gian, pin còn lại và việc bot cả tin có bị phạt không.</li>
+<li>Hình tạm và hình thật chung tên file. Thay hình không phải sửa code.</li>
+<li>Lệnh shell trên Windows dài quá khoảng 20.000 ký tự thì bị từ chối cả lệnh. File dài ghi bằng công cụ ghi file.</li>
+</ul>
+<h3>Đã tận dụng lại</h3>
+<ul>
+<li>Lớp nối quảng cáo, mua hàng, thông báo, đánh giá từ Turnkeep. Rung từ Liars Village. Script chạy test và khoá Unity dùng chung.</li>
+<li>Bộ đo chữ tràn khung <code>com.xoi.uiaudit</code>.</li>
+</ul></section>
+<section id="nhat-ky"><h2>Nhật ký</h2><ul>
+<li>22/12/2026: bản thử trên web, đo 300 đêm.</li>
+<li>24/12/2026: viết lại thành game Unity đủ 40 đêm, 4 vùng, 4 trùm, meta, cửa hàng. Đang dùng hình tạm, chưa có giọng nói.</li>
+</ul></section>
+</main>
+</body>
+</html>
