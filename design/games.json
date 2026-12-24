@@ -119,8 +119,8 @@
  {
   "slug": "ember-anvil",
   "name": "EmberAnvil",
-  "stage": "`art-dich-vu-da-gan`",
-  "updated": "2026-12-23",
+  "stage": "`cho-tac-gia-choi-thu`",
+  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
@@ -162,6 +162,15 @@
   "genre": "Fruit pop puzzle · Relaxing"
  },
  {
+  "slug": "monster-barber",
+  "name": "Furmageddon",
+  "stage": "",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "swarm-conductor",
   "name": "Glowsong",
   "stage": "`production`",
@@ -198,6 +207,15 @@
   "genre": ""
  },
  {
+  "slug": "last-frequency",
+  "name": "Gull Point Radio",
+  "stage": "`prototype` Unity chưa test",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Radio · Giải đố suy luận"
+ },
+ {
   "slug": "heist-tower",
   "name": "Heist Tower",
   "stage": "`vertical-slice` (code xong, AdMob + Firebase thật; chờ art ChatGPT)",
@@ -232,15 +250,6 @@
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
- },
- {
-  "slug": "last-frequency",
-  "name": "Gull Point Radio",
-  "stage": "`prototype` Unity chưa test",
-  "updated": "2026-12-24",
-  "source": "Docs/GameDesign.md",
-  "missing": 0,
-  "genre": "Radio · Giải đố suy luận"
  },
  {
   "slug": "last-tower",
@@ -292,15 +301,6 @@
   "name": "MergeLighthouse",
   "stage": "`prototype`",
   "updated": "2026-12-23",
-  "source": "Docs/GameDesign.md",
-  "missing": 0,
-  "genre": ""
- },
- {
-  "slug": "monster-barber",
-  "name": "Furmageddon",
-  "stage": "",
-  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": ""
