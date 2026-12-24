@@ -525,8 +525,8 @@
   "slug": "stickman-three-kingdoms",
   "name": "StickmanThreeKingdoms",
   "stage": "`vertical-slice`",
-  "updated": "2026-12-23",
-  "source": "Docs/GameBrief.md",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
   "missing": 1,
   "genre": ""
  },
