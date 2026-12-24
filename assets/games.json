@@ -423,5 +423,16 @@
   "accent": "#4aa8e8",
   "package": "com.xoigame.snowballvalley",
   "audience": "action"
+ },
+ {
+  "slug": "word-orchard",
+  "name": "Word Orchard: Word Connect",
+  "genre": "Word puzzle · Cozy",
+  "status": "Coming soon",
+  "description": "Swipe letters to spell words and grow fruit trees in a cozy word connect puzzle. 400 levels, 8 gardens, offline play and no timer.",
+  "image": "/assets/games/word-orchard-hero.jpg",
+  "accent": "#5fa83a",
+  "package": "com.xoigame.wordorchard",
+  "audience": "puzzle"
  }
 ]
