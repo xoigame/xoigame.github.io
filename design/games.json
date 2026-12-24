@@ -315,6 +315,15 @@
   "genre": ""
  },
  {
+  "slug": "pawn-eater",
+  "name": "Pawn Eater",
+  "stage": "",
+  "updated": "2026-12-24",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
   "slug": "pinball-crawl",
   "name": "Pinball Crawl",
   "stage": "`prototype` (gameplay đủ 3 vùng, art placeholder)",
