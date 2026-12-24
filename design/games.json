@@ -667,11 +667,11 @@
  },
  {
   "slug": "word-orchard",
-  "name": "WordOrchard",
-  "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "name": "Word Orchard: Word Connect",
+  "stage": "`live`",
+  "updated": "2026-12-24",
   "source": "Docs/GameDesign.md",
   "missing": 0,
-  "genre": ""
+  "genre": "Word puzzle · Cozy"
  }
 ]
