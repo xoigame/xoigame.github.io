@@ -437,5 +437,16 @@
   "package": "com.xoigame.wordorchard",
   "audience": "puzzle",
   "released": "2026-12-24"
+ },
+ {
+  "slug": "rain-garden",
+  "name": "Rain Garden: Water Pipe Puzzle",
+  "genre": "Pipe puzzle · Cozy",
+  "status": "In development",
+  "description": "Place and turn bamboo pipes to guide the rain and bloom every flower. A cozy water pipe puzzle with 300 levels on 6 floating islands, playable offline.",
+  "image": "/assets/games/rain-garden-hero.jpg",
+  "accent": "#4c9f3a",
+  "package": "com.xoigame.raingarden",
+  "audience": "puzzle"
  }
 ]
