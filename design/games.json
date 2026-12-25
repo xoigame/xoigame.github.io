@@ -282,9 +282,9 @@
   "slug": "marble-rush",
   "name": "Marble Rush: Quick Brain Game",
   "stage": "",
-  "updated": "2026-12-23",
-  "source": "Docs/OVERHAUL-PLAN.md",
-  "missing": 2,
+  "updated": "2026-12-25",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
   "genre": "Brain training · Reflex puzzle"
  },
  {
