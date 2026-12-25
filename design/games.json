@@ -489,9 +489,9 @@
   "slug": "slide-home",
   "name": "Slide Home: Color Block Puzzle",
   "stage": "",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
-  "missing": 3,
+  "missing": 2,
   "genre": "Block puzzle · Relaxing"
  },
  {
@@ -507,9 +507,9 @@
   "slug": "star-dial",
   "name": "Star Dial: Rotate Ring Puzzle",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
-  "missing": 3,
+  "missing": 2,
   "genre": "Rotate puzzle · Relaxing"
  },
  {
@@ -624,7 +624,7 @@
   "slug": "tile-express",
   "name": "Tile Express: Mosaic Train",
   "stage": "",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
   "missing": 2,
   "genre": "Mosaic puzzle · Relaxing"
