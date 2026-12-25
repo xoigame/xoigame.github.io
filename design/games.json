@@ -252,13 +252,13 @@
   "genre": ""
  },
  {
-  "slug": "lantern-bay",
-  "name": "LanternBay",
+  "slug": "lantern-otter",
+  "name": "Lantern Otter: Cozy Fishing",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
   "missing": 0,
-  "genre": ""
+  "genre": "Fishing · Cozy"
  },
  {
   "slug": "last-tower",
