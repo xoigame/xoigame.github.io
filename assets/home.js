@@ -1,5 +1,5 @@
-// Trang chủ "vào là chơi": đọc /assets/games.json — game có trường `play` vào lưới "Play in your browser",
-// game chưa có bản web vào "Coming soon". Thêm game: sửa games.json, không sửa file này.
+// Trang chủ = danh sách game: đọc /assets/games.json — game có trường `play` vào lưới đầu (bấm là vào trang chơi),
+// game chỉ có app vào "More games for your phone", chưa có gì vào "Coming soon". Thêm game: sửa games.json, không sửa file này.
 const playGrid = document.querySelector('#play-grid');
 const soonGrid = document.querySelector('#soon-grid');
 const appGrid = document.querySelector('#app-grid');
@@ -11,68 +11,95 @@ function el(tag, cls, text) {
   return e;
 }
 
-function playCard(game) {
-  const p = game.play;
-  const card = el('article', 'play-card');
-  card.style.setProperty('--card-accent', game.accent);
+const CATEGORY_NAMES = { puzzle: 'Puzzle', brain: 'Brain', action: 'Action' };
 
-  const main = el('a', 'play-main');
-  main.href = p.url;
-  main.setAttribute('aria-label', `Play ${game.name}`);
-  const img = el('img');
-  img.src = game.image; img.alt = ''; img.loading = 'lazy'; img.width = 800; img.height = 450;
-  const badges = el('span', 'play-badges');
-  badges.append(el('span', p.demo ? 'badge instant' : 'badge', p.demo ? '⚡ Instant demo' : `⬇ ${p.size}`));
-  badges.append(el('span', 'badge', p.orientation === 'landscape' ? '↔ Landscape' : '↕ Portrait'));
-  main.append(img, badges, el('span', 'play-chip', '▶ PLAY'));
-
-  const body = el('div', 'play-body');
-  if (p.icon) {
-    const icon = el('img', 'play-icon');
-    icon.src = p.icon; icon.alt = ''; icon.loading = 'lazy'; icon.width = 52; icon.height = 52;
-    body.append(icon);
-  }
-  const title = el('div', 'play-title');
-  title.append(el('h3', '', game.name), el('p', '', game.genre));
-  body.append(title);
-
-  const links = el('div', 'play-links');
-  if (game.playUrl) {
-    const a = el('a', '', 'Get the app ↗');
-    a.href = game.playUrl; a.rel = 'noopener';
-    links.append(a);
-  }
-  const about = el('a', '', 'About the game');
-  about.href = `/${game.slug}/`;
-  links.append(about);
-
-  card.append(main, body, links);
-  return card;
+// Icon vuông: `icon` riêng > bộ icon ở /get/icons (theo `short`) > icon của bản chơi > ảnh bìa.
+function iconOf(game) {
+  return game.icon || (game.short ? `/get/icons/${game.short}.webp` : game.play?.icon || game.image);
 }
 
-function soonCard(game) {
-  const a = el('a', 'soon-card');
-  a.href = `/${game.slug}/`;
+function tile(game, href, label, note) {
+  const a = el('a', 'tile');
+  a.href = href;
+  a.setAttribute('aria-label', `${label} ${game.name}`);
+  a.style.setProperty('--card-accent', game.accent);
+  a.dataset.text = `${game.name} ${game.genre} ${CATEGORY_NAMES[game.play?.category] || ''}`.toLowerCase();
+  a.dataset.category = game.play?.category || '';
+  a.dataset.instant = game.play?.demo ? '1' : '';
+  const art = el('span', 'tile-art');
   const img = el('img');
-  img.src = game.image; img.alt = ''; img.loading = 'lazy'; img.width = 640; img.height = 400;
-  const d = el('div');
-  d.append(el('h3', '', game.name), el('p', '', game.genre));
-  a.append(img, d);
+  img.alt = ''; img.loading = 'lazy'; img.width = 256; img.height = 256;
+  img.addEventListener('error', () => { img.src = game.image; }, { once: true });
+  img.src = iconOf(game);
+  art.append(img);
+  a.append(art, el('span', 'tile-name', game.name.split(':')[0]), el('span', 'tile-note', note));
   return a;
 }
 
-fetch('/assets/games.json?v=20261206')
+function playTile(game) {
+  const p = game.play;
+  // Bản thử Cloudflare thiếu R2: build.py đặt play.unavailable -> chỉ dẫn về trang giới thiệu.
+  if (p.unavailable) return tile(game, `/${game.slug}/`, 'About', 'Not in this preview yet');
+  return tile(game, `/${game.slug}/#playnow`, 'Play', p.demo ? 'Plays instantly' : `${p.size} download`);
+}
+
+function appTile(game) {
+  const where = [game.playUrl && 'Android', game.iosUrl && 'iOS'].filter(Boolean).join(' · ');
+  return tile(game, `/${game.slug}/`, 'About', where || game.genre);
+}
+
+// Tìm theo tên/thể loại + chip lọc. Chip sinh từ dữ liệu nên thêm thể loại mới không phải sửa trang.
+function setUpFinder(playable) {
+  const finder = document.querySelector('#finder');
+  const search = document.querySelector('#game-search');
+  const chips = document.querySelector('#game-chips');
+  const empty = document.querySelector('#game-empty');
+  const count = document.querySelector('#game-count');
+  let filter = 'all';
+
+  function apply() {
+    const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const card of playGrid.children) {
+      const inFilter = filter === 'all' || (filter === 'instant' ? card.dataset.instant : card.dataset.category === filter);
+      card.hidden = !(inFilter && words.every((w) => card.dataset.text.includes(w)));
+      if (!card.hidden) shown += 1;
+    }
+    empty.hidden = shown > 0;
+    count.textContent = `${shown} games`;
+    for (const b of chips.children) b.setAttribute('aria-pressed', String(b.dataset.filter === filter));
+  }
+
+  const names = { all: 'All', instant: 'Instant', ...CATEGORY_NAMES };
+  const present = new Set(playable.map((g) => g.play.category));
+  const keys = ['all', ...(playable.some((g) => g.play.demo) ? ['instant'] : []), ...Object.keys(CATEGORY_NAMES).filter((k) => present.has(k))];
+  chips.replaceChildren(...keys.map((key) => {
+    const b = el('button', '', names[key]);
+    b.type = 'button';
+    b.dataset.filter = key;
+    b.addEventListener('click', () => { filter = key; apply(); });
+    return b;
+  }));
+  search.addEventListener('input', apply);
+  document.querySelector('#game-reset').addEventListener('click', () => { filter = 'all'; search.value = ''; apply(); });
+  finder.hidden = false;
+  apply();
+}
+
+fetch('/assets/games.json?v=lobby-1')
   .then((r) => {
     if (!r.ok) throw new Error('catalog');
     return r.json();
   })
   .then((games) => {
-    playGrid.replaceChildren(...games.filter((g) => g.play).map(playCard));
+    const playable = games.filter((g) => g.play);
+    playGrid.replaceChildren(...playable.map(playTile));
+    setUpFinder(playable);
     // Đã lên store mà chưa có bản web -> lưới "Get it on your phone"; chưa lên store -> "Coming soon" (ẩn khi rỗng).
     const onStore = (g) => g.playUrl || g.iosUrl;
-    appGrid.replaceChildren(...games.filter((g) => !g.play && onStore(g)).sort((a, b) => (b.released || '').localeCompare(a.released || '')).map(soonCard));
+    appGrid.replaceChildren(...games.filter((g) => !g.play && onStore(g)).sort((a, b) => (b.released || '').localeCompare(a.released || '')).map(appTile));
     const soon = games.filter((g) => !g.play && !onStore(g));
-    soonGrid.replaceChildren(...soon.map(soonCard));
+    soonGrid.replaceChildren(...soon.map(appTile));
     soonGrid.closest('section').hidden = !soon.length;
   })
   .catch(() => {

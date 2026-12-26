@@ -14,7 +14,13 @@
    "size": "Instant",
    "orientation": "portrait",
    "demo": true,
-   "icon": "/ring-sort/icon.png"
+   "icon": "/ring-sort/icon.png",
+   "category": "puzzle",
+   "howTo": [
+    "Tap a peg to lift its top rings, then tap another peg to drop them.",
+    "Rings only land on an empty peg or on the same color.",
+    "Fill every peg with one color before the timer runs out."
+   ]
   },
   "audience": "puzzle",
   "package": "com.xoigame.ringsort",
@@ -34,7 +40,13 @@
    "url": "/marble-rush/play/",
    "size": "60 MB",
    "orientation": "landscape",
-   "icon": "/marble-rush/play/icon.png"
+   "icon": "/marble-rush/play/icon.png",
+   "category": "brain",
+   "howTo": [
+    "Read the rule: are you looking for the biggest or the smallest marble?",
+    "Tap the color of the matching marble before the timer runs out.",
+    "Chain correct answers into combos, then chase your best score in endless play."
+   ]
   },
   "audience": "puzzle",
   "iosUrl": "https://apps.apple.com/app/marble-rush-marble-puzzle/id6819539848",
@@ -55,7 +67,13 @@
    "url": "/find-numbers/play/",
    "size": "58 MB",
    "orientation": "landscape",
-   "icon": "/find-numbers/play/icon.png"
+   "icon": "/find-numbers/play/icon.png",
+   "category": "brain",
+   "howTo": [
+    "Tap the numbers on the shuffled board in order, starting from 1.",
+    "Play solo, take on the AI, or challenge a friend on the same screen.",
+    "Stay focused and clear all 100 as fast as you can."
+   ]
   },
   "audience": "puzzle",
   "iosUrl": "https://apps.apple.com/app/find-number-1-100/id6818377827",
@@ -76,7 +94,13 @@
    "url": "/last-tower/play/",
    "size": "96 MB",
    "orientation": "landscape",
-   "icon": "/last-tower/play/icon.png"
+   "icon": "/last-tower/play/icon.png",
+   "category": "action",
+   "howTo": [
+    "Drag to aim, then release to shoot.",
+    "Stop the monsters before they reach your tower.",
+    "Mix fire, ice, poison and piercing skills to meet the next wave."
+   ]
   },
   "audience": "action",
   "package": "com.xoigame.lasttowermonster",
@@ -97,7 +121,13 @@
    "url": "/stickman-archer-duel/play/",
    "size": "108 MB",
    "orientation": "landscape",
-   "icon": "/stickman-archer-duel/play/icon.png"
+   "icon": "/stickman-archer-duel/play/icon.png",
+   "category": "action",
+   "howTo": [
+    "Pull back to aim, then release to loose your arrow.",
+    "Watch the wind and the terrain: you and your rival take turns.",
+    "Land headshots, beat the champions and upgrade your bow and armor."
+   ]
   },
   "audience": "action",
   "package": "com.xoigame.stickmanarcherduel",
@@ -118,7 +148,13 @@
    "url": "/stickman-block-defense/play/",
    "size": "139 MB",
    "orientation": "portrait",
-   "icon": "/stickman-block-defense/play/icon.png"
+   "icon": "/stickman-block-defense/play/icon.png",
+   "category": "action",
+   "howTo": [
+    "Drop block pieces into your wall.",
+    "Complete rows and columns so your defenders fire arrows; chain clears to reach FEVER.",
+    "Stop the siege before it reaches the gate."
+   ]
   },
   "audience": "action",
   "package": "com.xoigame.stickmanblockdefense",
@@ -155,7 +191,13 @@
    "size": "Instant",
    "orientation": "portrait",
    "demo": true,
-   "icon": "/arrow-escape/icon.png"
+   "icon": "/arrow-escape/icon.png",
+   "category": "puzzle",
+   "howTo": [
+    "Tap an arrow to send it straight off the board.",
+    "Pick the right order: bumping into another arrow costs a heart.",
+    "Keep all three hearts to earn three stars."
+   ]
   },
   "released": "2026-11-05"
  },
@@ -177,7 +219,13 @@
    "size": "Instant",
    "orientation": "portrait",
    "demo": true,
-   "icon": "/bolt-pop/icon.png"
+   "icon": "/bolt-pop/icon.png",
+   "category": "puzzle",
+   "howTo": [
+    "Tap a screw to unscrew it.",
+    "Screws drop into the toolbox of the same color.",
+    "Plan your moves and free every plate."
+   ]
   }
  },
  {
@@ -198,7 +246,13 @@
    "size": "Instant",
    "orientation": "portrait",
    "demo": true,
-   "icon": "/star-dial/icon.png"
+   "icon": "/star-dial/icon.png",
+   "category": "puzzle",
+   "howTo": [
+    "Tap the right side of a ring to turn it clockwise, the left side to turn it back, or drag it.",
+    "When the gap in the outer ring reaches the star at the top, the ring slides free.",
+    "Line up the inner rings first for a combo."
+   ]
   }
  },
  {
@@ -220,7 +274,13 @@
    "size": "Instant",
    "orientation": "portrait",
    "demo": true,
-   "icon": "/wool-bloom/icon.png"
+   "icon": "/wool-bloom/icon.png",
+   "category": "puzzle",
+   "howTo": [
+    "Tap a row to send its spool up.",
+    "Each spool pulls every loose stitch of its color out of the knitted picture.",
+    "Plan your spools and keep the slots free."
+   ]
   }
  },
  {
@@ -244,7 +304,8 @@
    "size": "Instant",
    "orientation": "portrait",
    "demo": true,
-   "icon": "/number-hunt/icon.png"
+   "icon": "/number-hunt/icon.png",
+   "category": "brain"
   }
  },
  {
@@ -309,7 +370,13 @@
    "size": "Instant",
    "orientation": "portrait",
    "demo": true,
-   "icon": "/assets/games/sandy-pop-icon.png"
+   "icon": "/assets/games/sandy-pop-icon.png",
+   "category": "puzzle",
+   "howTo": [
+    "Drag a block into the glass tray and watch it melt into sand.",
+    "Link one color from the left wall to the right wall to pop the whole band.",
+    "Stuck? UNDO is always free and HINT drops the best block for you."
+   ]
   }
  },
  {
@@ -429,16 +496,17 @@
   "video": "2026-12-26"
  },
  {
-   "slug": "rainbow-rover",
-   "short": "rainbow",
-   "name": "Rainbow Rover: Backpack Merge",
-   "genre": "Backpack merge · Cozy",
-   "status": "Coming soon",
-   "description": "Pack your rover's backpack, merge gadgets, mix colors and paint the grey clouds back to life. 60 levels, 6 valleys, offline play.",
-   "image": "/assets/games/rainbow-rover-hero.jpg",
-   "accent": "#8a5cf0",
-   "package": "com.xoigame.rainbowrover",
-   "audience": "puzzle"
+  "slug": "rainbow-rover",
+  "icon": "/assets/games/rainbow-rover-icon.png",
+  "short": "rainbow",
+  "name": "Rainbow Rover: Backpack Merge",
+  "genre": "Backpack merge · Cozy",
+  "status": "Coming soon",
+  "description": "Pack your rover's backpack, merge gadgets, mix colors and paint the grey clouds back to life. 60 levels, 6 valleys, offline play.",
+  "image": "/assets/games/rainbow-rover-hero.jpg",
+  "accent": "#8a5cf0",
+  "package": "com.xoigame.rainbowrover",
+  "audience": "puzzle"
  },
  {
   "slug": "word-orchard",

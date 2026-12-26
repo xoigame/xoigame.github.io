@@ -1,0 +1,20 @@
+# Cloudflare Pages tự nén (br/gzip) html, css, js, json, wasm. File .unityweb đã nén sẵn và tự giải nén
+# trong loader nên KHÔNG đặt Content-Encoding.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/assets/*
+  Cache-Control: public, max-age=3600
+
+/:game/play/Build/*
+  Cache-Control: public, max-age=86400
+
+/*.wasm
+  Content-Type: application/wasm
+
+/*.data
+  Content-Type: application/octet-stream
+
+/*.unityweb
+  Content-Type: application/octet-stream
