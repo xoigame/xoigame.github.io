@@ -17,6 +17,8 @@
 .xp-exit { position: absolute; left: max(10px, env(safe-area-inset-left)); top: max(10px, env(safe-area-inset-top)); z-index: 3; width: 44px; height: 44px;
   border-radius: 50%; border: 0; background: #11120fbf; color: #fff; font: 700 18px/1 system-ui, sans-serif; cursor: pointer; }
 .xp-exit[hidden], .xp-again[hidden] { display: none; }
+/* Trong trang không che HUD game (trang chơi đã có nút x riêng); chỉ cần khi phủ kín / toàn màn hình. */
+.xp-stage:not(.is-max):not(:fullscreen) .xp-exit { display: none; }
 .xp-again { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 3; min-height: 44px; padding: 0 22px; border: 0; border-radius: 999px;
   background: #fffffff0; color: #11120f; font: 900 .95rem system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
 .xp-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; padding: 14px 0 6px; }
