@@ -415,14 +415,18 @@
  },
  {
   "slug": "snowball-valley",
+  "short": "snowball",
   "name": "Snowball Valley: Penguin Roll",
   "genre": "Arcade · Snowball roller",
-  "status": "In development",
+  "status": "Available now",
   "description": "Roll, steer and grow! Guide Pip the penguin's snowball down snowy slopes, dodge melting hazards, outrun the Yeti and build your own snowy village.",
   "image": "/assets/games/snowball-valley-hero.jpg",
   "accent": "#4aa8e8",
   "package": "com.xoigame.snowballvalley",
-  "audience": "action"
+  "audience": "action",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.snowballvalley",
+  "released": "2026-12-25",
+  "video": "2026-12-26"
  },
  {
    "slug": "rainbow-rover",
@@ -448,7 +452,8 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.wordorchard",
   "package": "com.xoigame.wordorchard",
   "audience": "puzzle",
-  "released": "2026-12-24"
+  "released": "2026-12-24",
+  "video": "2026-12-26"
  },
  {
   "slug": "rain-garden",
@@ -462,20 +467,22 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.raingarden",
   "package": "com.xoigame.raingarden",
   "audience": "puzzle",
-  "released": "2026-12-24"
+  "released": "2026-12-24",
+  "video": "2026-12-26"
  },
-  {
-    "slug": "lantern-otter",
-    "short": "lantern",
-    "name": "Lantern Otter: Cozy Fishing",
-    "genre": "Fishing · Cozy",
-    "status": "Available now",
-    "description": "Sink your hook by lantern light, reel in 148 kinds of fish and grow a cozy aquarium with your otter crew. A relaxing fishing game you can play offline.",
-    "image": "/assets/games/lantern-otter-hero.jpg",
-    "accent": "#e8a020",
-    "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.lanternotter",
-    "package": "com.xoigame.lanternotter",
-    "audience": "action",
-    "released": "2026-12-25"
-  }
+ {
+  "slug": "lantern-otter",
+  "short": "lantern",
+  "name": "Lantern Otter: Cozy Fishing",
+  "genre": "Fishing · Cozy",
+  "status": "Available now",
+  "description": "Sink your hook by lantern light, reel in 148 kinds of fish and grow a cozy aquarium with your otter crew. A relaxing fishing game you can play offline.",
+  "image": "/assets/games/lantern-otter-hero.jpg",
+  "accent": "#e8a020",
+  "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.lanternotter",
+  "package": "com.xoigame.lanternotter",
+  "audience": "action",
+  "released": "2026-12-25",
+  "video": "2026-12-26"
+ }
 ]
