@@ -406,12 +406,12 @@
  },
  {
   "slug": "rainbow-rover",
-  "name": "RainbowRover",
-  "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "name": "Rainbow Rover: Backpack Merge",
+  "stage": "`released`, Google Play từ 2026-12-26 (0.1.0, Android)",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 0,
-  "genre": ""
+  "genre": "Backpack merge · Cozy"
  },
  {
   "slug": "ring-sort",
