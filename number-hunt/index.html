@@ -31,10 +31,24 @@
   ul{padding-left:22px}
   footer{border-top:1px solid var(--line);padding:22px 20px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:960px;margin:auto}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Number Hunt: Find the Number", "description": "Number Hunt is a cozy detective number puzzle: find the hidden numbers in order, crack each case and train your focus. Plays offline.", "url": "https://xoigame.com/number-hunt/", "image": "https://xoigame.com/number-hunt/icon.png", "applicationCategory": "GameApplication", "genre": "Puzzle", "operatingSystem": "Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "XOI GAME", "url": "https://xoigame.com"}, "publisher": {"@type": "Organization", "name": "XOI GAME", "url": "https://xoigame.com"}, "installUrl": "https://play.google.com/store/apps/details?id=com.xoigame.numberhunt", "sameAs": ["https://play.google.com/store/apps/details?id=com.xoigame.numberhunt"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Number Hunt: Find the Number", "description": "Number Hunt is a cozy detective number puzzle: find the hidden numbers in order, crack each case and train your focus. Plays offline.", "url": "https://xoigame.com/number-hunt/", "image": "https://xoigame.com/number-hunt/icon.png", "applicationCategory": "GameApplication", "genre": "Puzzle", "operatingSystem": "Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "XOI GAME", "url": "https://xoigame.com"}, "publisher": {"@type": "Organization", "name": "XOI GAME", "url": "https://xoigame.com"}, "installUrl": "https://play.google.com/store/apps/details?id=com.xoigame.numberhunt", "sameAs": ["https://play.google.com/store/apps/details?id=com.xoigame.numberhunt"], "gamePlatform": ["Web browser", "Android"]}</script>
+<!-- xoi:head -->
+<link rel="stylesheet" href="/assets/play.css?v=1">
+<script src="/assets/xoi-config.js"></script><script src="/assets/ads.js"></script>
+<!-- /xoi:head -->
 </head>
 <body>
 <header class="top"><a href="/">XOI GAME</a><a href="privacy.html">Privacy</a></header>
+<!-- xoi:stage -->
+<section class="xp" id="play-now" aria-label="Play Number Hunt: Find the Number">
+<div class="xp-stage" id="xp-number-hunt" style="--xp-ar:9/16" data-slug="number-hunt" data-name="Number Hunt: Find the Number" data-src="/number-hunt/play/quick.html" data-store="https://play.google.com/store/apps/details?id=com.xoigame.numberhunt">
+<button class="xp-start" type="button" data-xoi-autostart style="background-image:url('/assets/games/number-hunt-hero.jpg')"><span class="xp-btn">▶ Play</span><span class="xp-note">Free · plays instantly</span></button>
+<button class="xp-exit" type="button" aria-label="Close" hidden>✕</button>
+<button class="xp-again" type="button" hidden>↻ Play again</button>
+</div>
+<div class="xp-bar"><strong>Number Hunt: Find the Number</strong><button type="button" data-xoi-full="xp-number-hunt">⛶ Full screen</button><a href="/play/?g=number-hunt">Open full page</a><a href="https://play.google.com/store/apps/details?id=com.xoigame.numberhunt" rel="noopener">Get the app ↗</a></div>
+</section>
+<!-- /xoi:stage -->
 <section class="hero">
   <img src="icon.png" alt="Number Hunt app icon" width="168" height="168">
   <div>
@@ -60,6 +74,9 @@
     <li>Hints when you get stuck.</li>
     <li>Plays offline, no account needed.</li>
   </ul>
+<!-- xoi:info -->
+<aside class="ad-slot" data-ad-slot="game-mid" aria-label="Advertisement"></aside>
+<!-- /xoi:info -->
   <h2>More puzzle games from XOI GAME</h2>
 <p class="related-games" style="display:flex;flex-wrap:wrap;gap:8px 20px"><a href="/purr-quilt/">Purr Quilt: Cat Logic Puzzle</a><a href="/puzzle-box/">Puzzle Box: Daily Brain Mix</a><a href="/ring-sort/">Ring Sort: Color Hoop Puzzle</a><a href="/sandy-pop/">Sandy Pop: Color Sand Puzzle</a><a href="/slide-home/">Slide Home: Color Block Puzzle</a><a href="/more/"><strong>All XOI GAME games →</strong></a></p>
 <h2>Support</h2>
@@ -67,5 +84,8 @@
 </main>
 <footer><span>© <span id="year"></span> XOI GAME</span><a href="/">xoigame.com</a></footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<!-- xoi:script -->
+<script src="/assets/play.js?v=1" defer></script>
+<!-- /xoi:script -->
 </body>
 </html>

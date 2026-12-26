@@ -6,3 +6,8 @@ stickman/
 
 # dashboard YouTube: bản rõ chỉ để xem local
 youtube/data.json
+
+# Thu muc phat hanh Cloudflare (tools/web/build.py).
+dist/
+dist-r2.txt
+__pycache__/

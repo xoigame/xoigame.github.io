@@ -23,6 +23,7 @@
 
 /* Thẻ game chơi được: chạm cả thẻ = chơi; nút phụ (app/giới thiệu) tách riêng bên dưới */
 .play-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.play-card[hidden] { display: none; }
 .play-card { display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); transition: transform .2s, border-color .2s; }
 .play-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--card-accent, var(--accent)) 70%, transparent); }
 .play-main { position: relative; display: block; }
