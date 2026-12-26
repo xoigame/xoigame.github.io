@@ -252,6 +252,15 @@
   "genre": ""
  },
  {
+  "slug": "ink-dragon",
+  "name": "InkDragon",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
+  "missing": 4,
+  "genre": ""
+ },
+ {
   "slug": "kingdom-in-a-bottle",
   "name": "Kingdom in a Bottle",
   "stage": "`prototype`",
@@ -447,6 +456,15 @@
   "updated": "2026-12-23",
   "source": "Docs/GameDesign.md",
   "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "salt-circle",
+  "name": "SaltCircle",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
+  "missing": 2,
   "genre": ""
  },
  {
