@@ -63,6 +63,15 @@
   "genre": "Arcade · One-thumb shooter"
  },
  {
+  "slug": "bzzt",
+  "name": "Bzzt",
+  "stage": "",
+  "updated": "2026-12-26",
+  "source": "Docs/GameBrief.md",
+  "missing": 1,
+  "genre": ""
+ },
+ {
   "slug": "comet-keeper",
   "name": "Comet Keeper: Brick Breaker",
   "stage": "`prototype`",
