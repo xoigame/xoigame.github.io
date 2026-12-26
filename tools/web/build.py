@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[2]
 LIMIT = 25 * 1024 * 1024        # trần một file của Cloudflare Pages
 CHUNK = 24 * 1024 * 1024
 MAX_FILES = 20000               # trần số file gói miễn phí
-SKIP_TOP = {"tools", "docs", "dist", "CNAME"}
+SKIP_TOP = {"tools", "docs", "dist", "CNAME", "AgentRules", "KnowledgeBase"}   # tài liệu nội bộ không đưa lên
 PART = re.compile(r"^(?P<whole>.+)\.part(?P<n>\d+)$")
 
 

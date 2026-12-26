@@ -26,10 +26,12 @@
 
   function initStage(stage) {
     var start = stage.querySelector('.xp-start');
-    var exit = stage.querySelector('.xp-exit');
+    var exit = stage.querySelector('.xp-exit');   // nằm trong dải .xp-top, chỉ hiện khi phủ kín / toàn màn hình
     var again = stage.querySelector('.xp-again');
     var src = stage.getAttribute('data-src');
-    var store = stage.getAttribute('data-store');
+    var apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var android = stage.getAttribute('data-android'), ios = stage.getAttribute('data-ios');
+    var store = apple ? ios || android : android || ios;
     var frame = null;
 
     if (stage.hasAttribute('data-unavailable')) {
@@ -44,7 +46,6 @@
       frame = null;
       leaveFull(stage);
       start.hidden = false;
-      exit.hidden = true;
       if (again) again.hidden = true;
     }
 
@@ -57,6 +58,8 @@
         if (path === location.pathname) return reset();
       } catch (e) { return; }
       if (!doc) return;
+      var tools = doc.getElementById('xoi-tools');   // cụm nút của trang chơi riêng: trùng với nút quanh khung, lại che góc game
+      if (tools) tools.style.display = 'none';
       doc.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[href]');
         if (!a) return;
@@ -75,7 +78,6 @@
       frame.addEventListener('load', hook);
       stage.insertBefore(frame, stage.firstChild);
       start.hidden = true;
-      exit.hidden = false;
       frame.focus();
     }
 
@@ -87,10 +89,7 @@
     function send(msg) { if (frame) frame.contentWindow.postMessage(msg, location.origin); }
 
     start.addEventListener('click', play);
-    exit.addEventListener('click', function () {
-      if (stage.classList.contains('is-max') || document.fullscreenElement === stage) leaveFull(stage);
-      else reset();
-    });
+    exit.addEventListener('click', function () { leaveFull(stage); });
     if (again) again.addEventListener('click', function () {
       ads.adBreak({ type: 'next', name: 'replay', adBreakDone: load });   // điểm nghỉ tự nhiên: hết lượt
     });
@@ -122,28 +121,17 @@
     });
   }
 
-  // Khung demo cũ (Ring Sort #demo) chỉ cần nút toàn màn hình.
   Array.prototype.forEach.call(document.querySelectorAll('.xp-stage'), initStage);
-  Array.prototype.forEach.call(document.querySelectorAll('[data-xoi-full]'), function (b) {
-    var box = document.getElementById(b.getAttribute('data-xoi-full'));
-    if (!box || box.classList.contains('xp-stage')) return;
-    var exit = box.querySelector('.xp-exit');
-    b.addEventListener('click', function () {
-      var start = box.querySelector('.phone-start');
-      if (start) start.click();
-      if (exit) exit.hidden = false;
-      goFull(box);
-    });
-    if (exit) exit.addEventListener('click', function () { leaveFull(box); exit.hidden = true; });
-    document.addEventListener('fullscreenchange', function () {
-      if (exit && !document.fullscreenElement && !box.classList.contains('is-max')) exit.hidden = true;
-    });
-  });
 
+  // Link cũ /ring-sort/#demo.
+  if (location.hash === '#demo' && !document.getElementById('demo')) {
+    var section = document.querySelector('.xp');
+    if (section) section.scrollIntoView();
+  }
   if (location.hash === '#playnow') {
     var auto = document.querySelector('[data-xoi-autostart]');
     if (auto && !auto.disabled) {
-      var target = auto.closest('.xp, .phone') || auto;
+      var target = auto.closest('.xp') || auto;
       target.scrollIntoView({ block: 'start', behavior: 'instant' });
       auto.click();
     }

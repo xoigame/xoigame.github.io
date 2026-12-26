@@ -33,7 +33,7 @@
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Number Hunt: Find the Number", "description": "Number Hunt is a cozy detective number puzzle: find the hidden numbers in order, crack each case and train your focus. Plays offline.", "url": "https://xoigame.com/number-hunt/", "image": "https://xoigame.com/number-hunt/icon.png", "applicationCategory": "GameApplication", "genre": "Puzzle", "operatingSystem": "Android", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "XOI GAME", "url": "https://xoigame.com"}, "publisher": {"@type": "Organization", "name": "XOI GAME", "url": "https://xoigame.com"}, "installUrl": "https://play.google.com/store/apps/details?id=com.xoigame.numberhunt", "sameAs": ["https://play.google.com/store/apps/details?id=com.xoigame.numberhunt"], "gamePlatform": ["Web browser", "Android"]}</script>
 <!-- xoi:head -->
-<link rel="stylesheet" href="/assets/play.css?v=1">
+<link rel="stylesheet" href="/assets/play.css?v=2">
 <script src="/assets/xoi-config.js"></script><script src="/assets/ads.js"></script>
 <!-- /xoi:head -->
 </head>
@@ -41,12 +41,12 @@
 <header class="top"><a href="/">XOI GAME</a><a href="privacy.html">Privacy</a></header>
 <!-- xoi:stage -->
 <section class="xp" id="play-now" aria-label="Play Number Hunt: Find the Number">
-<div class="xp-stage" id="xp-number-hunt" style="--xp-ar:9/16" data-slug="number-hunt" data-name="Number Hunt: Find the Number" data-src="/number-hunt/play/quick.html" data-store="https://play.google.com/store/apps/details?id=com.xoigame.numberhunt">
+<div class="xp-stage" id="xp-number-hunt" style="--xp-ar:9/16" data-slug="number-hunt" data-name="Number Hunt: Find the Number" data-src="/number-hunt/play/quick.html" data-android="https://play.google.com/store/apps/details?id=com.xoigame.numberhunt" data-ios="">
 <button class="xp-start" type="button" data-xoi-autostart style="background-image:url('/assets/games/number-hunt-hero.jpg')"><span class="xp-btn">▶ Play</span><span class="xp-note">Free · plays instantly</span></button>
-<button class="xp-exit" type="button" aria-label="Close" hidden>✕</button>
+<div class="xp-top"><button class="xp-exit" type="button" aria-label="Close full screen">✕</button><a class="xp-store" href="https://play.google.com/store/apps/details?id=com.xoigame.numberhunt" target="_blank" rel="noopener" aria-label="Get Number Hunt: Find the Number for Android on Google Play"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm0 4v13h10V5H7Zm5 14.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z"/></svg><span>Android</span></a></div>
 <button class="xp-again" type="button" hidden>↻ Play again</button>
 </div>
-<div class="xp-bar"><strong>Number Hunt: Find the Number</strong><button type="button" data-xoi-full="xp-number-hunt">⛶ Full screen</button><a href="/play/?g=number-hunt">Open full page</a><a href="https://play.google.com/store/apps/details?id=com.xoigame.numberhunt" rel="noopener">Get the app ↗</a></div>
+<div class="xp-bar"><strong>Number Hunt: Find the Number</strong><button type="button" data-xoi-full="xp-number-hunt">⛶ Full screen</button><a class="xp-store" href="https://play.google.com/store/apps/details?id=com.xoigame.numberhunt" target="_blank" rel="noopener" aria-label="Get Number Hunt: Find the Number for Android on Google Play"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm0 4v13h10V5H7Zm5 14.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z"/></svg><span>Android</span></a></div>
 </section>
 <!-- /xoi:stage -->
 <section class="hero">
@@ -59,7 +59,7 @@
 </section>
 <main class="wrap">
   <h2 id="trailer">Gameplay trailer</h2>
-  <div style="position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;margin:14px 0 28px"><iframe src="https://www.youtube-nocookie.com/embed/H_AGBFXp0oU" title="Number Hunt: Find the Number - gameplay trailer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div style="position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;margin:14px 0 28px"><iframe src="https://www.youtube-nocookie.com/embed/kWhckMatULM" title="Number Hunt: Find the Number - gameplay trailer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   <h2>How to play</h2>
   <p>Tap the numbers in order, starting from 1. Every case hides a new board, and the clock gets a little tighter as you go.</p>
   <h2>Modes</h2>
@@ -85,7 +85,7 @@
 <footer><span>© <span id="year"></span> XOI GAME</span><a href="/">xoigame.com</a></footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <!-- xoi:script -->
-<script src="/assets/play.js?v=1" defer></script>
+<script src="/assets/play.js?v=2" defer></script>
 <!-- /xoi:script -->
 </body>
 </html>

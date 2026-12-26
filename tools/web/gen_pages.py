@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://xoigame.com"
-CSS_V = "1"
+CSS_V = "2"
 CATEGORY_GENRE = {"puzzle": "Puzzle", "brain": "Puzzle", "action": "Action"}
 
 
@@ -59,21 +59,38 @@ def head_block(game: dict) -> str:
             '<script src="/assets/xoi-config.js"></script><script src="/assets/ads.js"></script>')
 
 
+PHONE_ICON = ('<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3'
+              'a2 2 0 0 1 2-2Zm0 4v13h10V5H7Zm5 14.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z"/></svg>')
+
+
+def store_links(game: dict) -> str:
+    """Nút sang bản Android / iOS: chỉ hiện nền nào có link store trong games.json."""
+    out = ""
+    for key, label, where in (("playUrl", "Android", "Google Play"), ("iosUrl", "iOS", "the App Store")):
+        if game.get(key):
+            out += (f'<a class="xp-store" href="{esc(game[key])}" target="_blank" rel="noopener" '
+                    f'aria-label="Get {esc(game["name"])} for {label} on {where}">{PHONE_ICON}<span>{label}</span></a>')
+    return out
+
+
+def poster(game: dict) -> str:
+    """Khung dọc dùng ảnh chụp dọc (nếu có) thay vì cắt ảnh bìa ngang."""
+    width, height = map(float, aspect(game).split("/"))
+    shot = f"/assets/games/{game['slug']}-01.jpg"
+    return shot if height > width and (ROOT / shot[1:]).exists() else game["image"]
+
+
 def stage_block(game: dict) -> str:
     slug, name, play = game["slug"], game["name"], game["play"]
-    store = game.get("playUrl") or game.get("iosUrl") or ""
     note = "Free · plays instantly" if play.get("demo") else f"Free · downloads {play.get('size', 'the game')} once"
-    full_page = play["url"]
-    links = f'<a href="{esc(full_page)}">Open full page</a>'
-    if store:
-        links += f'<a href="{esc(store)}" rel="noopener">Get the app ↗</a>'
+    stores = store_links(game)
     return f'''<section class="xp" id="play-now" aria-label="Play {esc(name)}">
-<div class="xp-stage" id="xp-{slug}" style="--xp-ar:{aspect(game)}" data-slug="{slug}" data-name="{esc(name)}" data-src="{esc(frame_src(game))}" data-store="{esc(store)}">
-<button class="xp-start" type="button" data-xoi-autostart style="background-image:url('{esc(game['image'])}')"><span class="xp-btn">▶ Play</span><span class="xp-note">{esc(note)}</span></button>
-<button class="xp-exit" type="button" aria-label="Close" hidden>✕</button>
+<div class="xp-stage" id="xp-{slug}" style="--xp-ar:{aspect(game)}" data-slug="{slug}" data-name="{esc(name)}" data-src="{esc(frame_src(game))}" data-android="{esc(game.get('playUrl') or '')}" data-ios="{esc(game.get('iosUrl') or '')}">
+<button class="xp-start" type="button" data-xoi-autostart style="background-image:url('{esc(poster(game))}')"><span class="xp-btn">▶ Play</span><span class="xp-note">{esc(note)}</span></button>
+<div class="xp-top"><button class="xp-exit" type="button" aria-label="Close full screen">✕</button>{stores}</div>
 <button class="xp-again" type="button" hidden>↻ Play again</button>
 </div>
-<div class="xp-bar"><strong>{esc(name)}</strong><button type="button" data-xoi-full="xp-{slug}">⛶ Full screen</button>{links}</div>
+<div class="xp-bar"><strong>{esc(name)}</strong><button type="button" data-xoi-full="xp-{slug}">⛶ Full screen</button>{stores}</div>
 </section>'''
 
 
@@ -135,11 +152,7 @@ def build_page(game: dict, games: list[dict]) -> str:
     if game.get("audience") == "kids" and "data-audience" not in page:
         page = page.replace("<body", '<body data-audience="kids"', 1)
 
-    if 'id="demo"' in page:
-        # Ring Sort đã có khung demo riêng (2 chế độ): chỉ thêm ô quảng cáo sau nó (nút toàn màn hình sửa tay một lần).
-        page = put(page, "info", info_block({**game, "play": {**game["play"], "howTo": None}}, True),
-                   '<section class="wrap section" id="trailer"')   # sau phần giới thiệu: cách khung demo > 150px
-    elif 'class="wrap breadcrumb"' in page:
+    if 'class="wrap breadcrumb"' in page:
         crumb = re.search(r'<div class="wrap breadcrumb">.*?</div>\n', page)
         if "<!-- xoi:stage -->" not in page:
             page = page[:crumb.end()] + "<!-- xoi:stage -->\n<!-- /xoi:stage -->\n" + page[crumb.end():]
@@ -154,12 +167,26 @@ def build_page(game: dict, games: list[dict]) -> str:
     return json_ld(page, game)
 
 
+def add_store_buttons(game: dict) -> None:
+    """Trang game chỉ có app: thiếu nút store nào (theo games.json) thì chèn vào cụm nút đầu trang."""
+    path = ROOT / game["slug"] / "index.html"
+    page = old = path.read_text(encoding="utf-8")
+    for key, label in (("playUrl", "Get it on Google Play ↗"), ("iosUrl", "Download on the App Store ↗")):
+        url, about = game.get(key), '<a class="button secondary" href="#about">'
+        if url and esc(url) not in page and about in page:
+            page = page.replace(about, f'<a class="button primary" href="{esc(url)}">{label}</a>' + about, 1)
+    if page != old:
+        path.write_text(page, encoding="utf-8", newline="\n")
+        print("thêm nút store", game["slug"])
+
+
 def main() -> None:
     games = json.loads((ROOT / "assets" / "games.json").read_text(encoding="utf-8"))
     sitemap_path = ROOT / "sitemap.xml"
     sitemap = sitemap_path.read_text(encoding="utf-8")
     for game in games:
         if not game.get("play"):
+            add_store_buttons(game)
             continue
         path = ROOT / game["slug"] / "index.html"
         page = build_page(game, games)

@@ -15,7 +15,12 @@
    "orientation": "portrait",
    "demo": true,
    "icon": "/ring-sort/icon.png",
-   "category": "puzzle"
+   "category": "puzzle",
+   "howTo": [
+    "Tap a peg to lift its top rings, then tap another peg to drop them.",
+    "Rings only land on an empty peg or on the same color.",
+    "Fill every peg with one color before the timer runs out."
+   ]
   },
   "audience": "puzzle",
   "package": "com.xoigame.ringsort",
@@ -492,6 +497,7 @@
  },
  {
   "slug": "rainbow-rover",
+  "icon": "/assets/games/rainbow-rover-icon.png",
   "short": "rainbow",
   "name": "Rainbow Rover: Backpack Merge",
   "genre": "Backpack merge · Cozy",

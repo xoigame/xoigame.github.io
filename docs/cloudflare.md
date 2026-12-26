@@ -89,3 +89,10 @@ Chỉ game đã qua `gdh_ready.py` mới đăng.
 1. Đặt bản web vào `/<slug>/play/`, ảnh vào `assets/games/`.
 2. Thêm một mục vào `assets/games.json`: `slug`, `name`, `genre`, `description`, `image`, `accent`, `status`, `audience`, và `play`: `{"url": "/<slug>/play/", "size": "1 MB", "orientation": "portrait", "category": "puzzle", "howTo": ["..."]}`.
 3. `python tools/web/gen_pages.py`: tạo hoặc cập nhật trang game và sitemap. Trang chủ tự có thẻ, bộ lọc.
+
+## Đưa trang mới lên xoigame.com (chốt 2026-12-26)
+
+- **Không cần đổi DNS:** trang chạy được ngay trên GitHub Pages đang dùng. Merge PR vào `main` là xoigame.com đổi thành trang danh sách game; quảng cáo vẫn tắt.
+- Quay lại: revert commit merge đó.
+- Chuyển sang Cloudflare (các bước ở trên) để sau, khi bật quảng cáo hoặc lượt chơi tăng: GitHub Pages giới hạn mềm 100 GB/tháng.
+- Luồng: trang chủ là danh sách game, bấm vào game là vào trang chơi. Nút Android / iOS tự hiện theo `playUrl` / `iosUrl` trong `assets/games.json`; sửa xong chạy `python tools/web/gen_pages.py`.

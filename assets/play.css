@@ -14,11 +14,9 @@
 .xp-start:disabled { cursor: default; }
 .xp-start:disabled .xp-btn { background: #ffffffd9; transform: none; font-size: 1rem; }
 .xp-note { font-size: .8rem; font-weight: 700; line-height: 1.35; text-align: center; text-shadow: 0 1px 4px #000; }
-.xp-exit { position: absolute; left: max(10px, env(safe-area-inset-left)); top: max(10px, env(safe-area-inset-top)); z-index: 3; width: 44px; height: 44px;
-  border-radius: 50%; border: 0; background: #11120fbf; color: #fff; font: 700 18px/1 system-ui, sans-serif; cursor: pointer; }
-.xp-exit[hidden], .xp-again[hidden] { display: none; }
-/* Trong trang không che HUD game (trang chơi đã có nút x riêng); chỉ cần khi phủ kín / toàn màn hình. */
-.xp-stage:not(.is-max):not(:fullscreen) .xp-exit { display: none; }
+.xp-top { display: none; }
+.xp-exit { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #ffffff1f; color: #fff; font: 700 18px/1 system-ui, sans-serif; cursor: pointer; }
+.xp-again[hidden] { display: none; }
 .xp-again { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 3; min-height: 44px; padding: 0 22px; border: 0; border-radius: 999px;
   background: #fffffff0; color: #11120f; font: 900 .95rem system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
 .xp-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; padding: 14px 0 6px; }
@@ -26,13 +24,22 @@
 .xp-bar button, .xp-bar a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #8886;
   background: transparent; color: inherit; font: 800 .85rem system-ui, sans-serif; text-decoration: none; cursor: pointer; }
 .xp-bar button:hover, .xp-bar a:hover { border-color: var(--accent, #d9f66f); }
-.xp-stage.is-max, .xp-max.is-max, #phone.is-max { position: fixed; inset: 0; z-index: 1000; width: 100%; max-width: none; height: 100%; height: 100dvh;
-  max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; margin: 0; }
-.xp-stage:fullscreen, #phone:fullscreen { width: 100%; max-width: none; height: 100%; max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; }
-/* Phủ kín: chừa một dải riêng cho nút x, không đè nút tạm dừng / số xu của game. Máy nằm ngang thì dải ở bên trái. */
+.xp-bar .xp-store, .xp-top .xp-store { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0;
+  background: var(--accent, #d9f66f); color: #11120f; font: 800 .9rem system-ui, sans-serif; text-decoration: none; white-space: nowrap; }
+.xp-stage.is-max { position: fixed; inset: 0; z-index: 1000; width: 100%; max-width: none; height: 100%; height: 100dvh; max-height: none; aspect-ratio: auto;
+  border: 0; border-radius: 0; margin: 0; }
+.xp-stage:fullscreen { width: 100%; max-width: none; height: 100%; max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; }
+/* Phủ kín: một dải riêng cho nút đóng + nút Android/iOS, không đè nút của game. Màn ngang thì dải ở bên trái. */
+.xp-stage.is-max .xp-top, .xp-stage:fullscreen .xp-top { --bar: calc(56px + env(safe-area-inset-top)); position: absolute; inset: 0 0 auto 0; z-index: 3; height: var(--bar);
+  display: flex; align-items: center; gap: 8px; box-sizing: border-box; padding: env(safe-area-inset-top) 10px 0; background: #11120f; }
+.xp-top .xp-exit { margin-right: auto; }
 .xp-stage.is-max iframe, .xp-stage:fullscreen iframe { top: calc(56px + env(safe-area-inset-top)); height: calc(100% - 56px - env(safe-area-inset-top)); }
 @media (orientation: landscape) {
-  .xp-stage.is-max iframe, .xp-stage:fullscreen iframe { top: 0; height: 100%; left: calc(56px + env(safe-area-inset-left)); width: calc(100% - 56px - env(safe-area-inset-left)); }
+  .xp-stage.is-max .xp-top, .xp-stage:fullscreen .xp-top { inset: 0 auto 0 0; width: calc(74px + env(safe-area-inset-left)); height: auto; flex-direction: column;
+    padding: 10px 0 10px env(safe-area-inset-left); }
+  .xp-top .xp-exit { margin: 0 0 auto; }
+  .xp-top .xp-store { flex-direction: column; justify-content: center; gap: 2px; width: 64px; min-height: 52px; padding: 0; border-radius: 14px; font-size: .75rem; }
+  .xp-stage.is-max iframe, .xp-stage:fullscreen iframe { top: 0; height: 100%; left: calc(74px + env(safe-area-inset-left)); width: calc(100% - 74px - env(safe-area-inset-left)); }
 }
 .xp-locked, .xp-locked body { overflow: hidden; }
 .xp-howto ol { max-width: 620px; padding-left: 22px; margin: 0; }
