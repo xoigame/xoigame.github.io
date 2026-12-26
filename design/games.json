@@ -12,7 +12,7 @@
   "slug": "arrow-escape",
   "name": "Arrow Escape: Tap Away Puzzle",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 2,
   "genre": "Arrow puzzle · Casual"
@@ -317,8 +317,8 @@
  {
   "slug": "number-hunt",
   "name": "Number Hunt: Find the Number",
-  "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "stage": "`released`",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 1,
   "genre": "Number puzzle · Brain training"
