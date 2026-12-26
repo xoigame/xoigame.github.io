@@ -12,7 +12,7 @@
   "slug": "arrow-escape",
   "name": "Arrow Escape: Tap Away Puzzle",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 2,
   "genre": "Arrow puzzle · Casual"
@@ -66,7 +66,7 @@
   "slug": "comet-keeper",
   "name": "Comet Keeper: Brick Breaker",
   "stage": "`prototype`",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Arcade · Brick breaker"
@@ -92,10 +92,10 @@
  {
   "slug": "duckling-rush",
   "name": "Duckling Rush: Gate Crowd",
-  "stage": "`production` (0.1.0 sẵn sàng gửi duyệt Play 2026-11-25)",
-  "updated": "2026-12-23",
+  "stage": "đã phát hành Android 0.4.0 (2026-12-25); iOS 0.4.0 đang chờ Apple duyệt",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
-  "missing": 1,
+  "missing": 0,
   "genre": "Arcade · Crowd runner"
  },
  {
@@ -165,7 +165,7 @@
   "slug": "fruity-blast",
   "name": "Fruity Blast: Fruit Pop Puzzle",
   "stage": "`production`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
   "missing": 1,
   "genre": "Fruit pop puzzle · Relaxing"
@@ -252,13 +252,13 @@
   "genre": ""
  },
  {
-  "slug": "lantern-bay",
-  "name": "LanternBay",
+  "slug": "lantern-otter",
+  "name": "Lantern Otter: Cozy Fishing",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
   "missing": 0,
-  "genre": ""
+  "genre": "Fishing · Cozy"
  },
  {
   "slug": "last-tower",
@@ -282,9 +282,9 @@
   "slug": "marble-rush",
   "name": "Marble Rush: Quick Brain Game",
   "stage": "",
-  "updated": "2026-12-23",
-  "source": "Docs/OVERHAUL-PLAN.md",
-  "missing": 2,
+  "updated": "2026-12-25",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
   "genre": "Brain training · Reflex puzzle"
  },
  {
@@ -317,8 +317,8 @@
  {
   "slug": "number-hunt",
   "name": "Number Hunt: Find the Number",
-  "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "stage": "`released`",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 1,
   "genre": "Number puzzle · Brain training"
@@ -380,10 +380,10 @@
  {
   "slug": "purr-quilt",
   "name": "Purr Quilt: Cat Logic Puzzle",
-  "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "stage": "đã phát hành trên Google Play",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
-  "missing": 2,
+  "missing": 0,
   "genre": "Logic puzzle · Cozy"
  },
  {
@@ -417,7 +417,7 @@
   "slug": "ring-sort",
   "name": "Ring Sort: Color Hoop Puzzle",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 2,
   "genre": "Color sort puzzle · Casual"
@@ -489,9 +489,9 @@
   "slug": "slide-home",
   "name": "Slide Home: Color Block Puzzle",
   "stage": "",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
-  "missing": 3,
+  "missing": 2,
   "genre": "Block puzzle · Relaxing"
  },
  {
@@ -507,9 +507,9 @@
   "slug": "star-dial",
   "name": "Star Dial: Rotate Ring Puzzle",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
-  "missing": 3,
+  "missing": 2,
   "genre": "Rotate puzzle · Relaxing"
  },
  {
@@ -624,7 +624,7 @@
   "slug": "tile-express",
   "name": "Tile Express: Mosaic Train",
   "stage": "",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
   "missing": 2,
   "genre": "Mosaic puzzle · Relaxing"
@@ -659,17 +659,17 @@
  {
   "slug": "wool-bloom",
   "name": "Wool Bloom: Unravel Yarn Art",
-  "stage": "",
-  "updated": "2026-12-23",
+  "stage": "đã phát hành trên Google Play",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
-  "missing": 2,
+  "missing": 0,
   "genre": "Yarn puzzle · Cozy"
  },
  {
   "slug": "word-orchard",
   "name": "Word Orchard: Word Connect",
   "stage": "`live`",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Word puzzle · Cozy"

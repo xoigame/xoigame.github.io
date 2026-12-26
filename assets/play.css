@@ -1,0 +1,84 @@
+/* XOI GAME web: khung chơi, cách chơi, ô quảng cáo, bộ lọc. Tự đủ màu để dùng được cả ở trang không nạp site.css. */
+.xp { width: min(100%, 1228px); margin-inline: auto; padding: 12px 24px 0; box-sizing: border-box; }
+.xp-stage { position: relative; margin-inline: auto; width: min(100%, calc(max(100vh - 220px, 360px) * (var(--xp-ar, 16/9))));
+  aspect-ratio: var(--xp-ar, 16/9); border-radius: 20px; overflow: hidden; background: #000; box-shadow: 0 24px 60px #0007; }
+.xp-stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.xp-start { position: absolute; inset: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 10px; padding: 12px; border: 0; cursor: pointer; font: inherit; color: #fff; background: #23261e center / cover no-repeat; }
+.xp-start::before { content: ""; position: absolute; inset: 0; background: #0007; }
+.xp-start > span { position: relative; }
+.xp-start[hidden] { display: none; }
+.xp-btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; border-radius: 999px; background: var(--accent, #d9f66f);
+  color: #11120f; font-weight: 900; font-size: 1.1rem; box-shadow: 0 10px 30px #0008; }
+.xp-start:hover .xp-btn { transform: scale(1.05); }
+.xp-start:disabled { cursor: default; }
+.xp-start:disabled .xp-btn { background: #ffffffd9; transform: none; font-size: 1rem; }
+.xp-note { font-size: .8rem; font-weight: 700; line-height: 1.35; text-align: center; text-shadow: 0 1px 4px #000; }
+.xp-top { display: none; }
+.xp-exit { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #ffffff1f; color: #fff; font: 700 18px/1 system-ui, sans-serif; cursor: pointer; }
+.xp-again[hidden] { display: none; }
+.xp-again { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 3; min-height: 44px; padding: 0 22px; border: 0; border-radius: 999px;
+  background: #fffffff0; color: #11120f; font: 900 .95rem system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
+.xp-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; padding: 14px 0 6px; }
+.xp-bar strong { flex: 1 1 200px; font-size: 1rem; line-height: 1.3; }
+.xp-bar button, .xp-bar a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #8886;
+  background: transparent; color: inherit; font: 800 .85rem system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+.xp-bar button:hover, .xp-bar a:hover { border-color: var(--accent, #d9f66f); }
+.xp-bar .xp-store, .xp-top .xp-store { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0;
+  background: var(--accent, #d9f66f); color: #11120f; font: 800 .9rem system-ui, sans-serif; text-decoration: none; white-space: nowrap; }
+.xp-stage.is-max { position: fixed; inset: 0; z-index: 1000; width: 100%; max-width: none; height: 100%; height: 100dvh; max-height: none; aspect-ratio: auto;
+  border: 0; border-radius: 0; margin: 0; }
+.xp-stage:fullscreen { width: 100%; max-width: none; height: 100%; max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; }
+/* Phủ kín: một dải riêng cho nút đóng + nút Android/iOS, không đè nút của game. Màn ngang thì dải ở bên trái. */
+.xp-stage.is-max .xp-top, .xp-stage:fullscreen .xp-top { --bar: calc(56px + env(safe-area-inset-top)); position: absolute; inset: 0 0 auto 0; z-index: 3; height: var(--bar);
+  display: flex; align-items: center; gap: 8px; box-sizing: border-box; padding: env(safe-area-inset-top) 10px 0; background: #11120f; }
+.xp-top .xp-exit { margin-right: auto; }
+.xp-stage.is-max iframe, .xp-stage:fullscreen iframe { top: calc(56px + env(safe-area-inset-top)); height: calc(100% - 56px - env(safe-area-inset-top)); }
+@media (orientation: landscape) {
+  .xp-stage.is-max .xp-top, .xp-stage:fullscreen .xp-top { inset: 0 auto 0 0; width: calc(74px + env(safe-area-inset-left)); height: auto; flex-direction: column;
+    padding: 10px 0 10px env(safe-area-inset-left); }
+  .xp-top .xp-exit { margin: 0 0 auto; }
+  .xp-top .xp-store { flex-direction: column; justify-content: center; gap: 2px; width: 64px; min-height: 52px; padding: 0; border-radius: 14px; font-size: .75rem; }
+  .xp-stage.is-max iframe, .xp-stage:fullscreen iframe { top: 0; height: 100%; left: calc(74px + env(safe-area-inset-left)); width: calc(100% - 74px - env(safe-area-inset-left)); }
+}
+.xp-locked, .xp-locked body { overflow: hidden; }
+.xp-howto ol { max-width: 620px; padding-left: 22px; margin: 0; }
+.xp-howto li { margin-bottom: 10px; }
+.xp-howto h2 { margin-bottom: 20px; }
+
+/* Ô quảng cáo: ẩn hẳn khi tắt; bật thì chiều cao cố định từ lần vẽ đầu. Luôn cách khung game xa hơn 150px. */
+.ad-slot { display: none; }
+.ads-on .ad-slot { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: min(100% - 32px, 970px); height: 280px;
+  margin: 64px auto 24px; overflow: hidden; }
+body[data-audience="kids"] .ad-slot { display: none !important; }
+.ad-sample { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 100%; box-sizing: border-box;
+  border: 2px dashed #8889; border-radius: 16px; background: #8881; line-height: 1.3; }
+.ad-sample strong { font-size: 2rem; }
+.ad-sample small { opacity: .75; }
+.ad-break { position: fixed; inset: 0; z-index: 2000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  padding: 24px; background: #11120ffa; color: #f5f2e9; text-align: center; font-family: system-ui, sans-serif; }
+.ad-break strong { font-size: 3rem; line-height: 1; }
+.ad-break p { margin: 0; max-width: 320px; line-height: 1.4; }
+.ad-break button, .consent-sample button { min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px; background: #d9f66f; color: #11120f;
+  font: 800 .9rem system-ui, sans-serif; cursor: pointer; }
+.consent-sample { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 900; display: flex; flex-wrap: wrap;
+  align-items: center; justify-content: center; gap: 12px; max-width: 720px; margin-inline: auto; padding: 14px 18px; border-radius: 16px; background: #f5f2e9;
+  color: #11120f; box-shadow: 0 12px 40px #0009; font: 600 .85rem/1.4 system-ui, sans-serif; }
+.consent-sample p { flex: 1 1 240px; margin: 0; color: #11120f; }
+
+/* Trang chủ: tìm và lọc */
+.finder { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 22px; }
+.finder input { box-sizing: border-box; width: 280px; max-width: 100%; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid #ffffff40;
+  background: #1b1d17; color: #f5f2e9; font: 600 1rem system-ui, sans-serif; }
+.finder-search { flex: 0 1 280px; }
+.finder-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.finder-chips button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #ffffff30; background: transparent; color: #f5f2e9;
+  font: 800 .85rem system-ui, sans-serif; cursor: pointer; }
+.finder-chips button[aria-pressed="true"] { background: #d9f66f; border-color: #d9f66f; color: #11120f; }
+.finder-empty button { min-height: 44px; margin-left: 8px; padding: 0 16px; border-radius: 999px; border: 1px solid #ffffff40; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 640px) {
+  .xp { padding-inline: 16px; }
+  .finder-search, .finder input { flex: 1 1 100%; width: 100%; }
+  .xp-bar strong { flex-basis: 100%; text-align: center; }
+}
