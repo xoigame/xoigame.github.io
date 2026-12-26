@@ -29,6 +29,11 @@
 .xp-stage.is-max, .xp-max.is-max, #phone.is-max { position: fixed; inset: 0; z-index: 1000; width: 100%; max-width: none; height: 100%; height: 100dvh;
   max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; margin: 0; }
 .xp-stage:fullscreen, #phone:fullscreen { width: 100%; max-width: none; height: 100%; max-height: none; aspect-ratio: auto; border: 0; border-radius: 0; }
+/* Phủ kín: chừa một dải riêng cho nút x, không đè nút tạm dừng / số xu của game. Máy nằm ngang thì dải ở bên trái. */
+.xp-stage.is-max iframe, .xp-stage:fullscreen iframe { top: calc(56px + env(safe-area-inset-top)); height: calc(100% - 56px - env(safe-area-inset-top)); }
+@media (orientation: landscape) {
+  .xp-stage.is-max iframe, .xp-stage:fullscreen iframe { top: 0; height: 100%; left: calc(56px + env(safe-area-inset-left)); width: calc(100% - 56px - env(safe-area-inset-left)); }
+}
 .xp-locked, .xp-locked body { overflow: hidden; }
 .xp-howto ol { max-width: 620px; padding-left: 22px; margin: 0; }
 .xp-howto li { margin-bottom: 10px; }
