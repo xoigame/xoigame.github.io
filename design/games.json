@@ -92,8 +92,8 @@
  {
   "slug": "duckling-rush",
   "name": "Duckling Rush: Gate Crowd",
-  "stage": "đã phát hành Android + iOS (0.3.0); đang hoàn thiện bản 0.4.0",
-  "updated": "2026-12-25",
+  "stage": "đã phát hành Android 0.4.0 (2026-12-25); iOS 0.4.0 đang chờ Apple duyệt",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Arcade · Crowd runner"
@@ -380,8 +380,8 @@
  {
   "slug": "purr-quilt",
   "name": "Purr Quilt: Cat Logic Puzzle",
-  "stage": "đã phát hành trên Google Play (0.4.1); đang hoàn thiện bản 0.5.0",
-  "updated": "2026-12-25",
+  "stage": "đã phát hành trên Google Play",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Logic puzzle · Cozy"
@@ -659,8 +659,8 @@
  {
   "slug": "wool-bloom",
   "name": "Wool Bloom: Unravel Yarn Art",
-  "stage": "đã phát hành trên Google Play; đang hoàn thiện bản 0.4.0",
-  "updated": "2026-12-25",
+  "stage": "đã phát hành trên Google Play",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Yarn puzzle · Cozy"
