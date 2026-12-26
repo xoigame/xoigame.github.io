@@ -417,7 +417,7 @@
   "slug": "ring-sort",
   "name": "Ring Sort: Color Hoop Puzzle",
   "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 2,
   "genre": "Color sort puzzle · Casual"
