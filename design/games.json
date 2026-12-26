@@ -406,12 +406,12 @@
  },
  {
   "slug": "rainbow-rover",
-  "name": "RainbowRover",
-  "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "name": "Rainbow Rover: Backpack Merge",
+  "stage": "`polish`, bản 0.1.0 (1) đã lên Play Console, chờ tác giả gửi duyệt",
+  "updated": "2026-12-26",
   "source": "Docs/GameDesign.md",
   "missing": 0,
-  "genre": ""
+  "genre": "Backpack merge · Cozy"
  },
  {
   "slug": "ring-sort",
