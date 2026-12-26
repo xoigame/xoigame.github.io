@@ -425,6 +425,18 @@
   "audience": "action"
  },
  {
+   "slug": "rainbow-rover",
+   "short": "rainbow",
+   "name": "Rainbow Rover: Backpack Merge",
+   "genre": "Backpack merge · Cozy",
+   "status": "Coming soon",
+   "description": "Pack your rover's backpack, merge gadgets, mix colors and paint the grey clouds back to life. 60 levels, 6 valleys, offline play.",
+   "image": "/assets/games/rainbow-rover-hero.jpg",
+   "accent": "#8a5cf0",
+   "package": "com.xoigame.rainbowrover",
+   "audience": "puzzle"
+ },
+ {
   "slug": "word-orchard",
   "short": "word",
   "name": "Word Orchard: Word Connect",
