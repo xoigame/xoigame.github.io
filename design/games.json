@@ -477,15 +477,6 @@
   "genre": "Color sort puzzle · Casual"
  },
  {
-  "slug": "rooftop-last-stand",
-  "name": "Rooftop Last Stand",
-  "stage": "đã phát hành trên Google Play",
-  "updated": "2026-12-27",
-  "source": "Docs/GameDesign.md",
-  "missing": 1,
-  "genre": "Zombie shooter · Wave defense"
- },
- {
   "slug": "rune-scribe",
   "name": "Rune Scribe",
   "stage": "`polish`",
@@ -745,5 +736,14 @@
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Word puzzle · Cozy"
+ },
+ {
+  "slug": "rooftop-last-stand",
+  "name": "Zombie Rooftop: Last Stand",
+  "stage": "đã phát hành trên Google Play",
+  "updated": "2026-12-27",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Zombie shooter · Wave defense"
  }
 ]

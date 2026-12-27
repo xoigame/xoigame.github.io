@@ -163,16 +163,17 @@
  {
   "slug": "rooftop-last-stand",
   "short": "roof",
-  "name": "Rooftop Last Stand",
+  "name": "Zombie Rooftop: Last Stand",
   "genre": "Zombie shooter · Wave defense",
   "status": "Available now",
-  "description": "Hold the roof. Survive the night. Aim, land headshots and crack open supply crates between waves to power up your arsenal.",
+  "description": "Free offline stickman zombie shooter. Defend the rooftop across 200 levels in ten cities, beat 40 bosses, trigger OVERDRIVE and choose your crates.",
   "image": "/assets/games/rooftop-hero.jpg",
   "accent": "#8bd13f",
   "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.rooftoplaststand",
   "audience": "action",
   "package": "com.xoigame.rooftoplaststand",
-  "released": "2026-10-22"
+  "released": "2026-10-22",
+  "video": "2026-12-27"
  },
  {
   "slug": "arrow-escape",
