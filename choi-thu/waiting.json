@@ -7,7 +7,7 @@
  {
   "title": "Dumpling Line",
   "slug": "dumpling-line",
-  "note": "chờ 2 việc Vẽ ChatGPT"
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Salt Circle",
@@ -17,27 +17,27 @@
  {
   "title": "Switchboard",
   "slug": "switchboard",
-  "note": "chờ 1 việc Asset trong kho, 3 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Bzzt!",
   "slug": "bzzt",
-  "note": ""
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Sofa Kraken",
   "slug": "sofa-kraken",
-  "note": "chờ 3 việc Vẽ ChatGPT"
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Poltergeist OS",
   "slug": "poltergeist-os",
-  "note": "chờ 1 việc Asset trong kho"
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Leaky Ark",
   "slug": "leaky-ark",
-  "note": "chờ 1 việc Asset trong kho"
+  "note": ""
  },
  {
   "title": "Ink Dragon",
@@ -47,21 +47,71 @@
  {
   "title": "Cut Strings",
   "slug": "cut-strings",
-  "note": "chờ 3 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Tomorrow Works",
   "slug": "tomorrow-works",
-  "note": "chờ 2 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Swallow the Map",
   "slug": "swallow-the-map",
-  "note": "chờ 5 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Kaiju Permit",
   "slug": "kaiju-permit",
-  "note": "chờ 1 việc Vẽ ChatGPT"
+  "note": ""
+ },
+ {
+  "title": "DrySea",
+  "slug": "drysea",
+  "note": ""
+ },
+ {
+  "title": "Deepchoir",
+  "slug": "deepchoir",
+  "note": ""
+ },
+ {
+  "title": "LastFerryStanding",
+  "slug": "lastferrystanding",
+  "note": ""
+ },
+ {
+  "title": "BrothBeast",
+  "slug": "brothbeast",
+  "note": ""
+ },
+ {
+  "title": "JunkTitans",
+  "slug": "junktitans",
+  "note": ""
+ },
+ {
+  "title": "HotelThursday",
+  "slug": "hotelthursday",
+  "note": "chờ 2 việc Vẽ ChatGPT, 1 việc Âm thanh"
+ },
+ {
+  "title": "SevenSeconds",
+  "slug": "sevenseconds",
+  "note": ""
+ },
+ {
+  "title": "MonsoonCity",
+  "slug": "monsooncity",
+  "note": ""
+ },
+ {
+  "title": "WarOfLamps",
+  "slug": "waroflamps",
+  "note": ""
+ },
+ {
+  "title": "WildRecipe",
+  "slug": "wildrecipe",
+  "note": ""
  }
 ]

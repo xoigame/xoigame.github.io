@@ -81,6 +81,15 @@
   "genre": "Arcade · Brick breaker"
  },
  {
+  "slug": "cut-strings",
+  "name": "CutStrings",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameDesign.md",
+  "missing": 6,
+  "genre": ""
+ },
+ {
   "slug": "dabble-prints",
   "name": "DabblePrints",
   "stage": "`vertical-slice`",
@@ -106,6 +115,15 @@
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Arcade · Crowd runner"
+ },
+ {
+  "slug": "dumpling-line",
+  "name": "DumplingLine",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
  },
  {
   "slug": "echo-knight",
@@ -252,6 +270,15 @@
   "genre": ""
  },
  {
+  "slug": "ink-dragon",
+  "name": "InkDragon",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
+  "missing": 4,
+  "genre": ""
+ },
+ {
   "slug": "kingdom-in-a-bottle",
   "name": "Kingdom in a Bottle",
   "stage": "`prototype`",
@@ -273,10 +300,19 @@
   "slug": "last-tower",
   "name": "Last Tower: Monster Siege",
   "stage": "",
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "source": "Docs/GameDesign.md",
-  "missing": 4,
+  "missing": 0,
   "genre": "Archery · Tower defense"
+ },
+ {
+  "slug": "leaky-ark",
+  "name": "LeakyArk",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
+  "missing": 3,
+  "genre": ""
  },
  {
   "slug": "liars-village",
@@ -387,6 +423,15 @@
   "genre": ""
  },
  {
+  "slug": "poltergeist-os",
+  "name": "PoltergeistOS",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
+  "missing": 2,
+  "genre": ""
+ },
+ {
   "slug": "purr-quilt",
   "name": "Purr Quilt: Cat Logic Puzzle",
   "stage": "đã phát hành trên Google Play",
@@ -434,8 +479,8 @@
  {
   "slug": "rooftop-last-stand",
   "name": "Rooftop Last Stand",
-  "stage": "`prototype`",
-  "updated": "2026-12-23",
+  "stage": "đã phát hành trên Google Play",
+  "updated": "2026-12-27",
   "source": "Docs/GameDesign.md",
   "missing": 1,
   "genre": "Zombie shooter · Wave defense"
@@ -446,6 +491,15 @@
   "stage": "`polish`",
   "updated": "2026-12-23",
   "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": ""
+ },
+ {
+  "slug": "salt-circle",
+  "name": "SaltCircle",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
   "missing": 0,
   "genre": ""
  },
@@ -511,6 +565,15 @@
   "source": "Docs/GameDesign.md",
   "missing": 0,
   "genre": "Arcade · Snowball roller"
+ },
+ {
+  "slug": "sofa-kraken",
+  "name": "SofaKraken",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
+  "missing": 2,
+  "genre": ""
  },
  {
   "slug": "star-dial",
