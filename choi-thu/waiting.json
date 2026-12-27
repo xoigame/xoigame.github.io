@@ -52,7 +52,7 @@
  {
   "title": "Tomorrow Works",
   "slug": "tomorrow-works",
-  "note": "chờ 2 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Swallow the Map",
@@ -67,6 +67,11 @@
  {
   "title": "DrySea",
   "slug": "drysea",
+  "note": ""
+ },
+ {
+  "title": "Deepchoir",
+  "slug": "deepchoir",
   "note": ""
  },
  {
