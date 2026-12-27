@@ -597,7 +597,7 @@
   "slug": "stickman-archer-duel",
   "name": "Stickman Archer Duel: Bow War",
   "stage": "`prototype` (đã phát hành bản 1.0/1.0.1; thực tế vận hành live)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "source": "Docs/GameDesign.md",
   "missing": 1,
   "genre": "Turn-based archery"
