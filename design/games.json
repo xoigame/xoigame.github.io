@@ -549,6 +549,15 @@
   "genre": "Arcade · Snowball roller"
  },
  {
+  "slug": "sofa-kraken",
+  "name": "SofaKraken",
+  "stage": "",
+  "updated": "2026-12-27",
+  "source": "Docs/GameBrief.md",
+  "missing": 2,
+  "genre": ""
+ },
+ {
   "slug": "star-dial",
   "name": "Star Dial: Rotate Ring Puzzle",
   "stage": "`prototype`",
