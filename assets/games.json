@@ -140,7 +140,7 @@
   "name": "Stickman Block Defense",
   "genre": "Block puzzle · Castle defense",
   "status": "Available now",
-  "description": "Stack your wall. Clear a line. Fire a volley. A new puzzle-defense adventure with mighty heroes and epic castle sieges.",
+  "description": "Free block puzzle tower defense game. Clear lines on an 8x8 board to fire volleys of arrows, beat 10 siege bosses and defend your castle across 100 levels.",
   "image": "/assets/games/block-defense-hero.jpg",
   "accent": "#ffbd6d",
   "playUrl": "https://play.google.com/store/apps/details?id=com.xoigame.stickmanblockdefense",
@@ -151,9 +151,9 @@
    "icon": "/stickman-block-defense/play/icon.png",
    "category": "action",
    "howTo": [
-    "Drop block pieces into your wall.",
-    "Complete rows and columns so your defenders fire arrows; chain clears to reach FEVER.",
-    "Stop the siege before it reaches the gate."
+    "Drag block pieces from your tray of three onto the 8x8 board.",
+    "Fill a row or column to clear it: every cleared line fires a volley of arrows. Chain clears to reach FEVER.",
+    "Hold the gate until the last wave falls and the boss is defeated."
    ]
   },
   "audience": "action",
