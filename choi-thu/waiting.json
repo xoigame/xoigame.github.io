@@ -7,7 +7,7 @@
  {
   "title": "Dumpling Line",
   "slug": "dumpling-line",
-  "note": ""
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Salt Circle",
@@ -22,7 +22,7 @@
  {
   "title": "Bzzt!",
   "slug": "bzzt",
-  "note": ""
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Sofa Kraken",
@@ -47,7 +47,7 @@
  {
   "title": "Cut Strings",
   "slug": "cut-strings",
-  "note": "chờ 2 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Tomorrow Works",
@@ -63,5 +63,45 @@
   "title": "Kaiju Permit",
   "slug": "kaiju-permit",
   "note": "chờ 1 việc Vẽ ChatGPT"
+ },
+ {
+  "title": "DrySea",
+  "slug": "drysea",
+  "note": ""
+ },
+ {
+  "title": "BrothBeast",
+  "slug": "brothbeast",
+  "note": ""
+ },
+ {
+  "title": "JunkTitans",
+  "slug": "junktitans",
+  "note": ""
+ },
+ {
+  "title": "HotelThursday",
+  "slug": "hotelthursday",
+  "note": ""
+ },
+ {
+  "title": "SevenSeconds",
+  "slug": "sevenseconds",
+  "note": ""
+ },
+ {
+  "title": "MonsoonCity",
+  "slug": "monsooncity",
+  "note": ""
+ },
+ {
+  "title": "WarOfLamps",
+  "slug": "waroflamps",
+  "note": ""
+ },
+ {
+  "title": "WildRecipe",
+  "slug": "wildrecipe",
+  "note": ""
  }
 ]
