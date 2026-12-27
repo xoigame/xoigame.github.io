@@ -57,12 +57,12 @@
  {
   "title": "Swallow the Map",
   "slug": "swallow-the-map",
-  "note": "chờ 4 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Kaiju Permit",
   "slug": "kaiju-permit",
-  "note": "chờ 1 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "DrySea",
@@ -72,6 +72,11 @@
  {
   "title": "Deepchoir",
   "slug": "deepchoir",
+  "note": ""
+ },
+ {
+  "title": "LastFerryStanding",
+  "slug": "lastferrystanding",
   "note": ""
  },
  {
@@ -87,7 +92,7 @@
  {
   "title": "HotelThursday",
   "slug": "hotelthursday",
-  "note": ""
+  "note": "chờ 2 việc Vẽ ChatGPT, 1 việc Âm thanh"
  },
  {
   "title": "SevenSeconds",
