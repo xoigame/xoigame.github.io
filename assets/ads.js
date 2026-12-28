@@ -1,5 +1,6 @@
 // XOI GAME web: ô quảng cáo + Ad Placement API (adBreak). Cấu hình ở assets/xoi-config.js.
 // Nạp đồng bộ trong <head> để chừa sẵn chỗ trước lần vẽ đầu (trang không nhảy).
+// Trang có ô quảng cáo nạp file này trong <head>. Game XOI engine tự nạp nó (packages/web-kit/src/webads.js của hub) sau vài lượt chơi.
 // Luật: không quảng cáo lúc mở game (preroll), không giữa lúc chơi, không có ở trang game trẻ em.
 (function () {
   'use strict';
@@ -9,7 +10,15 @@
   var lastBreak = 0;
   var busy = false;
 
-  function kids() { return !!document.body && document.body.getAttribute('data-audience') === 'kids'; }
+  // 'loading' → 'ready' (gọi được) hoặc 'blocked' (trình chặn quảng cáo, mất mạng). Chưa 'ready' thì adBreak trả lời ngay, không xếp hàng: quảng cáo tới trễ sẽ cắt ngang lúc chơi.
+  var state = mode === 'sample' ? 'ready' : mode;
+
+  function isKids(doc) { return !!doc.body && doc.body.getAttribute('data-audience') === 'kids'; }
+  // Game nằm trong khung cùng tên miền: trang bọc ngoài là trang trẻ em thì game bên trong cũng vậy.
+  function kids() {
+    if (isKids(document)) return true;
+    try { return window.parent !== window && isKids(window.parent.document); } catch (e) { return false; }
+  }
 
   function finish(o, status) {
     if (o.adBreakDone) o.adBreakDone({ breakType: o.type, breakName: o.name, breakStatus: status });
@@ -23,6 +32,7 @@
     box.className = 'ad-break';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-label', 'Advertisement (sample)');
+    if (!document.querySelector('.ad-slot')) box.style.cssText = 'position:fixed;inset:0;z-index:99;display:grid;place-content:center;gap:14px;text-align:center;background:#101418;color:#fff;font:500 18px system-ui';   // trang game không có arcade.css
     var title = document.createElement('strong');
     title.textContent = 'Ad';
     var note = document.createElement('p');
@@ -36,6 +46,7 @@
       b.addEventListener('click', function () {
         box.remove();
         busy = false;
+        lastBreak = Date.now();
         if (reward) { var cb = viewed ? o.adViewed : o.adDismissed; if (cb) cb(); }
         if (o.afterAd) o.afterAd();
         finish(o, viewed ? 'viewed' : 'dismissed');
@@ -52,19 +63,32 @@
   function adBreak(o) {
     o = o || {};
     if (mode === 'off' || kids() || o.type === 'preroll' || busy) return finish(o, 'notReady');
-    if (o.type !== 'reward') {
-      var gap = (cfg.interstitialGapSec || 90) * 1000;
-      if (lastBreak && Date.now() - lastBreak < gap) return finish(o, 'frequencyCapped');
-      lastBreak = Date.now();
-    }
+    if (state !== 'ready') return finish(o, 'notReady');
+    // Giãn cách tính từ lúc quảng cáo trước ĐÓNG, kể cả quảng cáo thưởng (Google cấm hiện ngay sau một quảng cáo toàn màn khác).
+    if (o.type !== 'reward' && lastBreak && Date.now() - lastBreak < (cfg.interstitialGapSec || 90) * 1000) return finish(o, 'frequencyCapped');
     if (mode === 'sample') {
       if (o.type === 'reward' && o.beforeReward) return o.beforeReward(function () { sampleBreak(o); });
       return sampleBreak(o);
     }
-    window.adsbygoogle.push(o);
+    var p = {};
+    for (var k in o) p[k] = o[k];
+    p.beforeAd = function () { busy = true; if (o.beforeAd) o.beforeAd(); };
+    p.adBreakDone = function (info) {
+      if (busy) { busy = false; lastBreak = Date.now(); }
+      if (o.adBreakDone) o.adBreakDone(info);
+    };
+    window.adsbygoogle.push(p);
   }
 
-  window.XoiAds = { mode: mode, adBreak: adBreak };
+  // Mở lại bảng đồng ý của Google (EEA, Anh, Thụy Sĩ). false: không có bảng cho người này. privacy(true): chỉ hỏi có hay không.
+  function privacy(peek) {
+    var fc = window.googlefc;
+    if (!fc || !fc.showRevocationMessage) return false;
+    if (peek !== true) fc.showRevocationMessage();
+    return true;
+  }
+
+  window.XoiAds = { mode: mode, adBreak: adBreak, privacy: privacy, state: function () { return kids() ? 'off' : state; } };
   if (mode === 'off') return;
   root.classList.add('ads-on');
 
@@ -107,8 +131,9 @@
     document.body.appendChild(bar);
   }
 
-  if (mode === 'live') {
+  if (mode === 'live' && !kids()) {
     window.adsbygoogle = window.adsbygoogle || [];
+    state = 'loading';
     window.adConfig = function (o) { window.adsbygoogle.push(o); };
     var s = document.createElement('script');
     s.async = true;
@@ -116,6 +141,9 @@
     s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(cfg.client);
     s.setAttribute('data-ad-client', cfg.client);
     s.setAttribute('data-ad-frequency-hint', cfg.frequencyHint || '120s');
+    if (cfg.test) s.setAttribute('data-adbreak-test', 'on');
+    s.onerror = function () { state = 'blocked'; };
+    window.adConfig({ preloadAdBreaks: 'on', sound: 'on', onReady: function () { state = 'ready'; } });
     document.head.appendChild(s);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill);

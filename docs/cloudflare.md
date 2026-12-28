@@ -79,8 +79,10 @@ Một chỗ cấu hình: `assets/xoi-config.js`, mặc định `mode: 'off'`.
 * Ô hiện có: `home-mid` (trang chủ), `game-mid` (trang game, sau *How to play*). Trang game trẻ em không có ô nào.
 * Trước khi bật `live`: AdSense được duyệt; thêm `ads.txt` ở gốc; bổ sung quảng cáo/cookie vào chính sách quyền riêng tư; bật bảng xin đồng ý trong AdSense → *Privacy & messaging* (EEA, UK, Thụy Sĩ).
 * Xen màn và nhận thưởng: `XoiAds.adBreak({type:'next'|'reward', name, ...})` theo [Ad Placement API](https://developers.google.com/ad-placement). Tài liệu Google yêu cầu thẻ AdSense và game **cùng một trang** ([cấu trúc game](https://developers.google.com/ad-placement/docs/html5-game-structure)), nên game thật sự gắn quảng cáo phải nạp `xoi-config.js` + `ads.js` ngay trong trang chơi của nó. Cầu `postMessage {xoi:'adbreak'}` từ khung game lên trang ngoài chỉ nên coi là đường dự phòng. Chưa game Unity nào gọi.
-* H5 Games Ads: theo hiểu biết hiện có là xin riêng sau khi có AdSense, không chắc được duyệt; chưa tìm thấy trang Google xác nhận điều kiện.
-* Mã `live` trong `ads.js` **chưa chạy thử** với mạng quảng cáo thật.
+* Game XOI engine khai `"webAds": true` trong `game.json` thì tự nạp hai file này từ `/assets/` sau vài lượt chơi; đổi mã ở `xoi-config.js` là mọi game nhận, không build lại. Bản ở `/choi-thu/` không bao giờ gọi quảng cáo thật.
+* Các bước tác giả tự làm (AdSense, H5 Games Ads, `ads.txt`, bảng đồng ý): `docs/web-ads.md` của hub.
+* `test: true` cùng `mode: 'live'`: Google hiện quảng cáo thử.
+* Mã `live` trong `ads.js` đã chạy với API giả, **chưa chạy thử** với mạng quảng cáo thật.
 
 ## Thêm game (vd game XOI engine)
 
