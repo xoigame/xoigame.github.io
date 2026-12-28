@@ -5,6 +5,7 @@ window.XOI_CONFIG = {
   ads: {
     mode: 'off',
     client: '',                                 // mã AdSense, điền sau khi được duyệt
+    test: false,                                // true: Google hiện quảng cáo thử (data-adbreak-test), dùng để kiểm trước khi chạy thật
     slots: { 'home-mid': '', 'game-mid': '' },  // mã từng ô (data-ad-slot)
     interstitialGapSec: 90,                     // quảng cáo xen màn cách nhau tối thiểu
     frequencyHint: '120s'                       // H5 Games Ads: data-ad-frequency-hint
