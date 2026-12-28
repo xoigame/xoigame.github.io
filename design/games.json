@@ -162,6 +162,15 @@
   "genre": ""
  },
  {
+  "slug": "find-numbers",
+  "name": "Find Numbers 1 to 100",
+  "stage": "",
+  "updated": "2026-12-28",
+  "source": "Docs/GameDesign.md",
+  "missing": 0,
+  "genre": "Number puzzle · Casual"
+ },
+ {
   "slug": "fist-of-ages",
   "name": "FistOfAges",
   "stage": "`prototype`",
