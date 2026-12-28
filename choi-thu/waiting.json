@@ -115,8 +115,28 @@
   "note": ""
  },
  {
+  "title": "Boo Hotel",
+  "slug": "boo-hotel",
+  "note": ""
+ },
+ {
+  "title": "Sand Layers",
+  "slug": "sand-layers",
+  "note": ""
+ },
+ {
   "title": "Snowball Valley",
   "slug": "snowball-valley",
+  "note": ""
+ },
+ {
+  "title": "FruityBlast-web",
+  "slug": "fruityblast-web",
+  "note": ""
+ },
+ {
+  "title": "BoltPop-web",
+  "slug": "boltpop-web",
   "note": ""
  }
 ]
