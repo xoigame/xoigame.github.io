@@ -90,8 +90,8 @@
   "note": "chờ 1 việc Vẽ ChatGPT, 1 việc Âm thanh"
  },
  {
-  "title": "HotelThursday",
-  "slug": "hotelthursday",
+  "title": "Hotel Thursday",
+  "slug": "hotel-thursday",
   "note": "chờ 2 việc Vẽ ChatGPT, 1 việc Âm thanh"
  },
  {
@@ -105,23 +105,13 @@
   "note": ""
  },
  {
-  "title": "WarOfLamps",
-  "slug": "waroflamps",
-  "note": "chờ 1 việc Asset trong kho, 4 việc Vẽ ChatGPT"
+  "title": "War of Lamps",
+  "slug": "war-of-lamps",
+  "note": "chờ 1 việc Asset trong kho, 1 việc Vẽ ChatGPT"
  },
  {
   "title": "WildRecipe",
   "slug": "wildrecipe",
-  "note": "chờ 1 việc Vẽ ChatGPT"
- },
- {
-  "title": "Boo Hotel",
-  "slug": "boo-hotel",
-  "note": ""
- },
- {
-  "title": "SandLayers-web",
-  "slug": "sandlayers-web",
   "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
