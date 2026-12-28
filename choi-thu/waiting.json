@@ -92,7 +92,7 @@
  {
   "title": "Hotel Thursday",
   "slug": "hotel-thursday",
-  "note": "chờ 1 việc Vẽ ChatGPT, 1 việc Âm thanh"
+  "note": ""
  },
  {
   "title": "SevenSeconds",
@@ -113,5 +113,10 @@
   "title": "WildRecipe",
   "slug": "wildrecipe",
   "note": "chờ 1 việc Vẽ ChatGPT"
+ },
+ {
+  "title": "SnowballValley-web",
+  "slug": "snowballvalley-web",
+  "note": ""
  }
 ]
