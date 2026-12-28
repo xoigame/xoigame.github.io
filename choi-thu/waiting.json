@@ -82,7 +82,7 @@
  {
   "title": "Broth & Beast",
   "slug": "broth-beast",
-  "note": "chờ 1 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Junk Titans",
@@ -115,23 +115,8 @@
   "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
-  "title": "Boo Hotel",
-  "slug": "boo-hotel",
-  "note": ""
- },
- {
-  "title": "Sand Layers",
-  "slug": "sand-layers",
-  "note": ""
- },
- {
   "title": "SnowballValley-web",
   "slug": "snowballvalley-web",
-  "note": ""
- },
- {
-  "title": "FruityBlast-web",
-  "slug": "fruityblast-web",
   "note": ""
  }
 ]
