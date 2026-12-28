@@ -77,7 +77,7 @@
  {
   "title": "Last Ferry Standing",
   "slug": "last-ferry-standing",
-  "note": "chờ 1 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Broth & Beast",
@@ -97,7 +97,7 @@
  {
   "title": "Seven Seconds",
   "slug": "seven-seconds",
-  "note": "chờ 1 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Monsoon City",
@@ -115,23 +115,8 @@
   "note": ""
  },
  {
-  "title": "Boo Hotel",
-  "slug": "boo-hotel",
-  "note": ""
- },
- {
-  "title": "Sand Layers",
-  "slug": "sand-layers",
-  "note": ""
- },
- {
   "title": "Snowball Valley",
   "slug": "snowball-valley",
-  "note": ""
- },
- {
-  "title": "FruityBlast-web",
-  "slug": "fruityblast-web",
   "note": ""
  }
 ]
