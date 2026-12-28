@@ -72,7 +72,7 @@
  {
   "title": "Deepchoir",
   "slug": "deepchoir",
-  "note": ""
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Last Ferry Standing",
@@ -87,7 +87,7 @@
  {
   "title": "Junk Titans",
   "slug": "junk-titans",
-  "note": "chờ 1 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Hotel Thursday",
@@ -107,7 +107,7 @@
  {
   "title": "War of Lamps",
   "slug": "war-of-lamps",
-  "note": "chờ 2 việc Vẽ ChatGPT"
+  "note": ""
  },
  {
   "title": "Wild Recipe",
@@ -115,8 +115,23 @@
   "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
+  "title": "Boo Hotel",
+  "slug": "boo-hotel",
+  "note": ""
+ },
+ {
+  "title": "Sand Layers",
+  "slug": "sand-layers",
+  "note": ""
+ },
+ {
   "title": "SnowballValley-web",
   "slug": "snowballvalley-web",
+  "note": ""
+ },
+ {
+  "title": "FruityBlast-web",
+  "slug": "fruityblast-web",
   "note": ""
  }
 ]
