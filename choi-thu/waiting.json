@@ -115,8 +115,38 @@
   "note": ""
  },
  {
+  "title": "Boo Hotel",
+  "slug": "boo-hotel",
+  "note": ""
+ },
+ {
+  "title": "Sand Layers",
+  "slug": "sand-layers",
+  "note": "chờ 1 việc Vẽ ChatGPT"
+ },
+ {
   "title": "Snowball Valley",
   "slug": "snowball-valley",
+  "note": ""
+ },
+ {
+  "title": "Fruity Blast",
+  "slug": "fruity-blast",
+  "note": ""
+ },
+ {
+  "title": "BoltPop-web",
+  "slug": "boltpop-web",
+  "note": ""
+ },
+ {
+  "title": "RingSort-web",
+  "slug": "ringsort-web",
+  "note": ""
+ },
+ {
+  "title": "CometKeeper-web",
+  "slug": "cometkeeper-web",
   "note": ""
  }
 ]
