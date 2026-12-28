@@ -1,7 +1,7 @@
 [
  {
-  "title": "KiteDuel",
-  "slug": "kiteduel",
+  "title": "Kite Duel",
+  "slug": "kite-duel",
   "note": ""
  },
  {
@@ -57,7 +57,7 @@
  {
   "title": "Swallow the Map",
   "slug": "swallow-the-map",
-  "note": ""
+  "note": "chờ 1 việc Vẽ ChatGPT"
  },
  {
   "title": "Kaiju Permit",
@@ -113,5 +113,20 @@
   "title": "WildRecipe",
   "slug": "wildrecipe",
   "note": "chờ 1 việc Vẽ ChatGPT"
+ },
+ {
+  "title": "Boo Hotel",
+  "slug": "boo-hotel",
+  "note": ""
+ },
+ {
+  "title": "SandLayers-web",
+  "slug": "sandlayers-web",
+  "note": "chờ 1 việc Vẽ ChatGPT"
+ },
+ {
+  "title": "SnowballValley-web",
+  "slug": "snowballvalley-web",
+  "note": ""
  }
 ]
