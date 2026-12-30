@@ -1,0 +1,8 @@
+{
+ "title": "Purr Quilt",
+ "text": "Place one cat in each row, column, and quilt patch without letting any cats touch, even diagonally.",
+ "build": "64e694a9",
+ "icon": true,
+ "color": "#2f62ab",
+ "date": "2026-12-30"
+}
