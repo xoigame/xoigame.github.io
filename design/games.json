@@ -110,9 +110,9 @@
  {
   "slug": "duckling-rush",
   "name": "Duckling Rush: Gate Crowd",
-  "stage": "đã phát hành Android 0.4.0 (2026-12-25); iOS 0.4.0 đang chờ Apple duyệt",
-  "updated": "2026-12-26",
-  "source": "Docs/GameDesign.md",
+  "stage": "",
+  "updated": "2027-01-02",
+  "source": "Docs/BRIEF.md",
   "missing": 0,
   "genre": "Arcade · Crowd runner"
  },
